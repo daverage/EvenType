@@ -34,18 +34,42 @@ jobs:
           export SOURCE_DATE_EPOCH="$(git show -s --format=%ct HEAD)"
           python3 "Generator Tools/font.py"
 
-      - name: Install fontbakery
-        run: pip install fontbakery==1.1.0
-
-      - name: Run fontbakery checks
-        run: bash "Generator Tools/check-fontbakery.sh" validation
-
-      - name: Upload font artifacts
-        if: always()
+      - name: Upload built fonts
         uses: actions/upload-artifact@v4
         with:
           name: eventype-fonts
+          if-no-files-found: error
           path: |
             fonts/ttf/*.ttf
             fonts/web/*.woff2
-            validation/*.json
+
+  google-fonts-validation:
+    name: Google Fonts submission validation
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download built fonts
+        uses: actions/download-artifact@v4
+        with:
+          name: eventype-fonts
+          path: fonts
+
+      - name: Install FontBakery
+        run: pip install fontbakery==1.1.0
+
+      - name: Run strict FontBakery checks
+        run: bash "Generator Tools/check-fontbakery.sh" validation
+
+      - name: Upload validation reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fontbakery-reports
+          path: validation/*.json

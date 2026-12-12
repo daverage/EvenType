@@ -35,11 +35,13 @@ import datetime as dt
 import enum
 import fractions
 import hashlib
+from importlib.util import find_spec
 import json
 import logging
 import os
 import shutil
 import subprocess
+import sys
 import unicodedata
 import zipfile
 from collections.abc import Callable, Iterator
@@ -1447,10 +1449,14 @@ def auto_hint(in_path: str, out_path: str, enabled: bool = True) -> bool:
         log.info("→ Hinting skipped (--no-hint)")
         return False
     bin_path = shutil.which("ttfautohint")
-    if not bin_path:
-        raise RuntimeError("ttfautohint not found. Install it or explicitly use --no-hint.")
+    if bin_path:
+        command = [bin_path]
+    elif find_spec("ttfautohint") is not None:
+        command = [sys.executable, "-m", "ttfautohint"]
+    else:
+        raise RuntimeError("ttfautohint not found. Install ttfautohint or ttfautohint-py, or explicitly use --no-hint.")
     result = subprocess.run(
-        [bin_path, "--windows-compatibility", "--symbol", "--no-info",
+        [*command, "--windows-compatibility", "--symbol", "--no-info",
          in_path, out_path],
         capture_output=True, text=True, check=False,
     )

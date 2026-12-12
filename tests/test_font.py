@@ -304,3 +304,20 @@ class TestFamilyConfig:
             assert getattr(sans, attr) < getattr(focus, attr) < getattr(steady, attr), (
                 f"{attr}: expected Sans < Focus < Steady"
             )
+
+
+def test_auto_hint_uses_python_module_when_executable_is_missing(monkeypatch):
+    monkeypatch.setattr(ft.shutil, "which", lambda name: None)
+    monkeypatch.setattr(ft, "find_spec", lambda name: object())
+    calls = []
+
+    def run(command, **kwargs):
+        calls.append(command)
+        return ft.subprocess.CompletedProcess(command, 0, stdout="", stderr="")
+
+    monkeypatch.setattr(ft.subprocess, "run", run)
+    assert ft.auto_hint("input.ttf", "output.ttf")
+    assert calls == [[
+        ft.sys.executable, "-m", "ttfautohint", "--windows-compatibility",
+        "--symbol", "--no-info", "input.ttf", "output.ttf",
+    ]]
