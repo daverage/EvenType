@@ -1,0 +1,96 @@
+{
+  "summary": {
+    "PASS": 1,
+    "FAIL": 11
+  },
+  "results": {
+    "/workspace/wp7-runs/subset-only/ofl/eventypesans": {
+      "Metadata Checks": [
+        {
+          "check_id": "googlefonts/metadata/subsets_correct",
+          "check_name": "METADATA.pb subsets are correct?",
+          "check_rationale": "The subsets fields in METADATA.pb must not contain any subsets for which the font has zero codepoints, and should contain all the subsets which the font does support. 'menu' and 'latin' should be declared for all fonts, there should be be at most one CJK subset declared, and the subsets must appear in alphabetical order.",
+          "filename": "/workspace/wp7-runs/subset-only/ofl/eventypesans",
+          "section": "Metadata Checks",
+          "subresults": [
+            {
+              "severity": "PASS"
+            }
+          ],
+          "worst_status": "PASS",
+          "hotfix_available": false,
+          "sourcefix_available": false
+        }
+      ],
+      "Glyphset Checks": [
+        {
+          "check_id": "googlefonts/tofu",
+          "check_name": "Tofu should not be shown in sample texts.",
+          "check_rationale": "When the Google Fonts backend determines that a language is supported for a font, then the font should not show tofu for the sample texts for that language.",
+          "filename": "/workspace/wp7-runs/subset-only/ofl/eventypesans",
+          "section": "Glyphset Checks",
+          "subresults": [
+            {
+              "message": "The font has the following codepoints needed to render the specimen 16 sample text for language Aghem, but although the font contained all the base exemplars for the language, tofu will still be produced because the codepoints do not appear in any of the subsets cyrillic-ext, cyrillic, greek-ext, greek, latin-ext, latin, vietnamese:\n\n* ̌ (U+030C)\n* ᷇ (U+1DC7)",
+              "severity": "FAIL",
+              "code": "missing-subsetted"
+            },
+            {
+              "message": "The font has the following codepoints needed to render the specimen 16 sample text for language Aleut, but although the font contained all the base exemplars for the language, tofu will still be produced because the codepoints do not appear in any of the subsets cyrillic-ext, cyrillic, greek-ext, greek, latin-ext, latin, vietnamese:\n\n* ̂ (U+0302)",
+              "severity": "FAIL",
+              "code": "missing-subsetted"
+            },
+            {
+              "message": "We detected support for the Amarakaeri language because the font contained all the base exemplars for the language, but the font is missing the following codepoints needed to render the specimen 16 sample text (This suggests there's something wrong with the sample text):\n\n* ̱ (U+0331)",
+              "severity": "FAIL",
+              "code": "bad-sample-text"
+            },
+            {
+              "message": "The font has the following codepoints needed to render the specimen 16 sample text for language Jarai (Latin), but although the font contained all the base exemplars for the language, tofu will still be produced because the codepoints do not appear in any of the subsets cyrillic-ext, cyrillic, greek-ext, greek, latin-ext, latin, vietnamese:\n\n* ̆ (U+0306)",
+              "severity": "FAIL",
+              "code": "missing-subsetted"
+            },
+            {
+              "message": "The font has the following codepoints needed to render the specimen 16 sample text for language Lingala, but although the font contained all the base exemplars for the language, tofu will still be produced because the codepoints do not appear in any of the subsets cyrillic-ext, cyrillic, greek-ext, greek, latin-ext, latin, vietnamese:\n\n* ̌ (U+030C)\n* ̂ (U+0302)",
+              "severity": "FAIL",
+              "code": "missing-subsetted"
+            },
+            {
+              "message": "The font has the following codepoints needed to render the poster sm sample text for language Lushootseed, but although the font contained all the codepoints for the sample text, tofu will still be produced because the codepoints do not appear in any of the subsets cyrillic-ext, cyrillic, greek-ext, greek, latin-ext, latin, vietnamese:\n\n* ̌ (U+030C)",
+              "severity": "FAIL",
+              "code": "missing-subsetted"
+            },
+            {
+              "message": "The font has the following codepoints needed to render the specimen 16 sample text for language Mendankwe-Nkwen, but although the font contained all the base exemplars for the language, tofu will still be produced because the codepoints do not appear in any of the subsets cyrillic-ext, cyrillic, greek-ext, greek, latin-ext, latin, vietnamese:\n\n* ̌ (U+030C)",
+              "severity": "FAIL",
+              "code": "missing-subsetted"
+            },
+            {
+              "message": "We detected support for the Otomi, Mezquital language because the font contained all the base exemplars for the language, but the font is missing the following codepoints needed to render the specimen 16 sample text (This suggests there's something wrong with the sample text):\n\n* ̱ (U+0331)",
+              "severity": "FAIL",
+              "code": "bad-sample-text"
+            },
+            {
+              "message": "We detected support for the Secoya language because the font contained all the base exemplars for the language, but the font is missing the following codepoints needed to render the specimen 16 sample text (This suggests there's something wrong with the sample text):\n\n* ̱ (U+0331)",
+              "severity": "FAIL",
+              "code": "bad-sample-text"
+            },
+            {
+              "message": "We detected support for the Siona language because the font contained all the base exemplars for the language, but the font is missing the following codepoints needed to render the poster lg sample text (This suggests there's something wrong with the sample text):\n\n* ̱ (U+0331)",
+              "severity": "FAIL",
+              "code": "bad-sample-text"
+            },
+            {
+              "message": "We detected support for the Ticuna language because the font contained all the base exemplars for the language, but the font is missing the following codepoints needed to render the specimen 16 sample text (This suggests there's something wrong with the sample text):\n\n* ̱ (U+0331)",
+              "severity": "FAIL",
+              "code": "bad-sample-text"
+            }
+          ],
+          "worst_status": "FAIL",
+          "hotfix_available": false,
+          "sourcefix_available": false
+        }
+      ]
+    }
+  }
+}

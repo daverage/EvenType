@@ -1,0 +1,27 @@
+{
+  "name": "eventype-fonts",
+  "version": "1.2.0",
+  "description": "Even Type Sans, Focus and Steady for web and desktop typography.",
+  "license": "OFL-1.1",
+  "author": "Andrzej Marczewski",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/daverage/EvenType.git"
+  },
+  "bugs": {
+    "url": "https://github.com/daverage/EvenType/issues"
+  },
+  "files": [
+    "css/eventype.css",
+    "fonts/ttf",
+    "fonts/web",
+    "LICENSE",
+    "INTER-OFL.txt",
+    "readme.md",
+    "docs/migration.md",
+    "docs/coverage-policy.md",
+    "docs/release-notes.md"
+  ],
+  "keywords": ["font", "typography", "accessibility", "eventype"],
+  "style": "css/eventype.css"
+}

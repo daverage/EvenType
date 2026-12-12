@@ -1,0 +1,51 @@
+name: Build & Validate Fonts
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          sudo apt-get update && sudo apt-get install -y woff2
+          pip install ttfautohint-py==0.6.1
+
+      - name: Verify active repository URLs
+        run: python3 "Generator Tools/repository_metadata.py" --check
+
+      - name: Run unit tests
+        run: python3 -m pytest tests/ -v
+
+      - name: Build fonts
+        run: |
+          export SOURCE_DATE_EPOCH="$(git show -s --format=%ct HEAD)"
+          python3 "Generator Tools/font.py"
+
+      - name: Install fontbakery
+        run: pip install fontbakery==1.1.0
+
+      - name: Run fontbakery checks
+        run: bash "Generator Tools/check-fontbakery.sh" validation
+
+      - name: Upload font artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eventype-fonts
+          path: |
+            fonts/ttf/*.ttf
+            fonts/web/*.woff2
+            validation/*.json

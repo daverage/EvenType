@@ -1,0 +1,11 @@
+Start ... running 889 individual check executions.
+All fonts: opentype/family/underline_thickness: FAIL [inconsistent-underline-thickness]
+EasyTypeFocus-Bold.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeFocus-BoldItalic.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeFocus-Italic.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeFocus-Regular.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+All fonts: opentype/STAT/ital_axis: FAIL [no-stat]
+EasyTypeFocus-Bold.ttf: alt_caron: WARN [None, decomposed-outline]
+EasyTypeFocus-BoldItalic.ttf: alt_caron: WARN [None, decomposed-outline]
+EasyTypeFocus-Italic.ttf: alt_caron: WARN [None, decomposed-outline]
+EasyTypeFocus-Regular.ttf: alt_caron: WARN [None, decomposed-outline]

@@ -1,0 +1,5 @@
+Before: 98 stale instruction bytes on a; ['fpgm', 'prep', 'cvt ']
+Regular: no glyph or global TrueType instructions
+Italic: no glyph or global TrueType instructions
+Bold: no glyph or global TrueType instructions
+BoldItalic: no glyph or global TrueType instructions

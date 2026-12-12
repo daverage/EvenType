@@ -1,0 +1,22 @@
+EasyTypeSans-Regular cmap_additions=0 stacked_marks=[('x', 1185, 0, 0), ('dotbelow', 0, -870, 0), ('acutecomb', 0, -873, 34)]
+EasyTypeSans-Italic cmap_additions=0 stacked_marks=[('x', 1185, 0, 0), ('dotbelow', 0, -870, 0), ('acutecomb', 0, -753, 34)]
+EasyTypeSans-Bold cmap_additions=0 stacked_marks=[('x', 1259, 0, 0), ('dotbelow', 0, -958, 0), ('acutecomb', 0, -943, 34)]
+EasyTypeSans-BoldItalic cmap_additions=0 stacked_marks=[('x', 1259, 0, 0), ('dotbelow', 0, -958, 0), ('acutecomb', 0, -817, 34)]
+EasyTypeFocus-Regular cmap_additions=0 stacked_marks=[('x', 1275, 0, 0), ('dotbelow', 0, -960, 0), ('acutecomb', 0, -963, 67)]
+EasyTypeFocus-Italic cmap_additions=0 stacked_marks=[('x', 1275, 0, 0), ('dotbelow', 0, -960, 0), ('acutecomb', 0, -843, 67)]
+EasyTypeFocus-Bold cmap_additions=0 stacked_marks=[('x', 1354, 0, 0), ('dotbelow', 0, -1053, 0), ('acutecomb', 0, -1038, 67)]
+EasyTypeFocus-BoldItalic cmap_additions=0 stacked_marks=[('x', 1354, 0, 0), ('dotbelow', 0, -1053, 0), ('acutecomb', 0, -912, 67)]
+EasyTypeSteady-Regular cmap_additions=0 stacked_marks=[('x', 1364, 0, 0), ('dotbelow', 0, -1049, 0), ('acutecomb', 0, -1052, 112)]
+EasyTypeSteady-Italic cmap_additions=0 stacked_marks=[('x', 1364, 0, 0), ('dotbelow', 0, -1049, 0), ('acutecomb', 0, -932, 112)]
+EasyTypeSteady-Bold cmap_additions=0 stacked_marks=[('x', 1449, 0, 0), ('dotbelow', 0, -1148, 0), ('acutecomb', 0, -1133, 112)]
+EasyTypeSteady-BoldItalic cmap_additions=0 stacked_marks=[('x', 1449, 0, 0), ('dotbelow', 0, -1148, 0), ('acutecomb', 0, -1007, 112)]
+Against WP1: 90/144 changed font/case pairs
+  accented_nfc: 12 styles, shaping=False, raster=True
+  accented_nfd: 12 styles, shaping=False, raster=True
+  alternates: 12 styles, shaping=False, raster=True
+  cyrillic: 12 styles, shaping=False, raster=True
+  greek: 12 styles, shaping=False, raster=True
+  ligatures: 6 styles, shaping=False, raster=True
+  reading: 12 styles, shaping=False, raster=True
+  stacking: 12 styles, shaping=True, raster=True
+Against 06-attachment: 0/144 changed font/case pairs

@@ -1,0 +1,12 @@
+EasyTypeFocus-Bold.ttf existing glyphs 2938 contours 6424 hint bytecode differences 0 changed tables head hhea maxp OS/2 hmtx cmap loca glyf post GDEF GPOS
+EasyTypeFocus-BoldItalic.ttf existing glyphs 2902 contours 6293 hint bytecode differences 0 changed tables head hhea maxp OS/2 hmtx cmap loca glyf post GDEF GPOS
+EasyTypeFocus-Italic.ttf existing glyphs 2902 contours 6296 hint bytecode differences 0 changed tables head hhea maxp OS/2 hmtx cmap loca glyf post GDEF GPOS
+EasyTypeFocus-Regular.ttf existing glyphs 2938 contours 6427 hint bytecode differences 0 changed tables head hhea maxp OS/2 hmtx cmap loca glyf post GDEF GPOS
+EasyTypeSans-Bold.ttf existing glyphs 2938 contours 6424 hint bytecode differences 0 changed tables head hhea maxp OS/2 hmtx cmap loca glyf post GDEF GPOS
+EasyTypeSans-BoldItalic.ttf existing glyphs 2902 contours 6293 hint bytecode differences 0 changed tables head hhea maxp OS/2 hmtx cmap loca glyf post GDEF GPOS
+EasyTypeSans-Italic.ttf existing glyphs 2902 contours 6296 hint bytecode differences 0 changed tables head hhea maxp hmtx cmap loca glyf post GDEF GPOS
+EasyTypeSans-Regular.ttf existing glyphs 2938 contours 6427 hint bytecode differences 0 changed tables head hhea maxp OS/2 hmtx cmap loca glyf post GDEF GPOS
+EasyTypeSteady-Bold.ttf existing glyphs 2938 contours 6424 hint bytecode differences 0 changed tables head hhea maxp OS/2 hmtx cmap loca glyf post GDEF GPOS
+EasyTypeSteady-BoldItalic.ttf existing glyphs 2902 contours 6293 hint bytecode differences 0 changed tables head hhea maxp OS/2 hmtx cmap loca glyf post GDEF GPOS
+EasyTypeSteady-Italic.ttf existing glyphs 2902 contours 6296 hint bytecode differences 0 changed tables head hhea maxp hmtx cmap loca glyf post GDEF GPOS
+EasyTypeSteady-Regular.ttf existing glyphs 2938 contours 6427 hint bytecode differences 0 changed tables head hhea maxp hmtx cmap loca glyf post GDEF GPOS

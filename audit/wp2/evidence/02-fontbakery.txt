@@ -1,0 +1,24 @@
+Start ... running 5 individual check executions.
+All fonts: googlefonts/family/equal_codepoint_coverage: FAIL [glyphset-diverges]
+EasyTypeSans-Bold.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeSans-BoldItalic.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeSans-Italic.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeSans-Regular.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+
+ ERROR: 0 FATAL: 0 FAIL: 5 WARN: 0 INFO: 0 SKIP: 0 PASS: 0
+Start ... running 5 individual check executions.
+All fonts: googlefonts/family/equal_codepoint_coverage: FAIL [glyphset-diverges]
+EasyTypeFocus-Bold.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeFocus-BoldItalic.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeFocus-Italic.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeFocus-Regular.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+
+ ERROR: 0 FATAL: 0 FAIL: 5 WARN: 0 INFO: 0 SKIP: 0 PASS: 0
+Start ... running 5 individual check executions.
+All fonts: googlefonts/family/equal_codepoint_coverage: FAIL [glyphset-diverges]
+EasyTypeSteady-Bold.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeSteady-BoldItalic.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeSteady-Italic.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeSteady-Regular.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+
+ ERROR: 0 FATAL: 0 FAIL: 5 WARN: 0 INFO: 0 SKIP: 0 PASS: 0

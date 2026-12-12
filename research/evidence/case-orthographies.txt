@@ -1,0 +1,55 @@
+U+2C65 LATIN SMALL LETTER A WITH STROKE ← U+023A uni023A
+  GF glyphsets: ['GF_Latin_Beyond']
+  GF web ranges: ['latin-ext']
+  missing: mandatory bases ['maz_Latn']; marks []; auxiliary []
+  existing: mandatory bases ['maz_Latn', 'str_Latn']; marks []; auxiliary []
+U+2C66 LATIN SMALL LETTER T WITH DIAGONAL STROKE ← U+023E uni023E
+  GF glyphsets: ['GF_Latin_Beyond']
+  GF web ranges: ['latin-ext']
+  missing: mandatory bases []; marks []; auxiliary []
+  existing: mandatory bases ['str_Latn']; marks []; auxiliary []
+U+A78D LATIN CAPITAL LETTER TURNED H ← U+0265 hturn
+  GF glyphsets: ['GF_Latin_African']
+  GF web ranges: ['latin-ext']
+  missing: mandatory bases ['dnj_Latn_LR']; marks []; auxiliary []
+  existing: mandatory bases ['dnj_Latn_LR']; marks []; auxiliary []
+U+A7AA LATIN CAPITAL LETTER H WITH HOOK ← U+0266 uni0266
+  GF glyphsets: ['GF_Latin_African']
+  GF web ranges: ['latin-ext']
+  missing: mandatory bases ['dno_Latn', 'mcn_Latn', 'nmz_Latn', 'pym_Latn']; marks []; auxiliary []
+  existing: mandatory bases ['dno_Latn', 'mcn_Latn', 'nmz_Latn', 'pym_Latn']; marks []; auxiliary []
+U+A7AE LATIN CAPITAL LETTER SMALL CAPITAL I ← U+026A i.sc
+  GF glyphsets: ['GF_Latin_African']
+  GF web ranges: ['latin-ext']
+  missing: mandatory bases ['kzc_Latn']; marks []; auxiliary []
+  existing: mandatory bases ['kzc_Latn']; marks []; auxiliary []
+U+A7AD LATIN CAPITAL LETTER L WITH BELT ← U+026C uni026C
+  GF glyphsets: []
+  GF web ranges: ['latin-ext']
+  missing: mandatory bases []; marks []; auxiliary ['coo_Latn', 'hur_Latn', 'thp_Latn']
+  existing: mandatory bases ['coo_Latn', 'hur_Latn']; marks []; auxiliary ['thp_Latn']
+U+A7B2 LATIN CAPITAL LETTER J WITH CROSSED-TAIL ← U+029D jcrosstail
+  GF glyphsets: ['GF_Latin_African']
+  GF web ranges: ['latin-ext']
+  missing: mandatory bases ['ikx_Latn']; marks []; auxiliary []
+  existing: mandatory bases ['ikx_Latn']; marks []; auxiliary []
+U+0377 GREEK SMALL LETTER PAMPHYLIAN DIGAMMA ← U+0376 uni0376
+  GF glyphsets: ['GF_Greek_Archaic']
+  GF web ranges: ['greek']
+  missing: mandatory bases []; marks []; auxiliary []
+  existing: mandatory bases []; marks []; auxiliary []
+U+03FB GREEK SMALL LETTER SAN ← U+03FA uni03FA
+  GF glyphsets: ['GF_Greek_Archaic']
+  GF web ranges: ['greek']
+  missing: mandatory bases []; marks []; auxiliary []
+  existing: mandatory bases []; marks []; auxiliary []
+U+052E CYRILLIC CAPITAL LETTER EL WITH DESCENDER ← U+052F uni052F
+  GF glyphsets: ['GF_Cyrillic_Pro']
+  GF web ranges: ['cyrillic-ext']
+  missing: mandatory bases ['itl_Cyrl', 'kca_Cyrl']; marks []; auxiliary []
+  existing: mandatory bases ['itl_Cyrl', 'kca_Cyrl']; marks []; auxiliary []
+U+214E TURNED SMALL F ← U+2132 Fturn
+  GF glyphsets: []
+  GF web ranges: ['math']
+  missing: mandatory bases []; marks []; auxiliary []
+  existing: mandatory bases []; marks []; auxiliary []

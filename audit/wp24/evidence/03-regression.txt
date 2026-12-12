@@ -1,0 +1,15 @@
+EasyTypeSans-Regular: zero advance, mark contours and 210 contextual shaping checks agree
+EasyTypeSans-Italic: zero advance, mark contours and 210 contextual shaping checks agree
+EasyTypeSans-Bold: zero advance, mark contours and 210 contextual shaping checks agree
+EasyTypeSans-BoldItalic: zero advance, mark contours and 210 contextual shaping checks agree
+EasyTypeFocus-Regular: zero advance, mark contours and 210 contextual shaping checks agree
+EasyTypeFocus-Italic: zero advance, mark contours and 210 contextual shaping checks agree
+EasyTypeFocus-Bold: zero advance, mark contours and 210 contextual shaping checks agree
+EasyTypeFocus-BoldItalic: zero advance, mark contours and 210 contextual shaping checks agree
+EasyTypeSteady-Regular: zero advance, mark contours and 210 contextual shaping checks agree
+EasyTypeSteady-Italic: zero advance, mark contours and 210 contextual shaping checks agree
+EasyTypeSteady-Bold: zero advance, mark contours and 210 contextual shaping checks agree
+EasyTypeSteady-BoldItalic: zero advance, mark contours and 210 contextual shaping checks agree
+144 HarfBuzz and FreeType cases match WP2 and the decoded WOFF2 candidate
+U+01C4 matches DŽ in outline geometry and advance, and renders at 12–48 ppem
+All seven Cyrillic vowels use the matching donor's acute anchor with positive clearance

@@ -1,0 +1,3 @@
+12 TTF and WOFF2 pairs agree on glyph order, cmap, metrics, and layout tables.
+TTF and decoded WOFF2: 0/144 shaping or raster differences.
+Chromium 156.0.8078.79: NBSP, narrow NBSP and soft hyphen pass in all 12 styles.

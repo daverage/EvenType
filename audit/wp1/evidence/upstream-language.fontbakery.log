@@ -1,0 +1,9 @@
+Start ... running 4 individual check executions.
+Inter-Bold.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+Inter-BoldItalic.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+Inter-Italic.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+Inter-Regular.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+
+ ERROR: 0 FATAL: 0 FAIL: 4 WARN: 0 INFO: 0 SKIP: 0 PASS: 0
+A report in JSON format has been saved to "/workspace/EasyType/audit/wp1/evidence/upstream-language.fontbakery.json"
+exit=1

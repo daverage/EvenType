@@ -1,0 +1,93 @@
+
+GoogleFonts/documentation/fontbakery-report-easytypefocus.html
+FontBakery version: 1.1.0
+{'ERROR': 8, 'FATAL': 0, 'FAIL': 0, 'WARN': 58, 'SKIP': 423, 'INFO': 25, 'PASS': 378}
+  alt_caron: WARN/decomposed-outline × 16
+  contour_count: WARN/contour-count × 4
+  fontdata_namecheck: ERROR/namecheck-service × 4
+  googlefonts/article/images: WARN/lacks-article × 4
+  googlefonts/glyphsets/shape_languages: ERROR/failed-check × 4
+  googlefonts/meta/script_lang_tags: WARN/lacks-meta-table × 4
+  googlefonts/metadata/unreachable_subsetting: WARN/unreachable-subsetting × 4
+  math_signs_width: WARN/width-outliers × 4
+  opentype/gdef_mark_chars: WARN/mark-chars × 4
+  ots: WARN/ots-sanitize-warn × 2
+  outline_colinear_vectors: WARN/found-colinear-vectors × 4
+  outline_direction: WARN/ccw-outer-contour × 2
+  outline_jaggy_segments: WARN/found-jaggy-segments × 4
+  outline_semi_vertical: WARN/found-semi-vertical × 2
+  overlapping_path_segments: WARN/overlapping-path-segments × 2
+  soft_dotted: WARN/soft-dotted × 4
+  stylisticset_description: WARN/missing-description × 4
+  unreachable_glyphs: WARN/unreachable-glyphs × 4
+  valid_glyphnames: WARN/legacy-long-names × 4
+
+GoogleFonts/documentation/fontbakery-report-easytypesans.html
+FontBakery version: 1.1.0
+{'ERROR': 8, 'FATAL': 0, 'FAIL': 0, 'WARN': 58, 'SKIP': 423, 'INFO': 25, 'PASS': 378}
+  alt_caron: WARN/decomposed-outline × 16
+  contour_count: WARN/contour-count × 4
+  fontdata_namecheck: ERROR/namecheck-service × 4
+  googlefonts/article/images: WARN/lacks-article × 4
+  googlefonts/glyphsets/shape_languages: ERROR/failed-check × 4
+  googlefonts/meta/script_lang_tags: WARN/lacks-meta-table × 4
+  googlefonts/metadata/unreachable_subsetting: WARN/unreachable-subsetting × 4
+  math_signs_width: WARN/width-outliers × 4
+  opentype/gdef_mark_chars: WARN/mark-chars × 4
+  ots: WARN/ots-sanitize-warn × 2
+  outline_colinear_vectors: WARN/found-colinear-vectors × 4
+  outline_direction: WARN/ccw-outer-contour × 2
+  outline_jaggy_segments: WARN/found-jaggy-segments × 4
+  outline_semi_vertical: WARN/found-semi-vertical × 2
+  overlapping_path_segments: WARN/overlapping-path-segments × 2
+  soft_dotted: WARN/soft-dotted × 4
+  stylisticset_description: WARN/missing-description × 4
+  unreachable_glyphs: WARN/unreachable-glyphs × 4
+  valid_glyphnames: WARN/legacy-long-names × 4
+
+GoogleFonts/documentation/fontbakery-report-easytypesteady.html
+FontBakery version: 1.1.0
+{'ERROR': 8, 'FATAL': 0, 'FAIL': 0, 'WARN': 58, 'SKIP': 423, 'INFO': 25, 'PASS': 378}
+  alt_caron: WARN/decomposed-outline × 16
+  contour_count: WARN/contour-count × 4
+  fontdata_namecheck: ERROR/namecheck-service × 4
+  googlefonts/article/images: WARN/lacks-article × 4
+  googlefonts/glyphsets/shape_languages: ERROR/failed-check × 4
+  googlefonts/meta/script_lang_tags: WARN/lacks-meta-table × 4
+  googlefonts/metadata/unreachable_subsetting: WARN/unreachable-subsetting × 4
+  math_signs_width: WARN/width-outliers × 4
+  opentype/gdef_mark_chars: WARN/mark-chars × 4
+  ots: WARN/ots-sanitize-warn × 2
+  outline_colinear_vectors: WARN/found-colinear-vectors × 4
+  outline_direction: WARN/ccw-outer-contour × 2
+  outline_jaggy_segments: WARN/found-jaggy-segments × 4
+  outline_semi_vertical: WARN/found-semi-vertical × 2
+  overlapping_path_segments: WARN/overlapping-path-segments × 2
+  soft_dotted: WARN/soft-dotted × 4
+  stylisticset_description: WARN/missing-description × 4
+  unreachable_glyphs: WARN/unreachable-glyphs × 4
+  valid_glyphnames: WARN/legacy-long-names × 4
+
+GoogleFonts/documentation/fontbakery-report.html
+FontBakery version: 1.1.0
+{'ERROR': 24, 'FATAL': 0, 'FAIL': 1, 'WARN': 174, 'SKIP': 1263, 'INFO': 73, 'PASS': 1109}
+  alt_caron: WARN/decomposed-outline × 48
+  contour_count: WARN/contour-count × 12
+  fontdata_namecheck: ERROR/namecheck-service × 12
+  googlefonts/article/images: WARN/lacks-article × 12
+  googlefonts/glyphsets/shape_languages: ERROR/failed-check × 12
+  googlefonts/meta/script_lang_tags: WARN/lacks-meta-table × 12
+  googlefonts/metadata/unreachable_subsetting: WARN/unreachable-subsetting × 12
+  math_signs_width: WARN/width-outliers × 12
+  opentype/family/consistent_family_name: FAIL/inconsistent-family-name × 1
+  opentype/gdef_mark_chars: WARN/mark-chars × 12
+  ots: WARN/ots-sanitize-warn × 6
+  outline_colinear_vectors: WARN/found-colinear-vectors × 12
+  outline_direction: WARN/ccw-outer-contour × 6
+  outline_jaggy_segments: WARN/found-jaggy-segments × 12
+  outline_semi_vertical: WARN/found-semi-vertical × 6
+  overlapping_path_segments: WARN/overlapping-path-segments × 6
+  soft_dotted: WARN/soft-dotted × 12
+  stylisticset_description: WARN/missing-description × 12
+  unreachable_glyphs: WARN/unreachable-glyphs × 12
+  valid_glyphnames: WARN/legacy-long-names × 12

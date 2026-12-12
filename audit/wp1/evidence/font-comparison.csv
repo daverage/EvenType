@@ -1,0 +1,85 @@
+comparison,font,identical_file,same_glyph_order,inventory_difference,cmap_difference,hmtx_difference,outline_difference,program_difference,raw_table_differences
+committed-vs-rebuilt-ttf,EasyTypeSans-Regular,False,True,0,0,0,0,0,GSUB head
+committed-ttf-vs-woff2,EasyTypeSans-Regular,False,True,0,0,0,0,0,glyf head loca
+rebuilt-ttf-vs-woff2,EasyTypeSans-Regular,False,True,0,0,0,0,0,glyf head loca
+committed-vs-package-family,EasyTypeSans-Regular,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-package-ttf,EasyTypeSans-Regular,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+package-ttf-vs-woff2,EasyTypeSans-Regular,False,False,3743,2653,0,1,1,GDEF GPOS GSUB OS/2 STAT cmap glyf head hhea hmtx loca maxp name post
+committed-vs-v1-ttf,EasyTypeSans-Regular,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-rebuilt-ttf,EasyTypeSans-Italic,False,True,0,0,0,0,0,GSUB head
+committed-ttf-vs-woff2,EasyTypeSans-Italic,False,True,0,0,0,0,0,glyf head loca
+rebuilt-ttf-vs-woff2,EasyTypeSans-Italic,False,True,0,0,0,0,0,glyf head loca
+committed-vs-package-family,EasyTypeSans-Italic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-package-ttf,EasyTypeSans-Italic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+package-ttf-vs-woff2,EasyTypeSans-Italic,False,False,3764,2653,0,1,1,GDEF GPOS GSUB OS/2 cmap glyf head hhea hmtx loca maxp name post
+committed-vs-v1-ttf,EasyTypeSans-Italic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-rebuilt-ttf,EasyTypeSans-Bold,False,True,0,0,0,0,0,GSUB head
+committed-ttf-vs-woff2,EasyTypeSans-Bold,False,True,0,0,0,0,0,glyf head loca
+rebuilt-ttf-vs-woff2,EasyTypeSans-Bold,False,True,0,0,0,0,0,glyf head loca
+committed-vs-package-family,EasyTypeSans-Bold,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-package-ttf,EasyTypeSans-Bold,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+package-ttf-vs-woff2,EasyTypeSans-Bold,False,False,3743,2653,0,1,1,GDEF GPOS GSUB OS/2 STAT cmap glyf head hhea hmtx loca maxp name post
+committed-vs-v1-ttf,EasyTypeSans-Bold,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-rebuilt-ttf,EasyTypeSans-BoldItalic,False,True,0,0,0,0,0,GSUB head
+committed-ttf-vs-woff2,EasyTypeSans-BoldItalic,False,True,0,0,0,0,0,glyf head loca
+rebuilt-ttf-vs-woff2,EasyTypeSans-BoldItalic,False,True,0,0,0,0,0,glyf head loca
+committed-vs-package-family,EasyTypeSans-BoldItalic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-package-ttf,EasyTypeSans-BoldItalic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+package-ttf-vs-woff2,EasyTypeSans-BoldItalic,False,False,3764,2653,0,1,1,GDEF GPOS GSUB OS/2 cmap glyf head hhea hmtx loca maxp name post
+committed-vs-v1-ttf,EasyTypeSans-BoldItalic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-rebuilt-ttf,EasyTypeFocus-Regular,False,True,0,0,0,0,0,GSUB head
+committed-ttf-vs-woff2,EasyTypeFocus-Regular,False,True,0,0,0,0,0,glyf head loca
+rebuilt-ttf-vs-woff2,EasyTypeFocus-Regular,False,True,0,0,0,0,0,glyf head loca
+committed-vs-package-family,EasyTypeFocus-Regular,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-package-ttf,EasyTypeFocus-Regular,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+package-ttf-vs-woff2,EasyTypeFocus-Regular,False,False,3743,2653,0,1,1,GDEF GPOS GSUB OS/2 STAT cmap glyf head hhea hmtx loca maxp name post
+committed-vs-v1-ttf,EasyTypeFocus-Regular,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-rebuilt-ttf,EasyTypeFocus-Italic,False,True,0,0,0,0,0,GSUB head
+committed-ttf-vs-woff2,EasyTypeFocus-Italic,False,True,0,0,0,0,0,glyf head loca
+rebuilt-ttf-vs-woff2,EasyTypeFocus-Italic,False,True,0,0,0,0,0,glyf head loca
+committed-vs-package-family,EasyTypeFocus-Italic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-package-ttf,EasyTypeFocus-Italic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+package-ttf-vs-woff2,EasyTypeFocus-Italic,False,False,3764,2653,0,1,1,GDEF GPOS GSUB OS/2 cmap glyf head hhea hmtx loca maxp name post
+committed-vs-v1-ttf,EasyTypeFocus-Italic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-rebuilt-ttf,EasyTypeFocus-Bold,False,True,0,0,0,0,0,GSUB head
+committed-ttf-vs-woff2,EasyTypeFocus-Bold,False,True,0,0,0,0,0,glyf head loca
+rebuilt-ttf-vs-woff2,EasyTypeFocus-Bold,False,True,0,0,0,0,0,glyf head loca
+committed-vs-package-family,EasyTypeFocus-Bold,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-package-ttf,EasyTypeFocus-Bold,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+package-ttf-vs-woff2,EasyTypeFocus-Bold,False,False,3743,2653,0,1,1,GDEF GPOS GSUB OS/2 STAT cmap glyf head hhea hmtx loca maxp name post
+committed-vs-v1-ttf,EasyTypeFocus-Bold,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-rebuilt-ttf,EasyTypeFocus-BoldItalic,False,True,0,0,0,0,0,GSUB head
+committed-ttf-vs-woff2,EasyTypeFocus-BoldItalic,False,True,0,0,0,0,0,glyf head loca
+rebuilt-ttf-vs-woff2,EasyTypeFocus-BoldItalic,False,True,0,0,0,0,0,glyf head loca
+committed-vs-package-family,EasyTypeFocus-BoldItalic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-package-ttf,EasyTypeFocus-BoldItalic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+package-ttf-vs-woff2,EasyTypeFocus-BoldItalic,False,False,3764,2653,0,1,1,GDEF GPOS GSUB OS/2 cmap glyf head hhea hmtx loca maxp name post
+committed-vs-v1-ttf,EasyTypeFocus-BoldItalic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-rebuilt-ttf,EasyTypeSteady-Regular,False,True,0,0,0,0,0,GSUB head
+committed-ttf-vs-woff2,EasyTypeSteady-Regular,False,True,0,0,0,0,0,glyf head loca
+rebuilt-ttf-vs-woff2,EasyTypeSteady-Regular,False,True,0,0,0,0,0,glyf head loca
+committed-vs-package-family,EasyTypeSteady-Regular,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-package-ttf,EasyTypeSteady-Regular,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+package-ttf-vs-woff2,EasyTypeSteady-Regular,False,False,3743,2653,0,1,1,GDEF GPOS GSUB OS/2 STAT cmap glyf head hhea hmtx loca maxp name post
+committed-vs-v1-ttf,EasyTypeSteady-Regular,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-rebuilt-ttf,EasyTypeSteady-Italic,False,True,0,0,0,0,0,GSUB head
+committed-ttf-vs-woff2,EasyTypeSteady-Italic,False,True,0,0,0,0,0,glyf head loca
+rebuilt-ttf-vs-woff2,EasyTypeSteady-Italic,False,True,0,0,0,0,0,glyf head loca
+committed-vs-package-family,EasyTypeSteady-Italic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-package-ttf,EasyTypeSteady-Italic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+package-ttf-vs-woff2,EasyTypeSteady-Italic,False,False,3764,2653,0,1,1,GDEF GPOS GSUB OS/2 cmap glyf head hhea hmtx loca maxp name post
+committed-vs-v1-ttf,EasyTypeSteady-Italic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-rebuilt-ttf,EasyTypeSteady-Bold,False,True,0,0,0,0,0,GSUB head
+committed-ttf-vs-woff2,EasyTypeSteady-Bold,False,True,0,0,0,0,0,glyf head loca
+rebuilt-ttf-vs-woff2,EasyTypeSteady-Bold,False,True,0,0,0,0,0,glyf head loca
+committed-vs-package-family,EasyTypeSteady-Bold,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-package-ttf,EasyTypeSteady-Bold,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+package-ttf-vs-woff2,EasyTypeSteady-Bold,False,False,3743,2653,0,1,1,GDEF GPOS GSUB OS/2 STAT cmap glyf head hhea hmtx loca maxp name post
+committed-vs-v1-ttf,EasyTypeSteady-Bold,False,False,3334,2174,1699,1687,1685,GDEF GPOS GSUB OS/2 STAT cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-rebuilt-ttf,EasyTypeSteady-BoldItalic,False,True,0,0,0,0,0,GSUB head
+committed-ttf-vs-woff2,EasyTypeSteady-BoldItalic,False,True,0,0,0,0,0,glyf head loca
+rebuilt-ttf-vs-woff2,EasyTypeSteady-BoldItalic,False,True,0,0,0,0,0,glyf head loca
+committed-vs-package-family,EasyTypeSteady-BoldItalic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+committed-vs-package-ttf,EasyTypeSteady-BoldItalic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep
+package-ttf-vs-woff2,EasyTypeSteady-BoldItalic,False,False,3764,2653,0,1,1,GDEF GPOS GSUB OS/2 cmap glyf head hhea hmtx loca maxp name post
+committed-vs-v1-ttf,EasyTypeSteady-BoldItalic,False,False,3312,2138,1699,1687,1687,GDEF GPOS GSUB OS/2 cmap cvt  fpgm glyf head hhea hmtx loca maxp name post prep

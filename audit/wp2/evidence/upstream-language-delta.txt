@@ -1,0 +1,18 @@
+EasyTypeFocus-Bold.ttf newly reported attachment sequences: œ̋ Ɯ̋ Ʌ̋ ɤ̋ Ɤ̋
+EasyTypeFocus-BoldItalic.ttf newly reported attachment sequences: œ̋ Ɯ̋ Ʌ̋ ɤ̋ Ɤ̋
+EasyTypeFocus-Italic.ttf newly reported attachment sequences: œ̋ Ɯ̋ Ʌ̋ ɤ̋ Ɤ̋
+EasyTypeFocus-Regular.ttf newly reported attachment sequences: œ̋ Ɯ̋ Ʌ̋ ɤ̋ Ɤ̋
+EasyTypeSans-Bold.ttf newly reported attachment sequences: œ̋ Ɯ̋ Ʌ̋ ɤ̋ Ɤ̋
+EasyTypeSans-BoldItalic.ttf newly reported attachment sequences: œ̋ Ɯ̋ Ʌ̋ ɤ̋ Ɤ̋
+EasyTypeSans-Italic.ttf newly reported attachment sequences: œ̋ Ɯ̋ Ʌ̋ ɤ̋ Ɤ̋
+EasyTypeSans-Regular.ttf newly reported attachment sequences: œ̋ Ɯ̋ Ʌ̋ ɤ̋ Ɤ̋
+EasyTypeSteady-Bold.ttf newly reported attachment sequences: œ̋ Ɯ̋ Ʌ̋ ɤ̋ Ɤ̋
+EasyTypeSteady-BoldItalic.ttf newly reported attachment sequences: œ̋ Ɯ̋ Ʌ̋ ɤ̋ Ɤ̋
+EasyTypeSteady-Italic.ttf newly reported attachment sequences: œ̋ Ɯ̋ Ʌ̋ ɤ̋ Ɤ̋
+EasyTypeSteady-Regular.ttf newly reported attachment sequences: œ̋ Ɯ̋ Ʌ̋ ɤ̋ Ɤ̋
+U+030B had no glyph in the Inter inputs. Existing acute attachment limitations can be checked on the same bases.
+U+0153 Inter acute: [('oe', 2047, 0, 0), ('acutecomb', 0, 0, 0)] corrected double acute: [('oe', 2170, 0, 0), ('uni030B', 0, 0, 0)]
+U+019C Inter acute: [('mcapturn', 1859, 0, 0), ('acutecomb', 0, 0, 0)] corrected double acute: [('mcapturn', 1971, 0, 0), ('uni030B', 0, 0, 0)]
+U+0245 Inter acute: [('uni0245', 1486, 0, 0), ('acutecomb', 0, 0, 0)] corrected double acute: [('uni0245', 1575, 0, 0), ('uni030B', 0, 0, 0)]
+U+0264 Inter acute: [('babygamma', 1481, 0, 0), ('acutecomb', 0, 0, 0)] corrected double acute: [('babygamma', 1570, 0, 0), ('uni030B', 0, 0, 0)]
+U+A7CB Inter acute: [('.notdef', 1344, 0, 0), ('acutecomb', 0, 0, 0)] corrected double acute: [('.notdef', 1425, 0, 0), ('uni030B', 0, 0, 0)]

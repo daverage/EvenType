@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/workspace/EvenType-WP2/audit/wp2/check_baked_layout.py", line 23, in <module>
+    main()
+  File "/workspace/EvenType-WP2/audit/wp2/check_baked_layout.py", line 18, in main
+    assert [g[1:] for g in default] == [g[1:] for g in alternate], (stem, text, default, alternate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('EasyTypeSans-Regular', 'lo', [('l', 588, 0, 0), ('o', 1299, 0, 0)], [('l.ss02', 568, 0, 0), ('o', 1299, 0, 0)])

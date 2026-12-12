@@ -1,0 +1,1529 @@
+{
+  "chromium": "156.0.8078.79",
+  "fonts": {
+    "EasyTypeSans-Regular": {
+      "space": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 26.34375
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": 1,
+            "width": 24.96875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "nbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 26.34375
+          },
+          {
+            "line": 1,
+            "width": 11.34375
+          },
+          {
+            "line": 1,
+            "width": 24.984375
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "narrowNbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 26.34375
+          },
+          {
+            "line": 1,
+            "width": 6.9375
+          },
+          {
+            "line": 1,
+            "width": 24.96875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "softHyphenWide": {
+        "lineCount": 1,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 12.375
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": -0.0,
+            "width": 21.453125
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      },
+      "softHyphenWrapped": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 12.375
+          },
+          {
+            "line": -0.0,
+            "width": 13.6875
+          },
+          {
+            "line": 1,
+            "width": 21.453125
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Regular",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    "EasyTypeSans-Italic": {
+      "space": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 26.34375
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": 1,
+            "width": 24.96875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Italic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "nbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 26.34375
+          },
+          {
+            "line": 1,
+            "width": 11.34375
+          },
+          {
+            "line": 1,
+            "width": 24.984375
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Italic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "narrowNbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 26.34375
+          },
+          {
+            "line": 1,
+            "width": 6.9375
+          },
+          {
+            "line": 1,
+            "width": 24.96875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Italic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "softHyphenWide": {
+        "lineCount": 1,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 12.40625
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": -0.0,
+            "width": 21.46875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Italic",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      },
+      "softHyphenWrapped": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 12.40625
+          },
+          {
+            "line": -0.0,
+            "width": 13.6875
+          },
+          {
+            "line": 1,
+            "width": 21.453125
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Italic",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    "EasyTypeSans-Bold": {
+      "space": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 28.5
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": 1,
+            "width": 25.25
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Bold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "nbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 28.5
+          },
+          {
+            "line": 1,
+            "width": 9.5625
+          },
+          {
+            "line": 1,
+            "width": 25.25
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Bold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "narrowNbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 28.5
+          },
+          {
+            "line": 1,
+            "width": 6.015625
+          },
+          {
+            "line": 1,
+            "width": 25.25
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Bold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "softHyphenWide": {
+        "lineCount": 1,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 13.953125
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": -0.0,
+            "width": 22.984375
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Bold",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      },
+      "softHyphenWrapped": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 13.859375
+          },
+          {
+            "line": -0.0,
+            "width": 17.328125
+          },
+          {
+            "line": 1,
+            "width": 23
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-Bold",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    "EasyTypeSans-BoldItalic": {
+      "space": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 28.515625
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": 1,
+            "width": 25.25
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "nbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 28.5
+          },
+          {
+            "line": 1,
+            "width": 9.5625
+          },
+          {
+            "line": 1,
+            "width": 25.25
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "narrowNbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 28.5
+          },
+          {
+            "line": 1,
+            "width": 6.015625
+          },
+          {
+            "line": 1,
+            "width": 25.25
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "softHyphenWide": {
+        "lineCount": 1,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 13.984375
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": -0.0,
+            "width": 22.984375
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      },
+      "softHyphenWrapped": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 13.90625
+          },
+          {
+            "line": -0.0,
+            "width": 17.328125
+          },
+          {
+            "line": 1,
+            "width": 23
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Sans",
+            "postScriptName": "EasyTypeSans-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    "EasyTypeFocus-Regular": {
+      "space": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 28.328125
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": 1,
+            "width": 26.859375
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Regular",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "nbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 28.328125
+          },
+          {
+            "line": 1,
+            "width": 12.5625
+          },
+          {
+            "line": 1,
+            "width": 26.875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Regular",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "narrowNbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 28.328125
+          },
+          {
+            "line": 1,
+            "width": 7.46875
+          },
+          {
+            "line": 1,
+            "width": 26.875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Regular",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "softHyphenWide": {
+        "lineCount": 1,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 13.296875
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": -0.0,
+            "width": 23.078125
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Regular",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      },
+      "softHyphenWrapped": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 13.296875
+          },
+          {
+            "line": -0.0,
+            "width": 14.71875
+          },
+          {
+            "line": 1,
+            "width": 23.078125
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Regular",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    "EasyTypeFocus-Italic": {
+      "space": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 28.328125
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": 1,
+            "width": 26.859375
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Italic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "nbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 28.328125
+          },
+          {
+            "line": 1,
+            "width": 12.5625
+          },
+          {
+            "line": 1,
+            "width": 26.875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Italic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "narrowNbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 28.328125
+          },
+          {
+            "line": 1,
+            "width": 7.46875
+          },
+          {
+            "line": 1,
+            "width": 26.875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Italic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "softHyphenWide": {
+        "lineCount": 1,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 13.34375
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": -0.0,
+            "width": 23.0625
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Italic",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      },
+      "softHyphenWrapped": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 13.34375
+          },
+          {
+            "line": -0.0,
+            "width": 14.71875
+          },
+          {
+            "line": 1,
+            "width": 23.078125
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Italic",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    "EasyTypeFocus-Bold": {
+      "space": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 30.65625
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": 1,
+            "width": 27.171875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Bold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "nbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 30.640625
+          },
+          {
+            "line": 1,
+            "width": 10.578125
+          },
+          {
+            "line": 1,
+            "width": 27.171875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Bold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "narrowNbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 30.640625
+          },
+          {
+            "line": 1,
+            "width": 6.46875
+          },
+          {
+            "line": 1,
+            "width": 27.171875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Bold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "softHyphenWide": {
+        "lineCount": 1,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 14.984375
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": -0.0,
+            "width": 24.734375
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Bold",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      },
+      "softHyphenWrapped": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 14.90625
+          },
+          {
+            "line": -0.0,
+            "width": 18.625
+          },
+          {
+            "line": 1,
+            "width": 24.734375
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-Bold",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    "EasyTypeFocus-BoldItalic": {
+      "space": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 30.640625
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": 1,
+            "width": 27.171875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "nbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 30.640625
+          },
+          {
+            "line": 1,
+            "width": 10.578125
+          },
+          {
+            "line": 1,
+            "width": 27.171875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "narrowNbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 30.640625
+          },
+          {
+            "line": 1,
+            "width": 6.46875
+          },
+          {
+            "line": 1,
+            "width": 27.171875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "softHyphenWide": {
+        "lineCount": 1,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 15.03125
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": -0.0,
+            "width": 24.71875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      },
+      "softHyphenWrapped": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 14.9375
+          },
+          {
+            "line": -0.0,
+            "width": 18.625
+          },
+          {
+            "line": 1,
+            "width": 24.734375
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Focus",
+            "postScriptName": "EasyTypeFocus-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    "EasyTypeSteady-Regular": {
+      "space": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 30.328125
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": 1,
+            "width": 28.75
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Regular",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "nbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 30.3125
+          },
+          {
+            "line": 1,
+            "width": 13.375
+          },
+          {
+            "line": 1,
+            "width": 28.75
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Regular",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "narrowNbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 30.3125
+          },
+          {
+            "line": 1,
+            "width": 8
+          },
+          {
+            "line": 1,
+            "width": 28.75
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Regular",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "softHyphenWide": {
+        "lineCount": 1,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 14.234375
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": -0.0,
+            "width": 24.6875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Regular",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      },
+      "softHyphenWrapped": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 14.234375
+          },
+          {
+            "line": -0.0,
+            "width": 15.734375
+          },
+          {
+            "line": 1,
+            "width": 24.6875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Regular",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    "EasyTypeSteady-Italic": {
+      "space": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 30.3125
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": 1,
+            "width": 28.75
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Italic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "nbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 30.3125
+          },
+          {
+            "line": 1,
+            "width": 13.375
+          },
+          {
+            "line": 1,
+            "width": 28.75
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Italic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "narrowNbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 30.3125
+          },
+          {
+            "line": 1,
+            "width": 8
+          },
+          {
+            "line": 1,
+            "width": 28.75
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Italic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "softHyphenWide": {
+        "lineCount": 1,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 14.296875
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": -0.0,
+            "width": 24.6875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Italic",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      },
+      "softHyphenWrapped": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 14.296875
+          },
+          {
+            "line": -0.0,
+            "width": 15.734375
+          },
+          {
+            "line": 1,
+            "width": 24.6875
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Italic",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    "EasyTypeSteady-Bold": {
+      "space": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 32.796875
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": 1,
+            "width": 29.0625
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Bold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "nbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 32.796875
+          },
+          {
+            "line": 1,
+            "width": 11.265625
+          },
+          {
+            "line": 1,
+            "width": 29.0625
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Bold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "narrowNbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 32.796875
+          },
+          {
+            "line": 1,
+            "width": 6.921875
+          },
+          {
+            "line": 1,
+            "width": 29.0625
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Bold",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "softHyphenWide": {
+        "lineCount": 1,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 16.046875
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": -0.0,
+            "width": 26.453125
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Bold",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      },
+      "softHyphenWrapped": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 15.953125
+          },
+          {
+            "line": -0.0,
+            "width": 19.921875
+          },
+          {
+            "line": 1,
+            "width": 26.453125
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-Bold",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    },
+    "EasyTypeSteady-BoldItalic": {
+      "space": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 32.796875
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": 1,
+            "width": 29.0625
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "nbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 32.796875
+          },
+          {
+            "line": 1,
+            "width": 11.265625
+          },
+          {
+            "line": 1,
+            "width": 29.0625
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "narrowNbsp": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": 1,
+            "width": 32.796875
+          },
+          {
+            "line": 1,
+            "width": 6.921875
+          },
+          {
+            "line": 1,
+            "width": 29.0625
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 7
+          }
+        ]
+      },
+      "softHyphenWide": {
+        "lineCount": 1,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 16.078125
+          },
+          {
+            "line": -0.0,
+            "width": 0
+          },
+          {
+            "line": -0.0,
+            "width": 26.4375
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 16
+          }
+        ]
+      },
+      "softHyphenWrapped": {
+        "lineCount": 2,
+        "characters": [
+          {
+            "line": -0.0,
+            "width": 15.984375
+          },
+          {
+            "line": -0.0,
+            "width": 19.921875
+          },
+          {
+            "line": 1,
+            "width": 26.453125
+          }
+        ],
+        "fonts": [
+          {
+            "familyName": "Easy Type Steady",
+            "postScriptName": "EasyTypeSteady-BoldItalic",
+            "isCustomFont": true,
+            "glyphCount": 17
+          }
+        ]
+      }
+    }
+  }
+}

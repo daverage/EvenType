@@ -1,0 +1,21 @@
+Start ... running 9 individual check executions.
+EasyTypeSans-Bold.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeSans-BoldItalic.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeSans-Italic.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeSans-Regular.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+
+ ERROR: 0 FATAL: 0 FAIL: 0 WARN: 4 INFO: 0 SKIP: 0 PASS: 5
+Start ... running 9 individual check executions.
+EasyTypeFocus-Bold.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeFocus-BoldItalic.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeFocus-Italic.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeFocus-Regular.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+
+ ERROR: 0 FATAL: 0 FAIL: 0 WARN: 4 INFO: 0 SKIP: 0 PASS: 5
+Start ... running 9 individual check executions.
+EasyTypeSteady-Bold.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeSteady-BoldItalic.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeSteady-Italic.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeSteady-Regular.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+
+ ERROR: 0 FATAL: 0 FAIL: 0 WARN: 4 INFO: 0 SKIP: 0 PASS: 5

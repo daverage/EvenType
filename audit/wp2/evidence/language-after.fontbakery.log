@@ -1,0 +1,17 @@
+Start ... running 12 individual check executions.
+EasyTypeFocus-Bold.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+EasyTypeFocus-BoldItalic.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+EasyTypeFocus-Italic.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+EasyTypeFocus-Regular.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+EasyTypeSans-Bold.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+EasyTypeSans-BoldItalic.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+EasyTypeSans-Italic.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+EasyTypeSans-Regular.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+EasyTypeSteady-Bold.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+EasyTypeSteady-BoldItalic.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+EasyTypeSteady-Italic.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+EasyTypeSteady-Regular.ttf: googlefonts/glyphsets/shape_languages: FAIL [warning-language-shaping, failed-language-shaping]
+
+ ERROR: 0 FATAL: 0 FAIL: 12 WARN: 0 INFO: 0 SKIP: 0 PASS: 0
+A report in JSON format has been saved to "/workspace/EvenType-WP2/audit/wp2/evidence/language-after.fontbakery.json"
+exit=1

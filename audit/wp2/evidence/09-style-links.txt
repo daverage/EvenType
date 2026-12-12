@@ -1,0 +1,12 @@
+EasyTypeFocus-Bold.ttf style links and STAT pass
+EasyTypeFocus-BoldItalic.ttf style links and STAT pass
+EasyTypeFocus-Italic.ttf style links and STAT pass
+EasyTypeFocus-Regular.ttf style links and STAT pass
+EasyTypeSans-Bold.ttf style links and STAT pass
+EasyTypeSans-BoldItalic.ttf style links and STAT pass
+EasyTypeSans-Italic.ttf style links and STAT pass
+EasyTypeSans-Regular.ttf style links and STAT pass
+EasyTypeSteady-Bold.ttf style links and STAT pass
+EasyTypeSteady-BoldItalic.ttf style links and STAT pass
+EasyTypeSteady-Italic.ttf style links and STAT pass
+EasyTypeSteady-Regular.ttf style links and STAT pass

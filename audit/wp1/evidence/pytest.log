@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- /workspace/easytype-audit-venv/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/EasyType
+plugins: platformdirs-4.14.10
+collecting ... collected 17 items
+
+tests/test_font.py::TestStemPositionEnum::test_enum_values_are_strings PASSED [  5%]
+tests/test_font.py::TestStemPositionEnum::test_all_map_entries_are_enum PASSED [ 11%]
+tests/test_font.py::TestStemPositionEnum::test_no_bare_string_positions PASSED [ 17%]
+tests/test_font.py::TestInterZipValidation::test_valid_zip_passes PASSED [ 23%]
+tests/test_font.py::TestInterZipValidation::test_missing_file_returns_false PASSED [ 29%]
+tests/test_font.py::TestInterZipValidation::test_corrupt_file_returns_false PASSED [ 35%]
+tests/test_font.py::TestInterZipValidation::test_truncated_zip_returns_false PASSED [ 41%]
+tests/test_font.py::TestApplyComfortSpacing::test_letter_spacing_scales_advance_widths PASSED [ 47%]
+tests/test_font.py::TestApplyComfortSpacing::test_space_uses_word_factor PASSED [ 52%]
+tests/test_font.py::TestApplyComfortSpacing::test_advance_widths_are_never_zero PASSED [ 58%]
+tests/test_font.py::TestRaiseXheight::test_xheight_is_scaled PASSED      [ 64%]
+tests/test_font.py::TestRaiseXheight::test_noop_at_factor_one PASSED     [ 70%]
+tests/test_font.py::TestRaiseXheight::test_raises_on_zero_xheight PASSED [ 76%]
+tests/test_font.py::TestWoff2BinaryDetection::test_env_var_takes_precedence PASSED [ 82%]
+tests/test_font.py::TestWoff2BinaryDetection::test_no_hardcoded_homebrew_path PASSED [ 88%]
+tests/test_font.py::TestFamilyConfig::test_all_families_present PASSED   [ 94%]
+tests/test_font.py::TestFamilyConfig::test_parameter_ordering PASSED     [100%]
+
+============================== 17 passed in 0.28s ==============================

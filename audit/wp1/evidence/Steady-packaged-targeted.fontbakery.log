@@ -1,0 +1,18 @@
+Start ... running 33 individual check executions.
+All fonts: opentype/STAT/ital_axis: FAIL [missing-ital-axis, None, no-stat]
+EasyTypeSteady-Bold.ttf: googlefonts/description/valid_html: FAIL [html-tag]
+EasyTypeSteady-BoldItalic.ttf: googlefonts/description/valid_html: FAIL [html-tag]
+EasyTypeSteady-Italic.ttf: googlefonts/description/valid_html: FAIL [html-tag]
+EasyTypeSteady-Regular.ttf: googlefonts/description/valid_html: FAIL [html-tag]
+EasyTypeSteady-Bold.ttf: googlefonts/metadata/copyright: FAIL [inconsistency]
+EasyTypeSteady-BoldItalic.ttf: googlefonts/metadata/copyright: FAIL [inconsistency]
+EasyTypeSteady-Italic.ttf: googlefonts/metadata/copyright: FAIL [inconsistency]
+EasyTypeSteady-Regular.ttf: googlefonts/metadata/copyright: FAIL [inconsistency]
+EasyTypeSteady-Bold.ttf: googlefonts/name/license: FAIL [wrong]
+EasyTypeSteady-BoldItalic.ttf: googlefonts/name/license: FAIL [wrong]
+EasyTypeSteady-Italic.ttf: googlefonts/name/license: FAIL [wrong]
+EasyTypeSteady-Regular.ttf: googlefonts/name/license: FAIL [wrong]
+
+ ERROR: 0 FATAL: 0 FAIL: 13 WARN: 0 INFO: 0 SKIP: 8 PASS: 12
+A report in JSON format has been saved to "/workspace/EasyType/audit/wp1/evidence/Steady-packaged-targeted.fontbakery.json"
+exit=1

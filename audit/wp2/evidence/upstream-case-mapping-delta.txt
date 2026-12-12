@@ -1,0 +1,12 @@
+EasyTypeSans-Bold.ttf 12 missing-case pairs identical to Inter
+EasyTypeSans-BoldItalic.ttf 12 missing-case pairs identical to Inter
+EasyTypeSans-Italic.ttf 12 missing-case pairs identical to Inter
+EasyTypeSans-Regular.ttf 12 missing-case pairs identical to Inter
+EasyTypeFocus-Bold.ttf 12 missing-case pairs identical to Inter
+EasyTypeFocus-BoldItalic.ttf 12 missing-case pairs identical to Inter
+EasyTypeFocus-Italic.ttf 12 missing-case pairs identical to Inter
+EasyTypeFocus-Regular.ttf 12 missing-case pairs identical to Inter
+EasyTypeSteady-Bold.ttf 12 missing-case pairs identical to Inter
+EasyTypeSteady-BoldItalic.ttf 12 missing-case pairs identical to Inter
+EasyTypeSteady-Italic.ttf 12 missing-case pairs identical to Inter
+EasyTypeSteady-Regular.ttf 12 missing-case pairs identical to Inter

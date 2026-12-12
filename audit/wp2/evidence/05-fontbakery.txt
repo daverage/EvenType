@@ -1,0 +1,21 @@
+Start ... running 8 individual check executions.
+EasyTypeSans-Bold.ttf: contour_count: WARN [contour-count]
+EasyTypeSans-BoldItalic.ttf: contour_count: WARN [contour-count]
+EasyTypeSans-Italic.ttf: contour_count: WARN [contour-count]
+EasyTypeSans-Regular.ttf: contour_count: WARN [contour-count]
+
+ ERROR: 0 FATAL: 0 FAIL: 0 WARN: 4 INFO: 0 SKIP: 0 PASS: 4
+Start ... running 8 individual check executions.
+EasyTypeFocus-Bold.ttf: contour_count: WARN [contour-count]
+EasyTypeFocus-BoldItalic.ttf: contour_count: WARN [contour-count]
+EasyTypeFocus-Italic.ttf: contour_count: WARN [contour-count]
+EasyTypeFocus-Regular.ttf: contour_count: WARN [contour-count]
+
+ ERROR: 0 FATAL: 0 FAIL: 0 WARN: 4 INFO: 0 SKIP: 0 PASS: 4
+Start ... running 8 individual check executions.
+EasyTypeSteady-Bold.ttf: contour_count: WARN [contour-count]
+EasyTypeSteady-BoldItalic.ttf: contour_count: WARN [contour-count]
+EasyTypeSteady-Italic.ttf: contour_count: WARN [contour-count]
+EasyTypeSteady-Regular.ttf: contour_count: WARN [contour-count]
+
+ ERROR: 0 FATAL: 0 FAIL: 0 WARN: 4 INFO: 0 SKIP: 0 PASS: 4

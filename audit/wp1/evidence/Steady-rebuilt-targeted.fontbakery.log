@@ -1,0 +1,18 @@
+Start ... running 31 individual check executions.
+All fonts: opentype/family/underline_thickness: FAIL [inconsistent-underline-thickness]
+EasyTypeSteady-Bold.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeSteady-BoldItalic.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeSteady-Italic.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+EasyTypeSteady-Regular.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+All fonts: opentype/STAT/ital_axis: FAIL [no-stat]
+All fonts: family/vertical_metrics: FAIL [usWinAscent-mismatch, usWinDescent-mismatch]
+EasyTypeSteady-Italic.ttf: family/win_ascent_and_descent: FAIL [descent, ascent]
+EasyTypeSteady-Regular.ttf: family/win_ascent_and_descent: FAIL [descent, ascent]
+EasyTypeSteady-Bold.ttf: googlefonts/name/license_url: WARN [http-in-description, None]
+EasyTypeSteady-BoldItalic.ttf: googlefonts/name/license_url: WARN [http-in-description, None]
+EasyTypeSteady-Italic.ttf: googlefonts/name/license_url: WARN [http-in-description, None]
+EasyTypeSteady-Regular.ttf: googlefonts/name/license_url: WARN [http-in-description, None]
+
+ ERROR: 0 FATAL: 0 FAIL: 5 WARN: 8 INFO: 0 SKIP: 16 PASS: 2
+A report in JSON format has been saved to "/workspace/EasyType/audit/wp1/evidence/Steady-rebuilt-targeted.fontbakery.json"
+exit=1

@@ -1,0 +1,22 @@
+ -:  -------- >  1:  8ec63816 Rebrand active assets as EvenType and stage release packaging
+ 1:  2b3577d4 =  2:  1f56adc3 Construct capital Cyrillic EL with Inter’s matching descender
+ 2:  590f84d5 =  3:  8109ed3e Attach Cyrillic stress and breve on three previously unanchored bases
+ 3:  55d665bd =  4:  91d651a7 Fit Latin tone marks on four already encoded bases
+ 4:  f8b31722 =  5:  1f39598d Encode Yoruba vertical line below using the Inter low stroke
+ 5:  9583bc73 <  -:  -------- Document WP4A remediations and remaining case forms
+ -:  -------- >  6:  79f3f537 Record candidate fonts, migration and remaining release blockers
+ -:  -------- >  7:  7998a7f5 Record candidate rendering and coverage validation
+ -:  -------- >  8:  09ac4180 Update work-package status for the local release candidate
+ -:  -------- >  9:  4b394465 Identify the exact candidate generator revision
+ 6:  05bec2a3 ! 10:  6b713c56 Exercise Yoruba combining-mark coverage in the targeted check
+    @@ Metadata
+     Author: Andrzej  Marczewski <daverage@gmail.com>
+     
+      ## Commit message ##
+    -    Exercise Yoruba combining-mark coverage in the targeted check
+    +    Verify Yoruba below-mark shaping in the candidate
+     
+      ## audit/wp4/verify_coverage.py ##
+     @@ audit/wp4/verify_coverage.py: def verify(path):
+ -:  -------- > 11:  7075f4b8 Record the Google Fonts CamelCase gate and reproducible candidate build
+ -:  -------- > 12:  0cf6125b Record full FontBakery comparison against WP3

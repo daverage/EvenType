@@ -1,0 +1,15 @@
+EasyTypeSans-Regular cmap_additions=0 stacked_marks=[('x', 1185, 0, 0), ('dotbelow', 0, -870, 0), ('acutecomb', 0, -873, 0)]
+EasyTypeSans-Italic cmap_additions=0 stacked_marks=[('x', 1185, 0, 0), ('dotbelow', 0, -870, 0), ('acutecomb', 0, -753, 0)]
+EasyTypeSans-Bold cmap_additions=0 stacked_marks=[('x', 1259, 0, 0), ('dotbelow', 0, -958, 0), ('acutecomb', 0, -943, 0)]
+EasyTypeSans-BoldItalic cmap_additions=0 stacked_marks=[('x', 1259, 0, 0), ('dotbelow', 0, -958, 0), ('acutecomb', 0, -817, 0)]
+EasyTypeFocus-Regular cmap_additions=0 stacked_marks=[('x', 1275, 0, 0), ('dotbelow', 0, -960, 0), ('acutecomb', 0, -963, 0)]
+EasyTypeFocus-Italic cmap_additions=0 stacked_marks=[('x', 1275, 0, 0), ('dotbelow', 0, -960, 0), ('acutecomb', 0, -843, 0)]
+EasyTypeFocus-Bold cmap_additions=0 stacked_marks=[('x', 1354, 0, 0), ('dotbelow', 0, -1053, 0), ('acutecomb', 0, -1038, 0)]
+EasyTypeFocus-BoldItalic cmap_additions=0 stacked_marks=[('x', 1354, 0, 0), ('dotbelow', 0, -1053, 0), ('acutecomb', 0, -912, 0)]
+EasyTypeSteady-Regular cmap_additions=0 stacked_marks=[('x', 1364, 0, 0), ('dotbelow', 0, -1049, 0), ('acutecomb', 0, -1052, 0)]
+EasyTypeSteady-Italic cmap_additions=0 stacked_marks=[('x', 1364, 0, 0), ('dotbelow', 0, -1049, 0), ('acutecomb', 0, -932, 0)]
+EasyTypeSteady-Bold cmap_additions=0 stacked_marks=[('x', 1449, 0, 0), ('dotbelow', 0, -1148, 0), ('acutecomb', 0, -1133, 0)]
+EasyTypeSteady-BoldItalic cmap_additions=0 stacked_marks=[('x', 1449, 0, 0), ('dotbelow', 0, -1148, 0), ('acutecomb', 0, -1007, 0)]
+Against WP1: 12/144 changed font/case pairs
+  stacking: 12 styles, shaping=True, raster=True
+Against 01-marks: 0/144 changed font/case pairs

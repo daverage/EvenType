@@ -1,0 +1,12 @@
+EasyTypeFocus-Bold: advance 1815, LSB 75, RSB 254, descender -320
+EasyTypeFocus-BoldItalic: advance 1817, LSB -16, RSB 261, descender -320
+EasyTypeFocus-Italic: advance 1784, LSB 8, RSB 275, descender -320
+EasyTypeFocus-Regular: advance 1780, LSB 98, RSB 281, descender -320
+EasyTypeSans-Bold: advance 1688, LSB 75, RSB 127, descender -320
+EasyTypeSans-BoldItalic: advance 1690, LSB -16, RSB 134, descender -320
+EasyTypeSans-Italic: advance 1659, LSB 8, RSB 150, descender -320
+EasyTypeSans-Regular: advance 1655, LSB 98, RSB 156, descender -320
+EasyTypeSteady-Bold: advance 1943, LSB 75, RSB 382, descender -320
+EasyTypeSteady-BoldItalic: advance 1945, LSB -16, RSB 389, descender -320
+EasyTypeSteady-Italic: advance 1910, LSB 8, RSB 401, descender -320
+EasyTypeSteady-Regular: advance 1906, LSB 98, RSB 407, descender -320

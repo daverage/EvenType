@@ -1,0 +1,32 @@
+v4.1 e3a3d4c57d5ecc01453a575621882a384c1995a3 2024-11-15 v4.1
+HEAD 353b61b9f4430d5f420d56605a6e7993e0941470 2024-11-18 sync metrics keys
+Roman
+  U+01C4 absent
+  U+2C65 absent
+  U+2C66 absent
+  U+A78D absent
+  U+A7AA absent
+  U+A7AE absent
+  U+A7AD absent
+  U+A7B2 absent
+  U+0377 absent
+  U+03FB absent
+  U+052E absent
+  U+214E absent
+  U+0488 all 6 master advances zero; file unchanged since v4.1
+  U+0489 all 6 master advances zero; file unchanged since v4.1
+Italic
+  U+01C4 absent
+  U+2C65 absent
+  U+2C66 absent
+  U+A78D absent
+  U+A7AA absent
+  U+A7AE absent
+  U+A7AD absent
+  U+A7B2 absent
+  U+0377 absent
+  U+03FB absent
+  U+052E absent
+  U+214E absent
+  U+0488 all 6 master advances zero; file unchanged since v4.1
+  U+0489 all 6 master advances zero; file unchanged since v4.1

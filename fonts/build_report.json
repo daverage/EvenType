@@ -1,0 +1,181 @@
+{
+  "built_at": "2026-12-12T00:00:00+00:00",
+  "families": {
+    "Even Type Focus": {
+      "Bold": {
+        "glyph_count": 2943,
+        "os2": {
+          "ascender": 1984,
+          "descender": -494,
+          "xHeight": 1185
+        },
+        "params": {
+          "anchor_strength": 0.4,
+          "letter_spacing": 1.14,
+          "word_spacing": 1.24,
+          "xheight_factor": 1.06
+        }
+      },
+      "BoldItalic": {
+        "glyph_count": 2907,
+        "os2": {
+          "ascender": 1984,
+          "descender": -494,
+          "xHeight": 1185
+        },
+        "params": {
+          "anchor_strength": 0.4,
+          "letter_spacing": 1.14,
+          "word_spacing": 1.24,
+          "xheight_factor": 1.06
+        }
+      },
+      "Italic": {
+        "glyph_count": 2907,
+        "os2": {
+          "ascender": 1984,
+          "descender": -494,
+          "xHeight": 1185
+        },
+        "params": {
+          "anchor_strength": 0.4,
+          "letter_spacing": 1.14,
+          "word_spacing": 1.24,
+          "xheight_factor": 1.06
+        }
+      },
+      "Regular": {
+        "glyph_count": 2943,
+        "os2": {
+          "ascender": 1984,
+          "descender": -494,
+          "xHeight": 1185
+        },
+        "params": {
+          "anchor_strength": 0.4,
+          "letter_spacing": 1.14,
+          "word_spacing": 1.24,
+          "xheight_factor": 1.06
+        }
+      }
+    },
+    "Even Type Sans": {
+      "Bold": {
+        "glyph_count": 2943,
+        "os2": {
+          "ascender": 1984,
+          "descender": -494,
+          "xHeight": 1152
+        },
+        "params": {
+          "anchor_strength": 0.25,
+          "letter_spacing": 1.06,
+          "word_spacing": 1.12,
+          "xheight_factor": 1.03
+        }
+      },
+      "BoldItalic": {
+        "glyph_count": 2907,
+        "os2": {
+          "ascender": 1984,
+          "descender": -494,
+          "xHeight": 1152
+        },
+        "params": {
+          "anchor_strength": 0.25,
+          "letter_spacing": 1.06,
+          "word_spacing": 1.12,
+          "xheight_factor": 1.03
+        }
+      },
+      "Italic": {
+        "glyph_count": 2907,
+        "os2": {
+          "ascender": 1984,
+          "descender": -494,
+          "xHeight": 1152
+        },
+        "params": {
+          "anchor_strength": 0.25,
+          "letter_spacing": 1.06,
+          "word_spacing": 1.12,
+          "xheight_factor": 1.03
+        }
+      },
+      "Regular": {
+        "glyph_count": 2943,
+        "os2": {
+          "ascender": 1984,
+          "descender": -494,
+          "xHeight": 1152
+        },
+        "params": {
+          "anchor_strength": 0.25,
+          "letter_spacing": 1.06,
+          "word_spacing": 1.12,
+          "xheight_factor": 1.03
+        }
+      }
+    },
+    "Even Type Steady": {
+      "Bold": {
+        "glyph_count": 2943,
+        "os2": {
+          "ascender": 1984,
+          "descender": -494,
+          "xHeight": 1230
+        },
+        "params": {
+          "anchor_strength": 0.55,
+          "letter_spacing": 1.22,
+          "word_spacing": 1.32,
+          "xheight_factor": 1.1
+        }
+      },
+      "BoldItalic": {
+        "glyph_count": 2907,
+        "os2": {
+          "ascender": 1984,
+          "descender": -494,
+          "xHeight": 1230
+        },
+        "params": {
+          "anchor_strength": 0.55,
+          "letter_spacing": 1.22,
+          "word_spacing": 1.32,
+          "xheight_factor": 1.1
+        }
+      },
+      "Italic": {
+        "glyph_count": 2907,
+        "os2": {
+          "ascender": 1984,
+          "descender": -494,
+          "xHeight": 1230
+        },
+        "params": {
+          "anchor_strength": 0.55,
+          "letter_spacing": 1.22,
+          "word_spacing": 1.32,
+          "xheight_factor": 1.1
+        }
+      },
+      "Regular": {
+        "glyph_count": 2943,
+        "os2": {
+          "ascender": 1984,
+          "descender": -494,
+          "xHeight": 1230
+        },
+        "params": {
+          "anchor_strength": 0.55,
+          "letter_spacing": 1.22,
+          "word_spacing": 1.32,
+          "xheight_factor": 1.1
+        }
+      }
+    }
+  },
+  "git_commit": "a7b95033337d25bd0e1cc21c4264d88f80382a70",
+  "version": "1.1.0"
+}

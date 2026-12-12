@@ -1,0 +1,18 @@
+Start ... running 33 individual check executions.
+All fonts: opentype/STAT/ital_axis: FAIL [no-stat, None, missing-ital-axis]
+EasyTypeFocus-Bold.ttf: googlefonts/description/valid_html: FAIL [html-tag]
+EasyTypeFocus-BoldItalic.ttf: googlefonts/description/valid_html: FAIL [html-tag]
+EasyTypeFocus-Italic.ttf: googlefonts/description/valid_html: FAIL [html-tag]
+EasyTypeFocus-Regular.ttf: googlefonts/description/valid_html: FAIL [html-tag]
+EasyTypeFocus-Bold.ttf: googlefonts/metadata/copyright: FAIL [inconsistency]
+EasyTypeFocus-BoldItalic.ttf: googlefonts/metadata/copyright: FAIL [inconsistency]
+EasyTypeFocus-Italic.ttf: googlefonts/metadata/copyright: FAIL [inconsistency]
+EasyTypeFocus-Regular.ttf: googlefonts/metadata/copyright: FAIL [inconsistency]
+EasyTypeFocus-Bold.ttf: googlefonts/name/license: FAIL [wrong]
+EasyTypeFocus-BoldItalic.ttf: googlefonts/name/license: FAIL [wrong]
+EasyTypeFocus-Italic.ttf: googlefonts/name/license: FAIL [wrong]
+EasyTypeFocus-Regular.ttf: googlefonts/name/license: FAIL [wrong]
+
+ ERROR: 0 FATAL: 0 FAIL: 13 WARN: 0 INFO: 0 SKIP: 8 PASS: 12
+A report in JSON format has been saved to "/workspace/EasyType/audit/wp1/evidence/Focus-packaged-targeted.fontbakery.json"
+exit=1

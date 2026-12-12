@@ -1,0 +1,59 @@
+{
+  "sans": {
+    "failure_messages_by_check": {
+      "base_has_width": 4,
+      "case_mapping": 52,
+      "googlefonts/glyphsets/shape_languages": 4,
+      "googlefonts/metadata/consistent_repo_urls": 1,
+      "googlefonts/tofu": 528
+    },
+    "expanded_occurrences_by_cause": {
+      "zero_width_private_use_mark": 87,
+      "missing_case_pair": 52,
+      "mark_attachment": 1654,
+      "missing_required_sequence": 1356,
+      "missing_required_mark": 171,
+      "project_and_upstream_repository_urls": 1,
+      "sample_outside_declared_subset": 523,
+      "sample_character_missing_from_font": 5
+    }
+  },
+  "focus": {
+    "failure_messages_by_check": {
+      "googlefonts/glyphsets/shape_languages": 4,
+      "base_has_width": 4,
+      "case_mapping": 52,
+      "googlefonts/tofu": 528,
+      "googlefonts/metadata/consistent_repo_urls": 1
+    },
+    "expanded_occurrences_by_cause": {
+      "missing_required_mark": 170,
+      "mark_attachment": 1654,
+      "missing_required_sequence": 1356,
+      "zero_width_private_use_mark": 87,
+      "missing_case_pair": 52,
+      "sample_outside_declared_subset": 523,
+      "sample_character_missing_from_font": 5,
+      "project_and_upstream_repository_urls": 1
+    }
+  },
+  "steady": {
+    "failure_messages_by_check": {
+      "googlefonts/tofu": 528,
+      "googlefonts/metadata/consistent_repo_urls": 1,
+      "base_has_width": 4,
+      "case_mapping": 52,
+      "googlefonts/glyphsets/shape_languages": 4
+    },
+    "expanded_occurrences_by_cause": {
+      "sample_outside_declared_subset": 523,
+      "sample_character_missing_from_font": 5,
+      "project_and_upstream_repository_urls": 1,
+      "zero_width_private_use_mark": 87,
+      "missing_case_pair": 52,
+      "missing_required_sequence": 1354,
+      "missing_required_mark": 170,
+      "mark_attachment": 1654
+    }
+  }
+}

@@ -1,0 +1,29 @@
+SHA-256 comparison of current, V1, and submission font inventories
+fonts/ttf/ 12 style files
+  sha256 matches with fonts/web/ 0
+  sha256 matches with fontsv1/ttf/ 0
+  sha256 matches with fontsv1/web/ 0
+
+fonts/web/ 12 style files
+  sha256 matches with fontsv1/ttf/ 0
+  sha256 matches with fontsv1/web/ 0
+
+fontsv1/ttf/ 12 style files
+  sha256 matches with fontsv1/web/ 0
+
+fontsv1/web/ 12 style files
+
+GoogleFonts/fonts/ttf/ 12 style files
+  sha256 matches with fonts/ttf/ 0
+  sha256 matches with fonts/web/ 0
+  sha256 matches with fontsv1/ttf/ 0
+  sha256 matches with fontsv1/web/ 0
+  sha256 matches with GoogleFonts/fonts/web/ 0
+
+GoogleFonts/fonts/web/ 12 style files
+  sha256 matches with fonts/ttf/ 0
+  sha256 matches with fonts/web/ 0
+  sha256 matches with fontsv1/ttf/ 0
+  sha256 matches with fontsv1/web/ 0
+
+GoogleFonts/family TTFs identical to GoogleFonts/fonts/ttf: 0

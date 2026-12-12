@@ -1,0 +1,12 @@
+Audit runtime: Debian 13 (trixie), linux amd64, Python 3.12.14
+Build: fontTools 4.69.1, requests 2.34.2
+Tests: pytest 9.2.0
+Hinting: ttfautohint 1.8.4.16-eb64 (bundled with ttfautohint-py 0.6.1)
+Compression: WOFF2 and libwoff1 1.0.2-2+b2 (Debian)
+Regression engines: HarfBuzz 15.0.0 and FreeType 2.12.0
+Validator: FontBakery 1.1.0 with gflanguages 0.7.7, glyphsets 1.1.0, and shaperglot 1.2.2
+SHA-256 of the Debian archives:
+628a2a993556027adaa4e93a675fee341e3d47d306db7f3811ff56ea84a42022  libwoff1_1.0.2-2+b2_amd64.deb
+fc86ffd4141289b9f58fb8a7855b675df356212e4a2c39038f1e66a905f2dfcf  woff2_1.0.2-2+b2_amd64.deb
+
+Browser probe: Chromium 156.0.8078.79 and Playwright 1.62.0

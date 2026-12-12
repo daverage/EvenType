@@ -1,0 +1,17 @@
+Start ... running 12 individual check executions.
+Inter-Bold.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+Inter-BoldItalic.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+Inter-Italic.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+Inter-Regular.ttf: opentype/gdef_mark_chars: WARN [mark-chars]
+Inter-Bold.ttf: opentype/gdef_spacing_marks: WARN [spacing-mark-glyphs]
+Inter-BoldItalic.ttf: opentype/gdef_spacing_marks: WARN [spacing-mark-glyphs]
+Inter-Italic.ttf: opentype/gdef_spacing_marks: WARN [spacing-mark-glyphs]
+Inter-Regular.ttf: opentype/gdef_spacing_marks: WARN [spacing-mark-glyphs]
+Inter-Bold.ttf: base_has_width: FAIL [zero-width-bases]
+Inter-BoldItalic.ttf: base_has_width: FAIL [zero-width-bases]
+Inter-Italic.ttf: base_has_width: FAIL [zero-width-bases]
+Inter-Regular.ttf: base_has_width: FAIL [zero-width-bases]
+
+ ERROR: 0 FATAL: 0 FAIL: 4 WARN: 8 INFO: 0 SKIP: 0 PASS: 0
+A report in JSON format has been saved to "audit/wp2/evidence/upstream-zero-width.fontbakery.json"
+exit=1

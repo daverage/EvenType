@@ -1,0 +1,12 @@
+EasyTypeFocus-Bold.ttf changed tables: head, name
+EasyTypeFocus-BoldItalic.ttf changed tables: head, name
+EasyTypeFocus-Italic.ttf changed tables: head, name
+EasyTypeFocus-Regular.ttf changed tables: head, name
+EasyTypeSans-Bold.ttf changed tables: head, name
+EasyTypeSans-BoldItalic.ttf changed tables: head, name
+EasyTypeSans-Italic.ttf changed tables: head, name
+EasyTypeSans-Regular.ttf changed tables: head, name
+EasyTypeSteady-Bold.ttf changed tables: head, name
+EasyTypeSteady-BoldItalic.ttf changed tables: head, name
+EasyTypeSteady-Italic.ttf changed tables: head, name
+EasyTypeSteady-Regular.ttf changed tables: head, name

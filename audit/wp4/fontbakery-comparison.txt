@@ -1,0 +1,18 @@
+Sans
+WP3
+{'(not finished)': 0, 'FAIL': 4, 'INFO': 25, 'PASS': 382, 'SKIP': 435, 'WARN': 47}
+WP4
+{'(not finished)': 0, 'FAIL': 8, 'INFO': 25, 'PASS': 378, 'SKIP': 435, 'WARN': 47}
+{'<FontBakeryCheck:case_mapping>': 4, '<FontBakeryCheck:googlefonts/family_name_compliance>': 4}
+Focus
+WP3
+{'(not finished)': 0, 'FAIL': 4, 'INFO': 25, 'PASS': 382, 'SKIP': 435, 'WARN': 47}
+WP4
+{'(not finished)': 0, 'FAIL': 8, 'INFO': 25, 'PASS': 378, 'SKIP': 435, 'WARN': 47}
+{'<FontBakeryCheck:case_mapping>': 4, '<FontBakeryCheck:googlefonts/family_name_compliance>': 4}
+Steady
+WP3
+{'(not finished)': 0, 'FAIL': 4, 'INFO': 25, 'PASS': 382, 'SKIP': 435, 'WARN': 47}
+WP4
+{'(not finished)': 0, 'FAIL': 8, 'INFO': 25, 'PASS': 378, 'SKIP': 435, 'WARN': 47}
+{'<FontBakeryCheck:case_mapping>': 4, '<FontBakeryCheck:googlefonts/family_name_compliance>': 4}

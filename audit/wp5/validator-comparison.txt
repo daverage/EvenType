@@ -1,0 +1,23 @@
+FontBakery 1.1.0 and Fontspector 1.9.3 (Google Fonts profile 1.10.4)
+Sans
+WP4 FontBakery FAIL: 8 (case mapping 4, naming 4)
+WP5 FontBakery: {'(not finished)': 0, 'FAIL': 4, 'INFO': 25, 'PASS': 382, 'SKIP': 435, 'WARN': 47}
+{'<FontBakeryCheck:case_mapping>': 4}
+WP5 Fontspector messages: {'SKIP': 221, 'PASS': 384, 'INFO': 38, 'WARN': 98, 'FAIL': 589}
+{'base_has_width': 4, 'case_mapping': 4, 'googlefonts/glyphsets/shape_languages': 4, 'googlefonts/metadata/consistent_repo_urls': 1, 'googlefonts/tofu': 1}
+
+Focus
+WP4 FontBakery FAIL: 8 (case mapping 4, naming 4)
+WP5 FontBakery: {'(not finished)': 0, 'FAIL': 4, 'INFO': 25, 'PASS': 382, 'SKIP': 435, 'WARN': 47}
+{'<FontBakeryCheck:case_mapping>': 4}
+WP5 Fontspector messages: {'SKIP': 221, 'PASS': 383, 'INFO': 39, 'WARN': 98, 'FAIL': 589}
+{'base_has_width': 4, 'case_mapping': 4, 'googlefonts/glyphsets/shape_languages': 4, 'googlefonts/metadata/consistent_repo_urls': 1, 'googlefonts/tofu': 1}
+
+Steady
+WP4 FontBakery FAIL: 8 (case mapping 4, naming 4)
+WP5 FontBakery: {'(not finished)': 0, 'FAIL': 4, 'INFO': 25, 'PASS': 382, 'SKIP': 435, 'WARN': 47}
+{'<FontBakeryCheck:case_mapping>': 4}
+WP5 Fontspector messages: {'SKIP': 221, 'PASS': 385, 'INFO': 37, 'WARN': 98, 'FAIL': 589}
+{'base_has_width': 4, 'case_mapping': 4, 'googlefonts/glyphsets/shape_languages': 4, 'googlefonts/metadata/consistent_repo_urls': 1, 'googlefonts/tofu': 1}
+
+Targeted FontBakery naming checks: 12 PASS

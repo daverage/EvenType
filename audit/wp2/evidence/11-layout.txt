@@ -1,0 +1,24 @@
+EasyTypeSans-Regular: baked and feature-selected pair/mark positions agree
+EasyTypeSans-Italic: baked and feature-selected pair/mark positions agree
+EasyTypeSans-Bold: baked and feature-selected pair/mark positions agree
+EasyTypeSans-BoldItalic: baked and feature-selected pair/mark positions agree
+EasyTypeFocus-Regular: baked and feature-selected pair/mark positions agree
+EasyTypeFocus-Italic: baked and feature-selected pair/mark positions agree
+EasyTypeFocus-Bold: baked and feature-selected pair/mark positions agree
+EasyTypeFocus-BoldItalic: baked and feature-selected pair/mark positions agree
+EasyTypeSteady-Regular: baked and feature-selected pair/mark positions agree
+EasyTypeSteady-Italic: baked and feature-selected pair/mark positions agree
+EasyTypeSteady-Bold: baked and feature-selected pair/mark positions agree
+EasyTypeSteady-BoldItalic: baked and feature-selected pair/mark positions agree
+EasyTypeSans-Regular x/acute gap=146 a/acute gap=132 kerning={'AV': -140, 'To': -160, 'Wa': -104, 'Yo': -157}
+EasyTypeSans-Italic x/acute gap=164 a/acute gap=150 kerning={'AV': -140, 'To': -160, 'Wa': -104, 'Yo': -157}
+EasyTypeSans-Bold x/acute gap=142 a/acute gap=128 kerning={'AV': -162, 'To': -160, 'Wa': -118, 'Yo': -224}
+EasyTypeSans-BoldItalic x/acute gap=150 a/acute gap=136 kerning={'AV': -162, 'To': -160, 'Wa': -102, 'Yo': -224}
+EasyTypeFocus-Regular x/acute gap=146 a/acute gap=132 kerning={'AV': -140, 'To': -160, 'Wa': -104, 'Yo': -157}
+EasyTypeFocus-Italic x/acute gap=164 a/acute gap=150 kerning={'AV': -140, 'To': -160, 'Wa': -104, 'Yo': -157}
+EasyTypeFocus-Bold x/acute gap=142 a/acute gap=128 kerning={'AV': -162, 'To': -160, 'Wa': -118, 'Yo': -224}
+EasyTypeFocus-BoldItalic x/acute gap=150 a/acute gap=136 kerning={'AV': -162, 'To': -160, 'Wa': -102, 'Yo': -224}
+EasyTypeSteady-Regular x/acute gap=146 a/acute gap=132 kerning={'AV': -140, 'To': -160, 'Wa': -104, 'Yo': -157}
+EasyTypeSteady-Italic x/acute gap=164 a/acute gap=150 kerning={'AV': -140, 'To': -160, 'Wa': -104, 'Yo': -157}
+EasyTypeSteady-Bold x/acute gap=142 a/acute gap=128 kerning={'AV': -162, 'To': -160, 'Wa': -118, 'Yo': -224}
+EasyTypeSteady-BoldItalic x/acute gap=150 a/acute gap=136 kerning={'AV': -162, 'To': -160, 'Wa': -102, 'Yo': -224}

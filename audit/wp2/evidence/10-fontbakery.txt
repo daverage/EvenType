@@ -1,0 +1,21 @@
+Start ... running 5 individual check executions.
+EasyTypeSans-Bold.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeSans-BoldItalic.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeSans-Italic.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeSans-Regular.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+
+ ERROR: 0 FATAL: 0 FAIL: 4 WARN: 0 INFO: 0 SKIP: 0 PASS: 1
+Start ... running 5 individual check executions.
+EasyTypeFocus-Bold.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeFocus-BoldItalic.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeFocus-Italic.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeFocus-Regular.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+
+ ERROR: 0 FATAL: 0 FAIL: 4 WARN: 0 INFO: 0 SKIP: 0 PASS: 1
+Start ... running 5 individual check executions.
+EasyTypeSteady-Bold.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeSteady-BoldItalic.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeSteady-Italic.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+EasyTypeSteady-Regular.ttf: googlefonts/glyph_coverage: FAIL [missing-codepoints]
+
+ ERROR: 0 FATAL: 0 FAIL: 4 WARN: 0 INFO: 0 SKIP: 0 PASS: 1

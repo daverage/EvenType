@@ -1,0 +1,417 @@
+{
+    "result": {
+        "(not finished)": 0,
+        "FAIL": 4,
+        "WARN": 8
+    },
+    "sections": [
+        {
+            "checks": [
+                {
+                    "description": "Check mark characters are in GDEF mark glyph class.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-Bold.ttf",
+                    "key": [
+                        "<Section: OpenType Specification Checks>",
+                        "<FontBakeryCheck:opentype/gdef_mark_chars>",
+                        [
+                            [
+                                "font",
+                                0
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "mark-chars",
+                                "message": "The following mark characters could be in the GDEF mark glyph class:\n\t uni0488 (U+0488), uni0489 (U+0489), uni20DD (U+20DD) and uni20DE (U+20DE)"
+                            },
+                            "status": "WARN"
+                        }
+                    ],
+                    "module": "opentype.gdef_mark_chars",
+                    "proposal": [
+                        "https://github.com/fonttools/fontbakery/issues/2877"
+                    ],
+                    "rationale": "\n        Mark characters should be in the GDEF mark glyph class.\n    ",
+                    "result": "WARN",
+                    "severity": null
+                },
+                {
+                    "description": "Check mark characters are in GDEF mark glyph class.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-BoldItalic.ttf",
+                    "key": [
+                        "<Section: OpenType Specification Checks>",
+                        "<FontBakeryCheck:opentype/gdef_mark_chars>",
+                        [
+                            [
+                                "font",
+                                1
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "mark-chars",
+                                "message": "The following mark characters could be in the GDEF mark glyph class:\n\t uni0488 (U+0488), uni0489 (U+0489), uni20DD (U+20DD) and uni20DE (U+20DE)"
+                            },
+                            "status": "WARN"
+                        }
+                    ],
+                    "module": "opentype.gdef_mark_chars",
+                    "proposal": [
+                        "https://github.com/fonttools/fontbakery/issues/2877"
+                    ],
+                    "rationale": "\n        Mark characters should be in the GDEF mark glyph class.\n    ",
+                    "result": "WARN",
+                    "severity": null
+                },
+                {
+                    "description": "Check mark characters are in GDEF mark glyph class.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-Italic.ttf",
+                    "key": [
+                        "<Section: OpenType Specification Checks>",
+                        "<FontBakeryCheck:opentype/gdef_mark_chars>",
+                        [
+                            [
+                                "font",
+                                2
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "mark-chars",
+                                "message": "The following mark characters could be in the GDEF mark glyph class:\n\t uni0488 (U+0488), uni0489 (U+0489), uni20DD (U+20DD) and uni20DE (U+20DE)"
+                            },
+                            "status": "WARN"
+                        }
+                    ],
+                    "module": "opentype.gdef_mark_chars",
+                    "proposal": [
+                        "https://github.com/fonttools/fontbakery/issues/2877"
+                    ],
+                    "rationale": "\n        Mark characters should be in the GDEF mark glyph class.\n    ",
+                    "result": "WARN",
+                    "severity": null
+                },
+                {
+                    "description": "Check mark characters are in GDEF mark glyph class.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-Regular.ttf",
+                    "key": [
+                        "<Section: OpenType Specification Checks>",
+                        "<FontBakeryCheck:opentype/gdef_mark_chars>",
+                        [
+                            [
+                                "font",
+                                3
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "mark-chars",
+                                "message": "The following mark characters could be in the GDEF mark glyph class:\n\t uni0488 (U+0488), uni0489 (U+0489), uni20DD (U+20DD) and uni20DE (U+20DE)"
+                            },
+                            "status": "WARN"
+                        }
+                    ],
+                    "module": "opentype.gdef_mark_chars",
+                    "proposal": [
+                        "https://github.com/fonttools/fontbakery/issues/2877"
+                    ],
+                    "rationale": "\n        Mark characters should be in the GDEF mark glyph class.\n    ",
+                    "result": "WARN",
+                    "severity": null
+                },
+                {
+                    "description": "Check glyphs in mark glyph class are non-spacing.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-Bold.ttf",
+                    "key": [
+                        "<Section: OpenType Specification Checks>",
+                        "<FontBakeryCheck:opentype/gdef_spacing_marks>",
+                        [
+                            [
+                                "font",
+                                0
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "spacing-mark-glyphs",
+                                "message": "The following glyphs seem to be spacing (because they have width > 0 on the hmtx table) so they may be in the GDEF mark glyph class by mistake, or they should have zero width instead:\n\t dotbelow (U+0323)"
+                            },
+                            "status": "WARN"
+                        }
+                    ],
+                    "module": "opentype.gdef_spacing_marks",
+                    "proposal": [
+                        "https://github.com/fonttools/fontbakery/issues/2877"
+                    ],
+                    "rationale": "\n        Glyphs in the GDEF mark glyph class should be non-spacing.\n\n        Spacing glyphs in the GDEF mark glyph class may have incorrect anchor\n        positioning that was only intended for building composite glyphs during design.\n    ",
+                    "result": "WARN",
+                    "severity": null
+                },
+                {
+                    "description": "Check glyphs in mark glyph class are non-spacing.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-BoldItalic.ttf",
+                    "key": [
+                        "<Section: OpenType Specification Checks>",
+                        "<FontBakeryCheck:opentype/gdef_spacing_marks>",
+                        [
+                            [
+                                "font",
+                                1
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "spacing-mark-glyphs",
+                                "message": "The following glyphs seem to be spacing (because they have width > 0 on the hmtx table) so they may be in the GDEF mark glyph class by mistake, or they should have zero width instead:\n\t dotbelow (U+0323)"
+                            },
+                            "status": "WARN"
+                        }
+                    ],
+                    "module": "opentype.gdef_spacing_marks",
+                    "proposal": [
+                        "https://github.com/fonttools/fontbakery/issues/2877"
+                    ],
+                    "rationale": "\n        Glyphs in the GDEF mark glyph class should be non-spacing.\n\n        Spacing glyphs in the GDEF mark glyph class may have incorrect anchor\n        positioning that was only intended for building composite glyphs during design.\n    ",
+                    "result": "WARN",
+                    "severity": null
+                },
+                {
+                    "description": "Check glyphs in mark glyph class are non-spacing.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-Italic.ttf",
+                    "key": [
+                        "<Section: OpenType Specification Checks>",
+                        "<FontBakeryCheck:opentype/gdef_spacing_marks>",
+                        [
+                            [
+                                "font",
+                                2
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "spacing-mark-glyphs",
+                                "message": "The following glyphs seem to be spacing (because they have width > 0 on the hmtx table) so they may be in the GDEF mark glyph class by mistake, or they should have zero width instead:\n\t dotbelow (U+0323)"
+                            },
+                            "status": "WARN"
+                        }
+                    ],
+                    "module": "opentype.gdef_spacing_marks",
+                    "proposal": [
+                        "https://github.com/fonttools/fontbakery/issues/2877"
+                    ],
+                    "rationale": "\n        Glyphs in the GDEF mark glyph class should be non-spacing.\n\n        Spacing glyphs in the GDEF mark glyph class may have incorrect anchor\n        positioning that was only intended for building composite glyphs during design.\n    ",
+                    "result": "WARN",
+                    "severity": null
+                },
+                {
+                    "description": "Check glyphs in mark glyph class are non-spacing.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-Regular.ttf",
+                    "key": [
+                        "<Section: OpenType Specification Checks>",
+                        "<FontBakeryCheck:opentype/gdef_spacing_marks>",
+                        [
+                            [
+                                "font",
+                                3
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "spacing-mark-glyphs",
+                                "message": "The following glyphs seem to be spacing (because they have width > 0 on the hmtx table) so they may be in the GDEF mark glyph class by mistake, or they should have zero width instead:\n\t dotbelow (U+0323)"
+                            },
+                            "status": "WARN"
+                        }
+                    ],
+                    "module": "opentype.gdef_spacing_marks",
+                    "proposal": [
+                        "https://github.com/fonttools/fontbakery/issues/2877"
+                    ],
+                    "rationale": "\n        Glyphs in the GDEF mark glyph class should be non-spacing.\n\n        Spacing glyphs in the GDEF mark glyph class may have incorrect anchor\n        positioning that was only intended for building composite glyphs during design.\n    ",
+                    "result": "WARN",
+                    "severity": null
+                }
+            ],
+            "key": [
+                "OpenType Specification Checks",
+                null,
+                null
+            ],
+            "result": {
+                "WARN": 8
+            }
+        },
+        {
+            "checks": [
+                {
+                    "description": "Check base characters have non-zero advance width.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-Bold.ttf",
+                    "key": [
+                        "<Section: Universal Profile Checks>",
+                        "<FontBakeryCheck:base_has_width>",
+                        [
+                            [
+                                "font",
+                                0
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "zero-width-bases",
+                                "message": "The following glyphs had zero advance width:\n\t- uni0488 (U+0488)\n\n\t- uni0489 (U+0489)"
+                            },
+                            "status": "FAIL"
+                        }
+                    ],
+                    "module": "base_has_width",
+                    "proposal": [
+                        "https://github.com/fonttools/fontbakery/issues/4906"
+                    ],
+                    "rationale": "\n        Base characters should have non-zero advance width.\n    ",
+                    "result": "FAIL",
+                    "severity": null
+                },
+                {
+                    "description": "Check base characters have non-zero advance width.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-BoldItalic.ttf",
+                    "key": [
+                        "<Section: Universal Profile Checks>",
+                        "<FontBakeryCheck:base_has_width>",
+                        [
+                            [
+                                "font",
+                                1
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "zero-width-bases",
+                                "message": "The following glyphs had zero advance width:\n\t- uni0488 (U+0488)\n\n\t- uni0489 (U+0489)"
+                            },
+                            "status": "FAIL"
+                        }
+                    ],
+                    "module": "base_has_width",
+                    "proposal": [
+                        "https://github.com/fonttools/fontbakery/issues/4906"
+                    ],
+                    "rationale": "\n        Base characters should have non-zero advance width.\n    ",
+                    "result": "FAIL",
+                    "severity": null
+                },
+                {
+                    "description": "Check base characters have non-zero advance width.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-Italic.ttf",
+                    "key": [
+                        "<Section: Universal Profile Checks>",
+                        "<FontBakeryCheck:base_has_width>",
+                        [
+                            [
+                                "font",
+                                2
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "zero-width-bases",
+                                "message": "The following glyphs had zero advance width:\n\t- uni0488 (U+0488)\n\n\t- uni0489 (U+0489)"
+                            },
+                            "status": "FAIL"
+                        }
+                    ],
+                    "module": "base_has_width",
+                    "proposal": [
+                        "https://github.com/fonttools/fontbakery/issues/4906"
+                    ],
+                    "rationale": "\n        Base characters should have non-zero advance width.\n    ",
+                    "result": "FAIL",
+                    "severity": null
+                },
+                {
+                    "description": "Check base characters have non-zero advance width.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-Regular.ttf",
+                    "key": [
+                        "<Section: Universal Profile Checks>",
+                        "<FontBakeryCheck:base_has_width>",
+                        [
+                            [
+                                "font",
+                                3
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "zero-width-bases",
+                                "message": "The following glyphs had zero advance width:\n\t- uni0488 (U+0488)\n\n\t- uni0489 (U+0489)"
+                            },
+                            "status": "FAIL"
+                        }
+                    ],
+                    "module": "base_has_width",
+                    "proposal": [
+                        "https://github.com/fonttools/fontbakery/issues/4906"
+                    ],
+                    "rationale": "\n        Base characters should have non-zero advance width.\n    ",
+                    "result": "FAIL",
+                    "severity": null
+                }
+            ],
+            "key": [
+                "Universal Profile Checks",
+                null,
+                null
+            ],
+            "result": {
+                "FAIL": 4
+            }
+        }
+    ]
+}

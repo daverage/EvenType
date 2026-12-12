@@ -1,0 +1,9 @@
+Start ... running 4 individual check executions.
+Inter-Bold.ttf: case_mapping: FAIL [missing-case-counterparts]
+Inter-BoldItalic.ttf: case_mapping: FAIL [missing-case-counterparts]
+Inter-Italic.ttf: case_mapping: FAIL [missing-case-counterparts]
+Inter-Regular.ttf: case_mapping: FAIL [missing-case-counterparts]
+
+ ERROR: 0 FATAL: 0 FAIL: 4 WARN: 0 INFO: 0 SKIP: 0 PASS: 0
+A report in JSON format has been saved to "audit/wp2/evidence/upstream-case-mapping.fontbakery.json"
+exit=1

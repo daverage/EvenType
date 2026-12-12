@@ -1,0 +1,159 @@
+{
+  "Sans": {
+    "fontbakery_1_1_0": {
+      "wp6": {
+        "(not finished)": 0,
+        "FAIL": 4,
+        "INFO": 25,
+        "PASS": 382,
+        "SKIP": 435,
+        "WARN": 47
+      },
+      "wp7": {
+        "(not finished)": 0,
+        "FAIL": 4,
+        "INFO": 25,
+        "PASS": 382,
+        "SKIP": 435,
+        "WARN": 47
+      },
+      "wp7_failures_by_check": {
+        "<FontBakeryCheck:case_mapping>": 4
+      }
+    },
+    "fontspector_1_9_3": {
+      "wp6": {
+        "SKIP": 221,
+        "PASS": 384,
+        "INFO": 38,
+        "WARN": 98,
+        "FAIL": 589
+      },
+      "wp7": {
+        "SKIP": 221,
+        "PASS": 389,
+        "INFO": 42,
+        "WARN": 92,
+        "FAIL": 76
+      },
+      "wp6_failure_messages_by_check": {
+        "base_has_width": 4,
+        "case_mapping": 52,
+        "googlefonts/glyphsets/shape_languages": 4,
+        "googlefonts/metadata/consistent_repo_urls": 1,
+        "googlefonts/tofu": 528
+      },
+      "wp7_failure_messages_by_check": {
+        "case_mapping": 52,
+        "googlefonts/glyphsets/shape_languages": 4,
+        "googlefonts/metadata/consistent_repo_urls": 1,
+        "googlefonts/tofu": 19
+      }
+    }
+  },
+  "Focus": {
+    "fontbakery_1_1_0": {
+      "wp6": {
+        "(not finished)": 0,
+        "FAIL": 4,
+        "INFO": 25,
+        "PASS": 382,
+        "SKIP": 435,
+        "WARN": 47
+      },
+      "wp7": {
+        "(not finished)": 0,
+        "FAIL": 4,
+        "INFO": 25,
+        "PASS": 382,
+        "SKIP": 435,
+        "WARN": 47
+      },
+      "wp7_failures_by_check": {
+        "<FontBakeryCheck:case_mapping>": 4
+      }
+    },
+    "fontspector_1_9_3": {
+      "wp6": {
+        "SKIP": 221,
+        "PASS": 383,
+        "INFO": 39,
+        "WARN": 98,
+        "FAIL": 589
+      },
+      "wp7": {
+        "SKIP": 221,
+        "PASS": 388,
+        "INFO": 43,
+        "WARN": 92,
+        "FAIL": 76
+      },
+      "wp6_failure_messages_by_check": {
+        "base_has_width": 4,
+        "case_mapping": 52,
+        "googlefonts/glyphsets/shape_languages": 4,
+        "googlefonts/metadata/consistent_repo_urls": 1,
+        "googlefonts/tofu": 528
+      },
+      "wp7_failure_messages_by_check": {
+        "case_mapping": 52,
+        "googlefonts/glyphsets/shape_languages": 4,
+        "googlefonts/metadata/consistent_repo_urls": 1,
+        "googlefonts/tofu": 19
+      }
+    }
+  },
+  "Steady": {
+    "fontbakery_1_1_0": {
+      "wp6": {
+        "(not finished)": 0,
+        "FAIL": 4,
+        "INFO": 25,
+        "PASS": 382,
+        "SKIP": 435,
+        "WARN": 47
+      },
+      "wp7": {
+        "(not finished)": 0,
+        "FAIL": 4,
+        "INFO": 25,
+        "PASS": 382,
+        "SKIP": 435,
+        "WARN": 47
+      },
+      "wp7_failures_by_check": {
+        "<FontBakeryCheck:case_mapping>": 4
+      }
+    },
+    "fontspector_1_9_3": {
+      "wp6": {
+        "SKIP": 221,
+        "PASS": 385,
+        "INFO": 37,
+        "WARN": 98,
+        "FAIL": 589
+      },
+      "wp7": {
+        "SKIP": 221,
+        "PASS": 389,
+        "INFO": 41,
+        "WARN": 92,
+        "FAIL": 76,
+        "ERROR": 1
+      },
+      "wp6_failure_messages_by_check": {
+        "base_has_width": 4,
+        "case_mapping": 52,
+        "googlefonts/glyphsets/shape_languages": 4,
+        "googlefonts/metadata/consistent_repo_urls": 1,
+        "googlefonts/tofu": 528
+      },
+      "wp7_failure_messages_by_check": {
+        "case_mapping": 52,
+        "googlefonts/glyphsets/shape_languages": 4,
+        "googlefonts/metadata/consistent_repo_urls": 1,
+        "googlefonts/tofu": 19
+      }
+    }
+  }
+}

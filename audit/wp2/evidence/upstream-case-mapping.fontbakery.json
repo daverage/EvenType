@@ -1,0 +1,148 @@
+{
+    "result": {
+        "(not finished)": 0,
+        "FAIL": 4
+    },
+    "sections": [
+        {
+            "checks": [
+                {
+                    "description": "Ensure the font supports case swapping for all its glyphs.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-Bold.ttf",
+                    "key": [
+                        "<Section: Universal Profile Checks>",
+                        "<FontBakeryCheck:case_mapping>",
+                        [
+                            [
+                                "font",
+                                0
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "missing-case-counterparts",
+                                "message": "The following glyphs lack their case-swapping counterparts:\n\n| Glyph present in the font | Missing case-swapping counterpart |\n| :--- | :--- |\n| U+01C6: LATIN SMALL LETTER DZ WITH CARON | U+01C4: LATIN CAPITAL LETTER DZ WITH CARON |\n| U+023A: LATIN CAPITAL LETTER A WITH STROKE | U+2C65: LATIN SMALL LETTER A WITH STROKE |\n| U+023E: LATIN CAPITAL LETTER T WITH DIAGONAL STROKE | U+2C66: LATIN SMALL LETTER T WITH DIAGONAL STROKE |\n| U+0265: LATIN SMALL LETTER TURNED H | U+A78D: LATIN CAPITAL LETTER TURNED H |\n| U+0266: LATIN SMALL LETTER H WITH HOOK | U+A7AA: LATIN CAPITAL LETTER H WITH HOOK |\n| U+026A: LATIN LETTER SMALL CAPITAL I | U+A7AE: LATIN CAPITAL LETTER SMALL CAPITAL I |\n| U+026C: LATIN SMALL LETTER L WITH BELT | U+A7AD: LATIN CAPITAL LETTER L WITH BELT |\n| U+029D: LATIN SMALL LETTER J WITH CROSSED-TAIL | U+A7B2: LATIN CAPITAL LETTER J WITH CROSSED-TAIL |\n| U+0376: GREEK CAPITAL LETTER PAMPHYLIAN DIGAMMA | U+0377: GREEK SMALL LETTER PAMPHYLIAN DIGAMMA |\n| U+03FA: GREEK CAPITAL LETTER SAN | U+03FB: GREEK SMALL LETTER SAN |\n| U+052F: CYRILLIC SMALL LETTER EL WITH DESCENDER | U+052E: CYRILLIC CAPITAL LETTER EL WITH DESCENDER |\n| U+2132: TURNED CAPITAL F | U+214E: TURNED SMALL F |\n\n"
+                            },
+                            "status": "FAIL"
+                        }
+                    ],
+                    "module": "case_mapping",
+                    "proposal": [
+                        "https://github.com/googlefonts/fontbakery/issues/3230"
+                    ],
+                    "rationale": "\n        Ensure that no glyph lacks its corresponding upper or lower counterpart\n        (but only when unicode supports case-mapping).\n    ",
+                    "result": "FAIL",
+                    "severity": 10
+                },
+                {
+                    "description": "Ensure the font supports case swapping for all its glyphs.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-BoldItalic.ttf",
+                    "key": [
+                        "<Section: Universal Profile Checks>",
+                        "<FontBakeryCheck:case_mapping>",
+                        [
+                            [
+                                "font",
+                                1
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "missing-case-counterparts",
+                                "message": "The following glyphs lack their case-swapping counterparts:\n\n| Glyph present in the font | Missing case-swapping counterpart |\n| :--- | :--- |\n| U+01C6: LATIN SMALL LETTER DZ WITH CARON | U+01C4: LATIN CAPITAL LETTER DZ WITH CARON |\n| U+023A: LATIN CAPITAL LETTER A WITH STROKE | U+2C65: LATIN SMALL LETTER A WITH STROKE |\n| U+023E: LATIN CAPITAL LETTER T WITH DIAGONAL STROKE | U+2C66: LATIN SMALL LETTER T WITH DIAGONAL STROKE |\n| U+0265: LATIN SMALL LETTER TURNED H | U+A78D: LATIN CAPITAL LETTER TURNED H |\n| U+0266: LATIN SMALL LETTER H WITH HOOK | U+A7AA: LATIN CAPITAL LETTER H WITH HOOK |\n| U+026A: LATIN LETTER SMALL CAPITAL I | U+A7AE: LATIN CAPITAL LETTER SMALL CAPITAL I |\n| U+026C: LATIN SMALL LETTER L WITH BELT | U+A7AD: LATIN CAPITAL LETTER L WITH BELT |\n| U+029D: LATIN SMALL LETTER J WITH CROSSED-TAIL | U+A7B2: LATIN CAPITAL LETTER J WITH CROSSED-TAIL |\n| U+0376: GREEK CAPITAL LETTER PAMPHYLIAN DIGAMMA | U+0377: GREEK SMALL LETTER PAMPHYLIAN DIGAMMA |\n| U+03FA: GREEK CAPITAL LETTER SAN | U+03FB: GREEK SMALL LETTER SAN |\n| U+052F: CYRILLIC SMALL LETTER EL WITH DESCENDER | U+052E: CYRILLIC CAPITAL LETTER EL WITH DESCENDER |\n| U+2132: TURNED CAPITAL F | U+214E: TURNED SMALL F |\n\n"
+                            },
+                            "status": "FAIL"
+                        }
+                    ],
+                    "module": "case_mapping",
+                    "proposal": [
+                        "https://github.com/googlefonts/fontbakery/issues/3230"
+                    ],
+                    "rationale": "\n        Ensure that no glyph lacks its corresponding upper or lower counterpart\n        (but only when unicode supports case-mapping).\n    ",
+                    "result": "FAIL",
+                    "severity": 10
+                },
+                {
+                    "description": "Ensure the font supports case swapping for all its glyphs.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-Italic.ttf",
+                    "key": [
+                        "<Section: Universal Profile Checks>",
+                        "<FontBakeryCheck:case_mapping>",
+                        [
+                            [
+                                "font",
+                                2
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "missing-case-counterparts",
+                                "message": "The following glyphs lack their case-swapping counterparts:\n\n| Glyph present in the font | Missing case-swapping counterpart |\n| :--- | :--- |\n| U+01C6: LATIN SMALL LETTER DZ WITH CARON | U+01C4: LATIN CAPITAL LETTER DZ WITH CARON |\n| U+023A: LATIN CAPITAL LETTER A WITH STROKE | U+2C65: LATIN SMALL LETTER A WITH STROKE |\n| U+023E: LATIN CAPITAL LETTER T WITH DIAGONAL STROKE | U+2C66: LATIN SMALL LETTER T WITH DIAGONAL STROKE |\n| U+0265: LATIN SMALL LETTER TURNED H | U+A78D: LATIN CAPITAL LETTER TURNED H |\n| U+0266: LATIN SMALL LETTER H WITH HOOK | U+A7AA: LATIN CAPITAL LETTER H WITH HOOK |\n| U+026A: LATIN LETTER SMALL CAPITAL I | U+A7AE: LATIN CAPITAL LETTER SMALL CAPITAL I |\n| U+026C: LATIN SMALL LETTER L WITH BELT | U+A7AD: LATIN CAPITAL LETTER L WITH BELT |\n| U+029D: LATIN SMALL LETTER J WITH CROSSED-TAIL | U+A7B2: LATIN CAPITAL LETTER J WITH CROSSED-TAIL |\n| U+0376: GREEK CAPITAL LETTER PAMPHYLIAN DIGAMMA | U+0377: GREEK SMALL LETTER PAMPHYLIAN DIGAMMA |\n| U+03FA: GREEK CAPITAL LETTER SAN | U+03FB: GREEK SMALL LETTER SAN |\n| U+052F: CYRILLIC SMALL LETTER EL WITH DESCENDER | U+052E: CYRILLIC CAPITAL LETTER EL WITH DESCENDER |\n| U+2132: TURNED CAPITAL F | U+214E: TURNED SMALL F |\n\n"
+                            },
+                            "status": "FAIL"
+                        }
+                    ],
+                    "module": "case_mapping",
+                    "proposal": [
+                        "https://github.com/googlefonts/fontbakery/issues/3230"
+                    ],
+                    "rationale": "\n        Ensure that no glyph lacks its corresponding upper or lower counterpart\n        (but only when unicode supports case-mapping).\n    ",
+                    "result": "FAIL",
+                    "severity": 10
+                },
+                {
+                    "description": "Ensure the font supports case swapping for all its glyphs.",
+                    "documentation": null,
+                    "experimental": false,
+                    "filename": "Inter-Regular.ttf",
+                    "key": [
+                        "<Section: Universal Profile Checks>",
+                        "<FontBakeryCheck:case_mapping>",
+                        [
+                            [
+                                "font",
+                                3
+                            ]
+                        ]
+                    ],
+                    "logs": [
+                        {
+                            "message": {
+                                "code": "missing-case-counterparts",
+                                "message": "The following glyphs lack their case-swapping counterparts:\n\n| Glyph present in the font | Missing case-swapping counterpart |\n| :--- | :--- |\n| U+01C6: LATIN SMALL LETTER DZ WITH CARON | U+01C4: LATIN CAPITAL LETTER DZ WITH CARON |\n| U+023A: LATIN CAPITAL LETTER A WITH STROKE | U+2C65: LATIN SMALL LETTER A WITH STROKE |\n| U+023E: LATIN CAPITAL LETTER T WITH DIAGONAL STROKE | U+2C66: LATIN SMALL LETTER T WITH DIAGONAL STROKE |\n| U+0265: LATIN SMALL LETTER TURNED H | U+A78D: LATIN CAPITAL LETTER TURNED H |\n| U+0266: LATIN SMALL LETTER H WITH HOOK | U+A7AA: LATIN CAPITAL LETTER H WITH HOOK |\n| U+026A: LATIN LETTER SMALL CAPITAL I | U+A7AE: LATIN CAPITAL LETTER SMALL CAPITAL I |\n| U+026C: LATIN SMALL LETTER L WITH BELT | U+A7AD: LATIN CAPITAL LETTER L WITH BELT |\n| U+029D: LATIN SMALL LETTER J WITH CROSSED-TAIL | U+A7B2: LATIN CAPITAL LETTER J WITH CROSSED-TAIL |\n| U+0376: GREEK CAPITAL LETTER PAMPHYLIAN DIGAMMA | U+0377: GREEK SMALL LETTER PAMPHYLIAN DIGAMMA |\n| U+03FA: GREEK CAPITAL LETTER SAN | U+03FB: GREEK SMALL LETTER SAN |\n| U+052F: CYRILLIC SMALL LETTER EL WITH DESCENDER | U+052E: CYRILLIC CAPITAL LETTER EL WITH DESCENDER |\n| U+2132: TURNED CAPITAL F | U+214E: TURNED SMALL F |\n\n"
+                            },
+                            "status": "FAIL"
+                        }
+                    ],
+                    "module": "case_mapping",
+                    "proposal": [
+                        "https://github.com/googlefonts/fontbakery/issues/3230"
+                    ],
+                    "rationale": "\n        Ensure that no glyph lacks its corresponding upper or lower counterpart\n        (but only when unicode supports case-mapping).\n    ",
+                    "result": "FAIL",
+                    "severity": 10
+                }
+            ],
+            "key": [
+                "Universal Profile Checks",
+                null,
+                null
+            ],
+            "result": {
+                "FAIL": 4
+            }
+        }
+    ]
+}

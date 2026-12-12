@@ -1,0 +1,107 @@
+/*!
+ * EasyType Fonts
+ * © 2025 Andrzej Marczewski — SIL Open Font License 1.1
+ * Based on Noto Sans. Modifications: optical anchoring + spacing for neuro-inclusive readability.
+ */
+
+@font-face {
+  font-family: 'EasyType Sans';
+  src: url('../fonts/web/EasyTypeSans-Regular.woff2') format('woff2'),
+       url('../fonts/ttf/EasyTypeSans-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'EasyType Sans';
+  src: url('../fonts/web/EasyTypeSans-Italic.woff2') format('woff2'),
+       url('../fonts/ttf/EasyTypeSans-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'EasyType Sans';
+  src: url('../fonts/web/EasyTypeSans-Bold.woff2') format('woff2'),
+       url('../fonts/ttf/EasyTypeSans-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'EasyType Sans';
+  src: url('../fonts/web/EasyTypeSans-BoldItalic.woff2') format('woff2'),
+       url('../fonts/ttf/EasyTypeSans-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* EasyType Focus */
+@font-face {
+  font-family: 'EasyType Focus';
+  src: url('../fonts/web/EasyTypeFocus-Regular.woff2') format('woff2'),
+       url('../fonts/ttf/EasyTypeFocus-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'EasyType Focus';
+  src: url('../fonts/web/EasyTypeFocus-Italic.woff2') format('woff2'),
+       url('../fonts/ttf/EasyTypeFocus-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'EasyType Focus';
+  src: url('../fonts/web/EasyTypeFocus-Bold.woff2') format('woff2'),
+       url('../fonts/ttf/EasyTypeFocus-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'EasyType Focus';
+  src: url('../fonts/web/EasyTypeFocus-BoldItalic.woff2') format('woff2'),
+       url('../fonts/ttf/EasyTypeFocus-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* EasyType Steady */
+@font-face {
+  font-family: 'EasyType Steady';
+  src: url('../fonts/web/EasyTypeSteady-Regular.woff2') format('woff2'),
+       url('../fonts/ttf/EasyTypeSteady-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'EasyType Steady';
+  src: url('../fonts/web/EasyTypeSteady-Italic.woff2') format('woff2'),
+       url('../fonts/ttf/EasyTypeSteady-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'EasyType Steady';
+  src: url('../fonts/web/EasyTypeSteady-Bold.woff2') format('woff2'),
+       url('../fonts/ttf/EasyTypeSteady-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'EasyType Steady';
+  src: url('../fonts/web/EasyTypeSteady-BoldItalic.woff2') format('woff2'),
+       url('../fonts/ttf/EasyTypeSteady-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+ 
