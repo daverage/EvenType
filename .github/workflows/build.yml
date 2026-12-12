@@ -62,7 +62,7 @@ jobs:
           path: fonts
 
       - name: Install FontBakery
-        run: pip install fontbakery==1.1.0
+        run: pip install 'fontbakery[googlefonts]==1.1.0' glyphsets==1.1.0 gfsubsets==2025.11.4 shaperglot==1.2.2
 
       - name: Run strict FontBakery checks
         run: bash "Generator Tools/check-fontbakery.sh" validation
