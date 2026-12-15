@@ -34,6 +34,11 @@ jobs:
           export SOURCE_DATE_EPOCH="$(git show -s --format=%ct HEAD)"
           python3 "Generator Tools/font.py"
 
+      - name: Verify common glyphsets and language shaping
+        run: |
+          pip install glyphsets==1.1.0 shaperglot==1.2.2 brotli
+          python3 "Generator Tools/check_common_languages.py" fonts
+
       - name: Upload built fonts
         uses: actions/upload-artifact@v4
         with:

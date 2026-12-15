@@ -1,4 +1,10 @@
-# EvenType 1.2.0
+# EvenType 1.2.1
+
+This maintenance release adds build validation for 80 orthographies across six Google Fonts glyphsets. All twelve desktop and twelve web font files pass. The downloadable font binaries are identical to v1.2.0.
+
+The repository includes a proposed change to Google Fonts’ shared subset ranges to cover thirteen characters already present in EvenType. A local proof of the combined ranges passes all 80 orthographies. Google Fonts hosted delivery remains pending upstream review.
+
+## EvenType 1.2.0
 
 EvenType is the project brand. The installable families are **Even Type Sans**, **Even Type Focus** and **Even Type Steady**. The compact filenames and PostScript names, such as `EvenTypeSans-Regular`, remain stable from the release candidates. Each family has Regular, Italic, Bold and Bold Italic in TTF and WOFF2.
 

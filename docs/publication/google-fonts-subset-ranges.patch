@@ -1,0 +1,60 @@
+--- a/subsets-input/latin_unique-glyphs.nam
++++ b/subsets-input/latin_unique-glyphs.nam
+@@ -53,3 +53,13 @@
+ 0x2215  ∕ DIVISION SLASH
+ 0xFEFF    ZERO WIDTH NO-BREAK SPACE (BOM)
+ 0xFFFD  � REPLACEMENT CHARACTER
++
++# Additional marks for the supported orthographies
++0x02D8    BREVE
++0x02D9    DOT ABOVE
++0x02DB    OGONEK
++0x0302    COMBINING CIRCUMFLEX ACCENT
++0x0306    COMBINING BREVE
++0x0307    COMBINING DOT ABOVE
++0x030A    COMBINING RING ABOVE
++0x0327    COMBINING CEDILLA
+--- a/subsets-input/latin-ext_unique-glyphs.nam
++++ b/subsets-input/latin-ext_unique-glyphs.nam
+@@ -42,1 +42,12 @@
+ 0x2113  ℓ SCRIPT SMALL L
++
++# Additional marks for the supported orthographies
++0x0302    COMBINING CIRCUMFLEX ACCENT
++0x0306    COMBINING BREVE
++0x0307    COMBINING DOT ABOVE
++0x030A    COMBINING RING ABOVE
++0x030B    COMBINING DOUBLE ACUTE ACCENT
++0x030C    COMBINING CARON
++0x0326    COMBINING COMMA BELOW
++0x0327    COMBINING CEDILLA
++0x0328    COMBINING OGONEK
+--- a/subsets-input/vietnamese_unique-glyphs.nam
++++ b/subsets-input/vietnamese_unique-glyphs.nam
+@@ -109,3 +109,8 @@
+ 0x1EF8  Ỹ LATIN CAPITAL LETTER Y WITH TILDE
+ 0x1EF9  ỹ LATIN SMALL LETTER Y WITH TILDE
+ 0x20AB  ₫ DONG SIGN
++
++# Additional marks for the supported orthographies
++0x0302    COMBINING CIRCUMFLEX ACCENT
++0x0306    COMBINING BREVE
++0x031B    COMBINING HORN
+--- a/subsets-input/cyrillic_unique-glyphs.nam
++++ b/subsets-input/cyrillic_unique-glyphs.nam
+@@ -11,1 +11,5 @@
+ 0x2116 # NUMERO SIGN
++
++# Additional marks for the supported orthographies
++0x0302    COMBINING CIRCUMFLEX ACCENT
++0x0306    COMBINING BREVE
+--- a/subsets-input/cyrillic-ext_unique-glyphs.nam
++++ b/subsets-input/cyrillic-ext_unique-glyphs.nam
+@@ -9,3 +9,7 @@
+ 0x20B4 HRYVNIA SIGN
+ 0xFE2E ︮ COMBINING CYRILLIC TITLO LEFT HALF
+ 0xFE2F ︯ COMBINING CYRILLIC TITLO RIGHT HALF
++
++# Additional marks for the supported orthographies
++0x0306    COMBINING BREVE
++0x030B    COMBINING DOUBLE ACUTE ACCENT
