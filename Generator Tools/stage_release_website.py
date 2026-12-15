@@ -1,5 +1,6 @@
 """Stage the static EvenType publication payload from a strict allowlist."""
 import argparse
+import hashlib
 from pathlib import Path
 import re
 import shutil
@@ -27,6 +28,14 @@ def stage(output, distribution, version):
                      for style in ("Regular", "Italic", "Bold", "BoldItalic"))
     for name in files:
         copy(ROOT / name, output, name)
+    theme = output / "css/site-theme.css"
+    theme_version = hashlib.sha256(theme.read_bytes()).hexdigest()[:12]
+    versioned_theme = f"css/site-theme-{theme_version}.css"
+    theme.rename(output / versioned_theme)
+    for name in ("demo.html", "Generator Tools/font_viewer.html"):
+        page = output / name
+        html = page.read_text(encoding="utf-8").replace("css/site-theme.css", versioned_theme)
+        page.write_text(html, encoding="utf-8")
     for kind in ("desktop", "web"):
         name = f"EvenType-{version}-{kind}.zip"
         copy(distribution / name, output, f"downloads/{name}")
@@ -35,21 +44,44 @@ def stage(output, distribution, version):
         destination = output / (f"docs/{name}.html" if "/" not in name else "research/index.html")
         destination.parent.mkdir(parents=True, exist_ok=True)
         markdown = re.sub(r'\]\(([^:/()]+)\.md\)', r'](\1.html)', source.read_text(encoding="utf-8"))
-        subprocess.run(["pandoc", "-f", "gfm", "-t", "html5", "-s",
-                        "--metadata", f"pagetitle=EvenType {source.stem.replace('-', ' ')}",
-                        "-o", str(destination)], input=markdown, text=True, check=True)
+        article = subprocess.run(
+            ["pandoc", "-f", "gfm", "-t", "html5"],
+            input=markdown, text=True, check=True, capture_output=True,
+        ).stdout
+        title = source.stem.replace("-", " ").capitalize()
+        destination.write_text(f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} · EvenType</title>
+<link rel="stylesheet" href="../css/eventype.css">
+<link rel="stylesheet" href="../{versioned_theme}">
+</head>
+<body class="ey-shell">
+<nav class="ey-nav" aria-label="Main navigation">
+<a class="ey-brand" href="../index.html"><img src="../assets/icon.png" alt="" width="32" height="32">EvenType</a>
+<a href="../demo.html">Specimen</a>
+<a href="../Generator%20Tools/font_viewer.html">Glyphs</a>
+<a href="../index.html#download">Download</a>
+</nav>
+<main class="ey-wrap ey-doc">
+{article}</main>
+</body>
+</html>
+""", encoding="utf-8")
     index = (ROOT / "index.html").read_text(encoding="utf-8")
+    index = index.replace("css/site-theme.css", versioned_theme)
     index = index.replace("docs/migration.md", "docs/migration.html").replace("research/README.md", "research/index.html")
     links = (
-        f'<p><a href="downloads/EvenType-{version}-desktop.zip">Desktop ZIP</a> · '
-        f'<a href="downloads/EvenType-{version}-web.zip">Web ZIP</a> · '
+        f'<p class="ey-downloads"><a class="ey-btn" href="downloads/EvenType-{version}-desktop.zip" download>Desktop ZIP</a>'
+        f'<a class="ey-btn" href="downloads/EvenType-{version}-web.zip" download>Web ZIP</a>'
         '<a href="docs/release-notes.html">Release notes</a></p>'
-        '<p><a href="Generator%20Tools/font_viewer.html">Glyph viewer</a></p>'
     )
-    anchor = '<p><a href="demo.html">'
+    anchor = '<!-- Release downloads -->'
     if index.count(anchor) != 1:
-        raise ValueError("Expected one specimen link in the landing page")
-    (output / "index.html").write_text(index.replace(anchor, links + anchor), encoding="utf-8")
+        raise ValueError("Expected one release download marker in the landing page")
+    (output / "index.html").write_text(index.replace(anchor, links), encoding="utf-8")
 
 
 if __name__ == "__main__":

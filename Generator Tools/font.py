@@ -53,9 +53,10 @@ import requests
 
 from repository_metadata import repository_url
 from fontTools.misc.roundTools import otRound
-from fontTools.otlLib.builder import buildStatTable
+from fontTools.otlLib.builder import buildLookup, buildPairPosGlyphsSubtable, buildStatTable
 from fontTools.ttLib import TTFont
 from fontTools.ttLib.tables._g_l_y_f import Glyph, GlyphCoordinates, OVERLAP_COMPOUND, flagOverlapSimple
+from fontTools.ttLib.tables.otBase import ValueRecord
 from fontTools.ttLib.tables.otTables import Anchor, BaseRecord
 
 # ─── Logging ──────────────────────────────────────────────────────────────────
@@ -67,6 +68,9 @@ log = logging.getLogger("eventype")
 
 SCRIPT_DIR        = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT         = os.path.dirname(SCRIPT_DIR)
+with open(os.path.join(SCRIPT_DIR, "kerning-adjustments.json"), encoding="utf-8") as kerning_file:
+    KERNING_ADJUSTMENTS: dict[str, dict[str, int]] = json.load(kerning_file)
+
 BASECACHE         = os.path.join(REPO_ROOT, "base_fonts")
 OUT_TTF           = os.path.join(REPO_ROOT, "fonts", "ttf")
 OUT_WEB           = os.path.join(REPO_ROOT, "fonts", "web")
@@ -841,6 +845,34 @@ def apply_micro_spacing(tt: TTFont, level: float, alternates: dict[str, str] | N
         affected.add(gname)
     log.info("✓ Micro-spacing: %d glyphs", len(affected))
 
+def apply_pair_kerning(tt: TTFont, adjustments: dict[str, int]) -> None:
+    """Append pair-specific X advance adjustments to the existing kerning."""
+    layout = tt["GPOS"].table
+    kern_features = [
+        record.Feature for record in layout.FeatureList.FeatureRecord
+        if record.FeatureTag == "kern"
+    ]
+    if not kern_features:
+        raise ValueError("Pair adjustments require an existing GPOS kern feature")
+
+    cmap = tt.getBestCmap()
+    pairs = {}
+    for characters, delta in adjustments.items():
+        left, right = map(ord, characters)
+        value = ValueRecord()
+        value.XAdvance = delta
+        pairs[cmap[left], cmap[right]] = (value, None)
+
+    subtable = buildPairPosGlyphsSubtable(pairs, tt.getReverseGlyphMap())
+    lookups = layout.LookupList.Lookup
+    lookup_index = len(lookups)
+    lookups.append(buildLookup([subtable]))
+    layout.LookupList.LookupCount = len(lookups)
+    for feature in kern_features:
+        feature.LookupListIndex.append(lookup_index)
+        feature.LookupCount = len(feature.LookupListIndex)
+
+
 # ─── Naming ───────────────────────────────────────────────────────────────────
 
 def set_naming(
@@ -1517,6 +1549,10 @@ def build_one(
     # 5. Spacing
     apply_comfort_spacing(tt, cfg.letter_spacing, cfg.word_spacing)
     apply_micro_spacing(tt, cfg.micro_level, alternates)
+    if family == "Even Type Steady":
+        apply_pair_kerning(tt, {"wa": -(tt["head"].unitsPerEm // 16)})
+    font_key = f"{family.replace(' ', '')}-{style_key}"
+    apply_pair_kerning(tt, KERNING_ADJUSTMENTS[font_key])
 
     # 6. Metadata and space handling
     set_naming(tt, family, style_key, style_label, weight)

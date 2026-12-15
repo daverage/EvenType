@@ -49,3 +49,8 @@ Keep any further row-level recovery in a restricted workspace and report only ag
 3. Counterbalance passage assignment and font order across readers, time reading independently of questions and ratings, and predefine exclusions, sample size and primary outcomes.
 4. Measure comprehension and reading time together, with comfort and effort as separate outcomes. Record participants and trials separately, and report within-reader differences and uncertainty.
 5. Compare one feature at a time when testing a mechanism such as entry cues or spacing. Obtain appropriate consent and use a data retention plan before recruitment.
+
+A separate [facilitated EvenType pilot](reading-pilot/README.md) implements a
+four-condition comparison with a pinned Inter 4.1 control, independent reading
+and comprehension measurements, and automatic submission to private server storage. Its results belong
+to a new evidence record.

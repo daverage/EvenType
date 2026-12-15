@@ -24,7 +24,7 @@
                 --fg: var(--ey-text);
                 --muted: var(--ey-muted);
                 --card: var(--ey-surface);
-                --ring: rgba(15, 82, 87, 0.12);
+                --ring: var(--ey-rule);
                 --accent: var(--ey-brand);
 
                 --size: 16px; /* live control */
@@ -46,26 +46,10 @@
                 line-height: 1.5;
             }
 
-            header {
-                position: sticky;
-                top: 0;
-                z-index: 10;
-                background: var(--card);
-                border-bottom: 1px solid var(--ring);
-                padding: 14px;
-                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
-            }
-            .row {
-                display: flex;
-                flex-direction: column;
-                gap: 10px;
-                align-items: flex-start;
-            }
-            .row.controls {
-                margin-top: 10px;
-            }
-            .row > * {
-                margin: 0;
+            .controls {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+                gap: 1rem;
             }
             label {
                 font-size: 12px;
@@ -83,6 +67,7 @@
                 max-width: 1200px;
                 width: 100%;
             }
+            .specimen-main { padding-top: 0; }
 
             .family {
                 margin: 24px 0 32px 0;
@@ -97,21 +82,6 @@
                 grid-template-columns: 1fr;
                 gap: 16px;
             }
-            .card.ey-card {
-                border-color: var(--ring);
-                box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
-            }
-            @media (min-width: 640px) {
-                .row {
-                    flex-direction: row;
-                    flex-wrap: wrap;
-                    align-items: center;
-                }
-                label {
-                    width: auto;
-                    min-width: 220px;
-                }
-            }
             @media (min-width: 900px) {
                 .grid {
                     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -120,12 +90,6 @@
             @media (min-width: 1200px) {
                 .grid {
                     grid-template-columns: repeat(4, 1fr);
-                }
-                header {
-                    padding: 18px 22px;
-                }
-                main {
-                    padding: 32px 24px 48px;
                 }
             }
             .meta {
@@ -161,15 +125,9 @@
             }
 
             .kbd {
-                font:
-                    12px/1.2 ui-monospace,
-                    SFMono-Regular,
-                    Menlo,
-                    Consolas,
-                    "Liberation Mono",
-                    monospace;
-                background: #f1f1f1;
-                border: 1px solid #e2e2e2;
+                font: 12px / 1.2 var(--ey-mono-font);
+                background: var(--ey-surface);
+                border: 1px solid var(--ey-rule);
                 border-radius: 6px;
                 padding: 2px 6px;
             }
@@ -225,13 +183,14 @@
         </style>
     </head>
     <body class="ey-shell ey-specimen">
-        <header>
-            <div class="row">
-                <strong>EvenType Specimen</strong>
-                <a href="index.html">Project home</a>
-                <span class="chip ey-chip">12 styles</span>
-                <span class="chip ey-chip">Live controls</span>
-            </div>
+        <nav class="ey-nav" aria-label="Main navigation">
+            <a class="ey-brand" href="index.html"><img src="assets/icon.png" alt="" width="32" height="32" />EvenType</a>
+            <a href="demo.html" aria-current="page">Specimen</a>
+            <a href="Generator%20Tools/font_viewer.html">Glyphs</a>
+            <a href="index.html#download">Download</a>
+        </nav>
+        <header class="ey-wrap ey-tool-head">
+            <h1 class="ey-page-title">Specimen</h1>
             <div class="row controls">
                 <label
                     >Size

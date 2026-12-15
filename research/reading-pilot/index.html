@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Reading pilot · EvenType</title>
+    <link rel="stylesheet" href="../../css/site-theme.css">
+    <style>
+        :root { --ey-body-font: system-ui, sans-serif; }
+        .pilot { max-width: 760px; }
+        .pilot form:not([hidden]), .pilot fieldset { display: grid; gap: 0.65rem; }
+        .pilot fieldset { border: 1px solid var(--ey-rule); border-radius: 6px; margin: 0; }
+        .pilot button { font: inherit; justify-self: start; border: 0; cursor: pointer; }
+        .pilot button:disabled { opacity: 0.55; cursor: wait; }
+        .pilot input[type="number"] { width: 5rem; padding: 0.35rem; font: inherit; }
+        #passage { width: 600px; max-width: 100%; font-size: 20px; line-height: 1.6; font-weight: 400; }
+        #status:empty { display: none; }
+    </style>
+    <script type="module" src="pilot.mjs"></script>
+</head>
+<body class="ey-shell">
+    <main class="ey-wrap pilot">
+        <h1 class="ey-page-title">Reading pilot</h1>
+        <form id="setup">
+            <p>Read silently at your usual pace. Select “Finished reading” before answering two questions from memory and rating the reading experience. Choose “Unsure” if you don’t know. There is one practice passage and four recorded passages.</p>
+            <p>Use a desktop or laptop at 100% browser zoom. Keep this tab visible while reading. You can stop at any time by closing the page.</p>
+            <p>When you finish, your responses are saved to the study server. The test asks for no names or contact details. Closing the page before submitting ends the session without saving your responses.</p>
+            <button class="ey-btn">Start practice</button>
+        </form>
+        <section id="task" hidden>
+            <h2 id="heading" tabindex="-1"></h2>
+            <button id="read" class="ey-btn">Show passage</button>
+            <div id="reading" hidden>
+                <p id="passage" tabindex="-1"></p>
+                <button id="finish" class="ey-btn" disabled>Finished reading</button>
+            </div>
+            <form id="answers" hidden></form>
+        </section>
+        <section id="complete" hidden>
+            <h2 tabindex="-1">Pilot complete</h2>
+            <p id="save-message"></p>
+            <button id="retry-save" class="ey-btn" hidden>Retry saving</button>
+        </section>
+        <p id="status" role="status"></p>
+        <template id="ratings">
+            <fieldset>
+                <legend>Reading experience</legend>
+                <label>How comfortable was the text to read?
+                    <select name="comfort" required>
+                        <option value="">Choose a rating</option>
+                        <option value="1">1 — Very uncomfortable</option>
+                        <option value="2">2 — Uncomfortable</option>
+                        <option value="3">3 — Neither comfortable nor uncomfortable</option>
+                        <option value="4">4 — Comfortable</option>
+                        <option value="5">5 — Very comfortable</option>
+                    </select>
+                </label>
+                <label>How much mental effort did reading take?
+                    <select name="effort" required>
+                        <option value="">Choose a rating</option>
+                        <option value="1">1 — Very little effort</option>
+                        <option value="2">2 — A little effort</option>
+                        <option value="3">3 — Moderate effort</option>
+                        <option value="4">4 — A lot of effort</option>
+                        <option value="5">5 — Very high effort</option>
+                    </select>
+                </label>
+            </fieldset>
+        </template>
+    </main>
+</body>
+</html>

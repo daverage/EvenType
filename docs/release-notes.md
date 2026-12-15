@@ -4,6 +4,7 @@ EvenType is the project brand. The installable families are **Even Type Sans**, 
 
 - Adds zero-advance combining macron and tilde below, removes 37 private-use aliases while retaining internal OpenType glyphs, and updates the submission routing declarations.
 - Includes the verified WP4 Cyrillic EL with descender, Yoruba combining vertical line below and targeted mark-attachment corrections.
+- Refines targeted glyph-pair kerning across all twelve styles and updates the website, specimen and glyph viewer.
 - Keeps the logo, family design parameters and historical EasyType research labels.
 - The desktop ZIP includes TTFs. The web ZIP includes WOFF2 files and WOFF2-only CSS. The npm package includes both font formats and its stylesheet. All packages include the licence and migration documentation. The specimen, glyph viewer, and submission metadata are in the source checkout.
 - The release archives and local npm package contain no participant-level files or study endpoints.

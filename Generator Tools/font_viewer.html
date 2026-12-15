@@ -4,49 +4,16 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>EvenType — Glyph Viewer</title>
+        <link rel="stylesheet" href="../css/eventype.css" />
+        <link rel="stylesheet" href="../css/site-theme.css" />
         <style>
             :root {
-                --ink: #1a1916;
-                --paper: #f5f3ef;
-                --muted: #9a9690;
-                --rule: #e2dfd8;
-                --accent: #9841ff;
-                --cell: #fff;
-            }
-
-            * {
-                margin: 0;
-                padding: 0;
-                box-sizing: border-box;
-            }
-
-            body {
-                background: var(--paper);
-                color: var(--ink);
-                font-family: "Georgia", serif;
-                min-height: 100vh;
-            }
-
-            header {
-                position: sticky;
-                top: 0;
-                z-index: 100;
-                background: var(--paper);
-                border-bottom: 1px solid var(--rule);
-                padding: 1rem 2rem;
-                display: flex;
-                align-items: center;
-                gap: 2rem;
-                flex-wrap: wrap;
-            }
-
-            .wordmark {
-                font-size: 1.1rem;
-                letter-spacing: 0.12em;
-                text-transform: uppercase;
-                color: var(--accent);
-                font-family: sans-serif;
-                font-weight: 700;
+                --ink: var(--ey-text);
+                --paper: var(--ey-bg);
+                --muted: var(--ey-muted);
+                --rule: var(--ey-rule);
+                --accent: var(--ey-brand);
+                --cell: var(--ey-surface);
             }
 
             .controls {
@@ -67,7 +34,7 @@
                 text-transform: uppercase;
                 letter-spacing: 0.1em;
                 color: var(--muted);
-                font-family: sans-serif;
+                font-family: var(--ey-body-font);
             }
 
             select {
@@ -77,7 +44,7 @@
                 border-radius: 4px;
                 padding: 0.35rem 2rem 0.35rem 0.6rem;
                 font-size: 0.85rem;
-                font-family: sans-serif;
+                font-family: var(--ey-body-font);
                 color: var(--ink);
                 cursor: pointer;
                 background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%239a9690'/%3E%3C/svg%3E");
@@ -86,7 +53,6 @@
             }
 
             select:focus {
-                outline: none;
                 border-color: var(--accent);
             }
 
@@ -97,15 +63,15 @@
 
             #size-label {
                 font-size: 0.75rem;
-                font-family: sans-serif;
+                font-family: var(--ey-body-font);
                 color: var(--muted);
                 min-width: 2rem;
             }
 
             .count {
-                margin-left: auto;
+                margin: 1rem 0 0;
                 font-size: 0.75rem;
-                font-family: sans-serif;
+                font-family: var(--ey-body-font);
                 color: var(--muted);
             }
 
@@ -115,7 +81,7 @@
 
             /* Specimen strip */
             #specimen {
-                padding: 1.5rem 2rem;
+                padding: 1.5rem var(--ey-gutter);
                 border-bottom: 1px solid var(--rule);
                 background: var(--cell);
             }
@@ -125,7 +91,7 @@
                 text-transform: uppercase;
                 letter-spacing: 0.12em;
                 color: var(--muted);
-                font-family: sans-serif;
+                font-family: var(--ey-body-font);
                 margin-bottom: 0.5rem;
             }
 
@@ -141,8 +107,8 @@
                 display: flex;
                 align-items: center;
                 justify-content: center;
-                padding: 6rem;
-                font-family: sans-serif;
+                padding: 4rem var(--ey-gutter);
+                font-family: var(--ey-body-font);
                 font-size: 0.85rem;
                 color: var(--muted);
                 gap: 0.75rem;
@@ -186,16 +152,16 @@
             }
 
             .cell:hover {
-                background: #f0edf7;
+                background: var(--ey-highlight);
                 cursor: copy;
             }
 
             .cell.wedge {
-                background: #fdf8ff;
+                background: #f1f4df;
             }
 
             .cell.wedge:hover {
-                background: #ede0ff;
+                background: var(--ey-highlight);
             }
 
             .glyph {
@@ -224,7 +190,7 @@
                 color: var(--paper);
                 border-radius: 6px;
                 padding: 0.6rem 0.85rem;
-                font-family: sans-serif;
+                font-family: var(--ey-body-font);
                 font-size: 0.75rem;
                 line-height: 1.6;
                 white-space: nowrap;
@@ -245,9 +211,15 @@
             }
         </style>
     </head>
-    <body>
-        <header>
-            <div class="wordmark">EvenType</div>
+    <body class="ey-shell">
+        <nav class="ey-nav" aria-label="Main navigation">
+            <a class="ey-brand" href="../index.html"><img src="../assets/icon.png" alt="" width="32" height="32" />EvenType</a>
+            <a href="../demo.html">Specimen</a>
+            <a href="font_viewer.html" aria-current="page">Glyphs</a>
+            <a href="../index.html#download">Download</a>
+        </nav>
+        <header class="ey-wrap ey-tool-head">
+            <h1 class="ey-page-title">Glyph viewer</h1>
 
             <div class="controls">
                 <div class="control">
@@ -279,16 +251,18 @@
             <div class="count"><strong id="cnt">—</strong> glyphs</div>
         </header>
 
-        <div id="specimen">
-            <div id="spec-label">Disambiguation specimen</div>
-            <div id="spec-text">b d p q h n i l 1 0 O</div>
-        </div>
+        <main>
+            <div id="specimen">
+                <div id="spec-label">Disambiguation specimen</div>
+                <div id="spec-text">b d p q h n i l 1 0 O</div>
+            </div>
 
-        <div id="loading">
-            <div class="spinner"></div>
-            Loading font…
-        </div>
-        <div id="grid" style="display: none"></div>
+            <div id="loading">
+                <div class="spinner"></div>
+                Loading font…
+            </div>
+            <div id="grid" style="display: none"></div>
+        </main>
 
         <div id="tip"></div>
 

@@ -25,7 +25,7 @@ def synchronize(check):
     patterns = {
         "readme.md": (r'^(- GitHub: )\[[^\]]+\]\(https://github\.com/[^)]+\)',
                       lambda m: m[1] + f"[{url.removeprefix('https://')}]({url})"),
-        "index.html": (r'(<a href=")https://github\.com/[^"]+("\s*>View on GitHub</a\s*>)',
+        "index.html": (r'(<a href=")https://github\.com/[^"]+("\s*>GitHub</a\s*>)',
                        lambda m: m[1] + url + m[2]),
         "METADATA.pb": (r'(repository_url: )"[^"]+"', lambda m: m[1] + json.dumps(url)),
         "DESCRIPTION.en_us.html": (r'(<a href=")[^"]+(">GitHub</a>)', lambda m: m[1] + url + m[2]),

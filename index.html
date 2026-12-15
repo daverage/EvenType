@@ -56,140 +56,86 @@
         <link rel="manifest" href="assets/site.webmanifest" />
         <link rel="stylesheet" href="css/eventype.css" />
         <link rel="stylesheet" href="css/site-theme.css" />
-        <style>
-            header img {
-                width: min(160px, 50vw);
-                height: auto;
-            }
-            header h1 {
-                margin: 0.65rem 0 0;
-                font-size: clamp(1.9rem, 6vw, 2.5rem);
-                font-weight: 700;
-                color: var(--ey-brand-dark);
-            }
-            header p.intro {
-                max-width: 60ch;
-                margin: 0.9rem auto 1.5rem;
-                color: var(--ey-muted);
-                font-size: 1rem;
-                padding: 0 0.5rem;
-            }
-            h2 {
-                font-size: 1.15rem;
-                margin: 0.35rem 0 0.55rem;
-                color: var(--ey-brand-dark);
-            }
-            .sample {
-                margin: 0.75rem 0;
-            }
-            .small {
-                font-size: 0.9rem;
-                color: var(--ey-muted);
-            }
-            ul {
-                margin: 0.6rem 0 0.6rem 1.1rem;
-                line-height: 1.6;
-            }
-            code {
-                display: block;
-                padding: 0.5rem 0.75rem;
-                background: #f4f4f4;
-                border-radius: var(--ey-radius);
-                font-size: 0.9rem;
-                overflow-wrap: anywhere;
-            }
-            footer a {
-                color: var(--ey-brand-dark);
-                text-decoration: none;
-            }
-            footer a:hover {
-                text-decoration: underline;
-            }
-
-            @media (min-width: 600px) {
-                header p.intro {
-                    font-size: 1.05rem;
-                }
-            }
-        </style>
     </head>
-
     <body class="ey-shell">
+        <nav class="ey-nav" aria-label="Main navigation">
+            <a class="ey-brand" href="index.html" aria-current="page"><img src="assets/icon.png" alt="" width="32" height="32" />EvenType</a>
+            <a href="demo.html">Specimen</a>
+            <a href="Generator%20Tools/font_viewer.html">Glyphs</a>
+            <a href="#download">Download</a>
+        </nav>
+
         <header class="ey-hero">
-            <img src="assets/icon.png" alt="EvenType logo" />
-            <h1>EvenType</h1>
-            <p class="intro ey-intro">
-                Three open-source typefaces that explore spacing, x-height and
-                visual differences between similar letters.
-            </p>
-            <a class="cta ey-btn" href="#download">Download the fonts</a>
+            <div class="ey-hero-copy">
+                <h1>EvenType</h1>
+                <p>Three open-source typefaces that explore spacing, x-height and the differences between similar letters.</p>
+                <a class="ey-btn" href="#download">Download fonts</a>
+            </div>
+            <div class="ey-hero-sample" aria-hidden="true">Aa<span>Gg</span></div>
         </header>
 
-        <main class="wrap ey-wrap">
-            <section class="grid ey-grid" id="specimens" aria-label="Font families">
-                <article class="card ey-card" data-family="Even Type Sans">
-                    <h2>Even Type Sans</h2>
-                    <p class="sample">We took the path through the woods and stopped to watch the river.</p>
-                    <p class="small">Mild entry cues and spacing intended for everyday text.</p>
+        <main class="ey-wrap">
+            <section id="specimens" aria-labelledby="specimen-title">
+                <div class="ey-section-head">
+                    <div>
+                        <h2 id="specimen-title">Compare the families</h2>
+                        <a href="demo.html">Explore all 12 styles</a>
+                    </div>
+                    <label class="ey-preview-control" for="preview-text">
+                        Preview text
+                        <input id="preview-text" type="text" maxlength="100" placeholder="Type your own sample…" />
+                    </label>
+                </div>
+
+                <article class="ey-family" style="--family: 'Even Type Sans'">
+                    <div><h3>Even Type Sans</h3><p>Mild entry cues and spacing for everyday text.</p></div>
+                    <p class="ey-preview">A walk by the river.</p>
                 </article>
-                <article class="card ey-card" data-family="Even Type Focus">
-                    <h2>Even Type Focus</h2>
-                    <p class="sample">We took the path through the woods and stopped to watch the river.</p>
-                    <p class="small">Wider letter and word spacing.</p>
+                <article class="ey-family" style="--family: 'Even Type Focus'">
+                    <div><h3>Even Type Focus</h3><p>Wider letter and word spacing.</p></div>
+                    <p class="ey-preview">A walk by the river.</p>
                 </article>
-                <article class="card ey-card" data-family="Even Type Steady">
-                    <h2>Even Type Steady</h2>
-                    <p class="sample">We took the path through the woods and stopped to watch the river.</p>
-                    <p class="small">A taller lowercase body and more pronounced entry cues.</p>
+                <article class="ey-family" style="--family: 'Even Type Steady'">
+                    <div><h3>Even Type Steady</h3><p>A taller lowercase body and stronger entry cues.</p></div>
+                    <p class="ey-preview">A walk by the river.</p>
                 </article>
             </section>
 
-            <section class="grid ey-grid">
-                <article class="card ey-card" id="download">
-                    <h2>Try the fonts</h2>
-                    <p>Download a regular desktop font or compare all four styles in the specimen.</p>
+            <div class="ey-details">
+                <section class="ey-card" id="download">
+                    <h2>Download</h2>
+                    <!-- Release downloads -->
+                    <p>Try a Regular desktop font or get individual TTF and WOFF2 files from the <a href="demo.html">specimen</a>.</p>
                     <ul>
                         <li><a href="fonts/ttf/EvenTypeSans-Regular.ttf" download>Sans Regular TTF</a></li>
                         <li><a href="fonts/ttf/EvenTypeFocus-Regular.ttf" download>Focus Regular TTF</a></li>
                         <li><a href="fonts/ttf/EvenTypeSteady-Regular.ttf" download>Steady Regular TTF</a></li>
                     </ul>
-                    <p><a href="demo.html">Compare all styles and download files</a></p>
-                    <p><a href="docs/migration.md">Migrate an existing EasyType installation</a></p>
-                    <p><a href="LICENSE">SIL Open Font Licence 1.1</a></p>
-                </article>
+                    <p><a href="docs/migration.md">Migrate from EasyType</a> · <a href="LICENSE">SIL Open Font Licence 1.1</a></p>
+                </section>
 
-                <article class="card ey-card">
+                <section class="ey-card">
                     <h2>Research and design</h2>
-                    <p>The project began as a personal accessibility experiment for a reader
-                        with ADHD and dyslexia. Published work on crowding, print size
-                        and reading informed the design.</p>
-                    <p>The current fonts derive from Inter 4.1. Technical validation checks
-                        build, shaping and rendering behaviour. Direct reader outcomes
-                        for these builds remain unverified.</p>
+                    <p>The project began as a personal accessibility experiment for a reader with ADHD and dyslexia. Published work on crowding, print size and reading informed the design.</p>
+                    <p>The current fonts derive from Inter 4.1. Technical validation covers build, shaping and rendering. Reader outcomes for these builds remain unverified.</p>
                     <p><a href="research/README.md">Design rationale and earlier reader studies</a></p>
-                </article>
-            </section>
-
-            <footer class="ey-footer">
-                <p>
-                    © 2025 Andrzej Marczewski - EvenType Fonts. Licenced under
-                    SIL Open Font Licence 1.1.
-                </p>
-                <p>
-                    <a href="https://github.com/daverage/EvenType"
-                        >View on GitHub</a
-                    >
-                </p>
-            </footer>
+                </section>
+            </div>
         </main>
 
+        <footer class="ey-footer">
+            <span>EvenType by Andrzej Marczewski</span>
+            <a href="https://github.com/daverage/EvenType">GitHub</a>
+        </footer>
+
         <script>
-            const cards = [...document.querySelectorAll("[data-family]")];
-            cards.forEach((card) => {
-                const fam = card.dataset.family;
-                card.style.fontFamily = `'${fam}', system-ui, sans-serif`;
-                card.style.fontSize = "18px";
-                card.style.lineHeight = "1.6";
+            const preview = document.getElementById("preview-text");
+            const samples = document.querySelectorAll(".ey-preview");
+            const defaultSample = samples[0].textContent;
+            preview.addEventListener("input", () => {
+                for (const sample of samples) {
+                    sample.textContent = preview.value.trim() || defaultSample;
+                }
             });
         </script>
     </body>
