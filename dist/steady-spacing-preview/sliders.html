@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tune Even Type Steady spacing</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8f7f2; color: #20211d; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 72rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
+h1 { margin: .75rem 0; font-size: clamp(2rem, 6vw, 4rem); line-height: 1.1; }
+a { color: #344120; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-block: 1rem; }
+button, input { font: inherit; }
+button { cursor: pointer; border: 1px solid #344120; background: #344120; color: white; border-radius: 6px; padding: .6rem .85rem; }
+button:disabled { opacity: .55; cursor: wait; }
+input[type="range"] { width: min(100%, 24rem); accent-color: #414d25; }
+input[type="text"] { display: block; width: min(100%, 36rem); padding: .6rem; border: 1px solid #777; border-radius: 6px; }
+.card { border: 1px solid #d8d8cc; background: #fffefa; border-radius: 12px; padding: 1rem; margin-block: 1rem; }
+.card h2 { margin-top: 0; }
+.specimen { margin: .7rem 0; overflow-wrap: anywhere; font-size: clamp(1.8rem, 5vw, 3.5rem); line-height: 1.15; }
+.reading { overflow-wrap: anywhere; font-size: 1.125rem; }
+.controls { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; }
+</style>
+<script defer src="slider-fonts.js"></script>
+<script defer src="sliders.js"></script>
+</head>
+<body>
+<main>
+<a href="index.html">Preset comparison</a> · <a href="pair.html">Tune the wa pair</a>
+<h1>Tune Steady spacing</h1>
+<p>The sliders adjust glyph advances from 0% to 30%. Word-space widths and kerning stay fixed. The 16–22% range uses the tested widths as anchors. Values outside that range extend the same trend.</p>
+<label for="sample">Preview text</label>
+<input id="sample" type="text" maxlength="150" value="A walk by the river.">
+<div class="toolbar">
+<button id="save-profile">Save settings</button>
+<button id="load-profile">Load settings</button>
+<input type="file" id="profile-file" accept=".json,application/json" hidden>
+<button id="reset">Reset to 1.2.0 spacing</button>
+</div>
+<p id="status" role="status"></p>
+<div id="styles"></div>
+<template id="style-template">
+    <section class="card">
+        <h2></h2>
+        <div class="controls">
+            <label>Letter spacing <output></output></label>
+            <input type="range" min="0" max="30" step="0.1">
+            <button type="button" disabled>Download TTF</button>
+        </div>
+        <div class="font-samples">
+            <p class="specimen"></p>
+            <p class="reading">We walked past the willow and watched the water. Warm waves washed against the wall while we waited.</p>
+        </div>
+    </section>
+</template>
+</main>
+</body>
+</html>

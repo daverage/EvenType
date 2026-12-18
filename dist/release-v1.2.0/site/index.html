@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>EvenType Fonts</title>
+        <meta
+            name="description"
+            content="EvenType open-source typefaces"
+        />
+        <meta name="author" content="Andrzej Marczewski" />
+        <meta
+            property="og:title"
+            content="EvenType open-source typefaces"
+        />
+        <meta
+            property="og:description"
+            content="EvenType open-source typefaces"
+        />
+        <meta
+            property="og:image"
+            content="assets/web-app-manifest-512x512.png"
+        />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta
+            name="twitter:title"
+            content="EvenType open-source typefaces"
+        />
+        <meta
+            name="twitter:description"
+            content="EvenType open-source typefaces"
+        />
+        <meta
+            name="twitter:image"
+            content="assets/web-app-manifest-512x512.png"
+        />
+        <link
+            rel="apple-touch-icon"
+            sizes="180x180"
+            href="assets/apple-touch-icon.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="assets/favicon-96x96.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="assets/favicon-96x96.png"
+        />
+        <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <link rel="manifest" href="assets/site.webmanifest" />
+        <link rel="stylesheet" href="css/eventype.css" />
+        <link rel="stylesheet" href="css/site-theme-0eadfb524652.css" />
+    </head>
+    <body class="ey-shell">
+        <nav class="ey-nav" aria-label="Main navigation">
+            <a class="ey-brand" href="index.html" aria-current="page"><img src="assets/icon.png" alt="" width="32" height="32" />EvenType</a>
+            <a href="demo.html">Specimen</a>
+            <a href="Generator%20Tools/font_viewer.html">Glyphs</a>
+            <a href="#download">Download</a>
+        </nav>
+
+        <header class="ey-hero">
+            <div class="ey-hero-copy">
+                <h1>EvenType</h1>
+                <p>Three open-source typefaces that explore spacing, x-height and the differences between similar letters.</p>
+                <a class="ey-btn" href="#download">Download fonts</a>
+            </div>
+            <div class="ey-hero-sample" aria-hidden="true">Aa<span>Gg</span></div>
+        </header>
+
+        <main class="ey-wrap">
+            <section id="specimens" aria-labelledby="specimen-title">
+                <div class="ey-section-head">
+                    <div>
+                        <h2 id="specimen-title">Compare the families</h2>
+                        <a href="demo.html">Explore all 12 styles</a>
+                    </div>
+                    <label class="ey-preview-control" for="preview-text">
+                        Preview text
+                        <input id="preview-text" type="text" maxlength="100" placeholder="Type your own sample…" />
+                    </label>
+                </div>
+
+                <article class="ey-family" style="--family: 'Even Type Sans'">
+                    <div><h3>Even Type Sans</h3><p>Mild entry cues and spacing for everyday text.</p></div>
+                    <p class="ey-preview">A walk by the river.</p>
+                </article>
+                <article class="ey-family" style="--family: 'Even Type Focus'">
+                    <div><h3>Even Type Focus</h3><p>Wider letter and word spacing.</p></div>
+                    <p class="ey-preview">A walk by the river.</p>
+                </article>
+                <article class="ey-family" style="--family: 'Even Type Steady'">
+                    <div><h3>Even Type Steady</h3><p>A taller lowercase body and stronger entry cues.</p></div>
+                    <p class="ey-preview">A walk by the river.</p>
+                </article>
+            </section>
+
+            <div class="ey-details">
+                <section class="ey-card" id="download">
+                    <h2>Download</h2>
+                    <p class="ey-downloads"><a class="ey-btn" href="downloads/EvenType-1.2.0-desktop.zip" download>Desktop ZIP</a><a class="ey-btn" href="downloads/EvenType-1.2.0-web.zip" download>Web ZIP</a><a href="docs/release-notes.html">Release notes</a></p>
+                    <p>Try a Regular desktop font or get individual TTF and WOFF2 files from the <a href="demo.html">specimen</a>.</p>
+                    <ul>
+                        <li><a href="fonts/ttf/EvenTypeSans-Regular.ttf" download>Sans Regular TTF</a></li>
+                        <li><a href="fonts/ttf/EvenTypeFocus-Regular.ttf" download>Focus Regular TTF</a></li>
+                        <li><a href="fonts/ttf/EvenTypeSteady-Regular.ttf" download>Steady Regular TTF</a></li>
+                    </ul>
+                    <p><a href="docs/migration.html">Migrate from EasyType</a> · <a href="LICENSE">SIL Open Font Licence 1.1</a></p>
+                </section>
+
+                <section class="ey-card">
+                    <h2>Research and design</h2>
+                    <p>The project began as a personal accessibility experiment for a reader with ADHD and dyslexia. Published work on crowding, print size and reading informed the design.</p>
+                    <p>The current fonts derive from Inter 4.1. Technical validation covers build, shaping and rendering. Reader outcomes for these builds remain unverified.</p>
+                    <p><a href="research/index.html">Design rationale and earlier reader studies</a></p>
+                </section>
+            </div>
+        </main>
+
+        <footer class="ey-footer">
+            <span>EvenType by Andrzej Marczewski</span>
+            <a href="https://github.com/daverage/EvenType">GitHub</a>
+        </footer>
+
+        <script>
+            const preview = document.getElementById("preview-text");
+            const samples = document.querySelectorAll(".ey-preview");
+            const defaultSample = samples[0].textContent;
+            preview.addEventListener("input", () => {
+                for (const sample of samples) {
+                    sample.textContent = preview.value.trim() || defaultSample;
+                }
+            });
+        </script>
+    </body>
+</html>

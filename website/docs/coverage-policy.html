@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coverage policy · EvenType</title>
+<link rel="stylesheet" href="../css/eventype.css">
+<link rel="stylesheet" href="../css/site-theme-0eadfb524652.css">
+</head>
+<body class="ey-shell">
+<nav class="ey-nav" aria-label="Main navigation">
+<a class="ey-brand" href="../index.html"><img src="../assets/icon.png" alt="" width="32" height="32">EvenType</a>
+<a href="../demo.html">Specimen</a>
+<a href="../Generator%20Tools/font_viewer.html">Glyphs</a>
+<a href="../index.html#download">Download</a>
+</nav>
+<main class="ey-wrap ey-doc">
+<h1 id="language-support-policy">Language support policy</h1>
+<p>Even Type ships the full, tested candidate cmap. The supported
+release baseline is the Google Fonts Latin Core repertoire, with English
+as the reference orthography. The staging metadata routes eligible
+glyphs through Latin, Latin Extended, Greek, Greek Extended, Cyrillic,
+Cyrillic Extended and Vietnamese ranges. These webfont ranges describe
+delivery, while the verified support policy remains scoped by
+orthography. A codepoint appearing in the cmap, a successful example in
+a specimen, and verified support for a whole orthography are
+distinct.</p>
+<p>Additional orthographies have targeted shaping evidence, including
+Yoruba, Serbian Cyrillic, Russian, Ukrainian, Bulgarian, and Modern
+Greek. Treat these results as scoped technical evidence. Extended Latin,
+Cyrillic, Greek, and IPA subsets require a verified repertoire and
+representative attachment and stacking cases before any broader language
+claim. The source repository keeps the WP3 inventory and WP4 evidence
+under <code>research/</code> and <code>audit/</code>.</p>
+<p>The ten WP3/WP4 case counterparts are outside the Google Fonts
+minimum Latin Core repertoire. Their encoded counterparts still trigger
+the independent case-symmetry rule.</p>
+<table>
+<thead>
+<tr>
+<th>Missing codepoints</th>
+<th>Disposition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>U+2C65, U+2C66</td>
+<td>Genuine lowercase forms need reviewed stroke placement,
+intersections and bearings. Existing capital strokes supply design
+material.</td>
+</tr>
+<tr>
+<td>U+A78D, U+A7AA, U+A7AE, U+A7AD, U+A7B2</td>
+<td>Continue to require authenticated cap geometry and case-specific
+optical or orthographic review. U+A7AE especially needs clear
+differentiation from the existing serifed capital I.</td>
+</tr>
+<tr>
+<td>U+0377, U+03FB</td>
+<td>Specialist Greek forms need epigraphic and typographic
+references.</td>
+</tr>
+<tr>
+<td>U+214E</td>
+<td>A direct rotation of Inter f has the wrong lowercase
+proportions.</td>
+</tr>
+</tbody>
+</table>
+<p>No additional outlines were justified by the accepted matrix. The
+current Fontspector Unicode data also finds newer case relationships
+that FontBakery 1.1.0 does not report. These are tracked as submission
+blockers without changing the established public coverage claims.</p>
+</main>
+</body>
+</html>

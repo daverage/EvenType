@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>
+            EvenType – Full Specimen (Even Type Sans, Even Type Focus, EvenType
+            Steady × Regular/Italic/Bold/Bold Italic)
+        </title>
+
+        <link rel="stylesheet" href="css/eventype.css" />
+        <link rel="stylesheet" href="css/site-theme-0eadfb524652.css" />
+
+        <!--
+    Usage:
+    1) Ensure the generated fonts live in fonts/ttf and fonts/web, and that css/eventype.css points to them.
+    2) Open this file in a modern browser from the project root so the stylesheet is resolved.
+  -->
+
+        <style>
+            :root {
+                color-scheme: light;
+                --bg: var(--ey-bg);
+                --fg: var(--ey-text);
+                --muted: var(--ey-muted);
+                --card: var(--ey-surface);
+                --ring: var(--ey-rule);
+                --accent: var(--ey-brand);
+
+                --size: 16px; /* live control */
+                --line: 1.6; /* live control */
+                --letter: 0; /* additional letter-spacing in em */
+                --word: 0; /* additional word-spacing in em */
+            }
+
+            html,
+            body {
+                height: 100%;
+            }
+            body {
+                margin: 0;
+                color: var(--fg);
+                background: var(--bg);
+                font-family: var(--ey-body-font);
+                font-size: 15px;
+                line-height: 1.5;
+            }
+
+            .controls {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+                gap: 1rem;
+            }
+            label {
+                font-size: 12px;
+                color: var(--muted);
+                display: flex;
+                flex-direction: column;
+                gap: 6px;
+                width: 100%;
+            }
+            input[type="range"] {
+                width: 100%;
+                min-height: 32px;
+            }
+            main {
+                max-width: 1200px;
+                width: 100%;
+            }
+            .specimen-main { padding-top: 0; }
+
+            .family {
+                margin: 24px 0 32px 0;
+            }
+            .family h2 {
+                margin: 0 0 12px 0;
+                font-size: clamp(1.4rem, 5vw, 2rem);
+                font-weight: 700;
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+            @media (min-width: 900px) {
+                .grid {
+                    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                }
+            }
+            @media (min-width: 1200px) {
+                .grid {
+                    grid-template-columns: repeat(4, 1fr);
+                }
+            }
+            .meta {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 8px;
+            }
+            .meta .style {
+                font-size: 12px;
+                color: var(--muted);
+            }
+            .sample {
+                font-size: var(--size);
+                line-height: var(--line);
+                letter-spacing: calc(1em * var(--letter));
+                word-spacing: calc(1em * var(--word));
+            }
+            .sample p {
+                margin: 0 0 10px 0;
+            }
+            .rule {
+                height: 1px;
+                background: var(--ring);
+                margin: 8px 0;
+            }
+
+            .size-note {
+                font-size: 12px;
+                color: var(--muted);
+                text-align: right;
+                margin-top: 4px;
+            }
+
+            .kbd {
+                font: 12px / 1.2 var(--ey-mono-font);
+                background: var(--ey-surface);
+                border: 1px solid var(--ey-rule);
+                border-radius: 6px;
+                padding: 2px 6px;
+            }
+
+            /* Font family classes */
+            .of-sans {
+                font-family:
+                    "Even Type Sans",
+                    system-ui,
+                    -apple-system,
+                    Segoe UI,
+                    Roboto,
+                    Helvetica,
+                    Arial,
+
+                    sans-serif;
+            }
+            .of-focus {
+                font-family:
+                    "Even Type Focus",
+                    system-ui,
+                    -apple-system,
+                    Segoe UI,
+                    Roboto,
+                    Helvetica,
+                    Arial,
+
+                    sans-serif;
+            }
+            .of-dys {
+                font-family:
+                    "Even Type Steady",
+                    system-ui,
+                    -apple-system,
+                    Segoe UI,
+                    Roboto,
+                    Helvetica,
+                    Arial,
+
+                    sans-serif;
+            }
+            .of-noto {
+                font-family:
+
+                    system-ui,
+                    -apple-system,
+                    Segoe UI,
+                    Roboto,
+                    Helvetica,
+                    Arial,
+                    sans-serif;
+            }
+        </style>
+    </head>
+    <body class="ey-shell ey-specimen">
+        <nav class="ey-nav" aria-label="Main navigation">
+            <a class="ey-brand" href="index.html"><img src="assets/icon.png" alt="" width="32" height="32" />EvenType</a>
+            <a href="demo.html" aria-current="page">Specimen</a>
+            <a href="Generator%20Tools/font_viewer.html">Glyphs</a>
+            <a href="index.html#download">Download</a>
+        </nav>
+        <header class="ey-wrap ey-tool-head">
+            <h1 class="ey-page-title">Specimen</h1>
+            <div class="row controls">
+                <label
+                    >Size
+                    <input
+                        id="sz"
+                        type="range"
+                        min="12"
+                        max="28"
+                        step="1"
+                        value="16"
+                    />
+                    <span id="szv" class="kbd">16 px</span>
+                </label>
+                <label
+                    >Line height
+                    <input
+                        id="lh"
+                        type="range"
+                        min="1.2"
+                        max="2.0"
+                        step="0.05"
+                        value="1.6"
+                    />
+                    <span id="lhv" class="kbd">1.60</span>
+                </label>
+                <label
+                    >Letter spacing
+                    <input
+                        id="ls"
+                        type="range"
+                        min="-0.02"
+                        max="0.08"
+                        step="0.005"
+                        value="0"
+                    />
+                    <span id="lsv" class="kbd">0.000 em</span>
+                </label>
+                <label
+                    >Word spacing
+                    <input
+                        id="ws"
+                        type="range"
+                        min="-0.05"
+                        max="0.20"
+                        step="0.01"
+                        value="0"
+                    />
+                    <span id="wsv" class="kbd">0.00 em</span>
+                </label>
+            </div>
+        </header>
+
+        <main class="ey-wrap specimen-main">
+            <!-- FAMILY: Even Type Sans -->
+            <section class="family">
+                <h2>Even Type Sans</h2>
+                <ul aria-label="Download font files">
+                    <li>Regular <a href="fonts/ttf/EvenTypeSans-Regular.ttf" download aria-label="Regular TTF">TTF</a> · <a href="fonts/web/EvenTypeSans-Regular.woff2" download aria-label="Regular WOFF2">WOFF2</a></li>
+                    <li>Italic <a href="fonts/ttf/EvenTypeSans-Italic.ttf" download aria-label="Italic TTF">TTF</a> · <a href="fonts/web/EvenTypeSans-Italic.woff2" download aria-label="Italic WOFF2">WOFF2</a></li>
+                    <li>Bold <a href="fonts/ttf/EvenTypeSans-Bold.ttf" download aria-label="Bold TTF">TTF</a> · <a href="fonts/web/EvenTypeSans-Bold.woff2" download aria-label="Bold WOFF2">WOFF2</a></li>
+                    <li>Bold Italic <a href="fonts/ttf/EvenTypeSans-BoldItalic.ttf" download aria-label="Bold Italic TTF">TTF</a> · <a href="fonts/web/EvenTypeSans-BoldItalic.woff2" download aria-label="Bold Italic WOFF2">WOFF2</a></li>
+                </ul>
+                <div class="grid of-sans">
+                    <!-- Regular -->
+                    <div class="card ey-card">
+                        <div class="meta"><div class="style">Regular</div></div>
+                        <div
+                            class="sample"
+                            style="font-weight: 400; font-style: normal"
+                        >
+                            <p>
+                                <strong>Pangram</strong>: The quick brown fox
+                                jumps over the lazy dog.
+                            </p>
+                            <p>
+                                Alt pangram: Pack my box with five dozen liquor
+                                jugs.
+                            </p>
+                            <div class="rule"></div>
+                            <p>
+                                <strong>Numbers</strong>: 0 1 2 3 4 5 6 7 8 9 ·
+                                £ € $ % ¼ ½ ¾
+                            </p>
+                            <div class="rule"></div>
+                            <p><strong>Paragraph</strong>: We took the path through the woods and stopped to watch the river.</p>
+                        </div>
+                        <div class="size-note">400 / normal</div>
+                    </div>
+
+                    <!-- Italic -->
+                    <div class="card ey-card">
+                        <div class="meta"><div class="style">Italic</div></div>
+                        <div
+                            class="sample"
+                            style="font-weight: 400; font-style: italic"
+                        >
+                            <p>
+                                <strong>Pangram</strong>: The quick brown fox
+                                jumps over the lazy dog.
+                            </p>
+                            <p>
+                                Alt pangram: Sphinx of black quartz, judge my
+                                vow.
+                            </p>
+                            <div class="rule"></div>
+                            <p>
+                                <strong>Numbers</strong>: 0 1 2 3 4 5 6 7 8 9 ·
+                                £ € $ % ¼ ½ ¾
+                            </p>
+                            <div class="rule"></div>
+                            <p><strong>Paragraph</strong>: We took the path through the woods and stopped to watch the river.</p>
+                        </div>
+                        <div class="size-note">400 / italic</div>
+                    </div>
+
+                    <!-- Bold -->
+                    <div class="card ey-card">
+                        <div class="meta"><div class="style">Bold</div></div>
+                        <div
+                            class="sample"
+                            style="font-weight: 700; font-style: normal"
+                        >
+                            <p>
+                                <strong>Pangram</strong>: The quick brown fox
+                                jumps over the lazy dog.
+                            </p>
+                            <p>
+                                Alt pangram: Jackdaws love my big quartz sphinx.
+                            </p>
+                            <div class="rule"></div>
+                            <p>
+                                <strong>Numbers</strong>: 0 1 2 3 4 5 6 7 8 9 ·
+                                £ € $ % ¼ ½ ¾
+                            </p>
+                            <div class="rule"></div>
+                            <p><strong>Paragraph</strong>: We took the path through the woods and stopped to watch the river.</p>
+                        </div>
+                        <div class="size-note">700 / normal</div>
+                    </div>
+
+                    <!-- Bold Italic -->
+                    <div class="card ey-card">
+                        <div class="meta">
+                            <div class="style">Bold Italic</div>
+                        </div>
+                        <div
+                            class="sample"
+                            style="font-weight: 700; font-style: italic"
+                        >
+                            <p>
+                                <strong>Pangram</strong>: The quick brown fox
+                                jumps over the lazy dog.
+                            </p>
+                            <p>
+                                Alt pangram: Waltz, bad nymph, for quick jigs
+                                vex.
+                            </p>
+                            <div class="rule"></div>
+                            <p>
+                                <strong>Numbers</strong>: 0 1 2 3 4 5 6 7 8 9 ·
+                                £ € $ % ¼ ½ ¾
+                            </p>
+                            <div class="rule"></div>
+                            <p><strong>Paragraph</strong>: We took the path through the woods and stopped to watch the river.</p>
+                        </div>
+                        <div class="size-note">700 / italic</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAMILY: Even Type Focus -->
+            <section class="family">
+                <h2>Even Type Focus</h2>
+                <ul aria-label="Download font files">
+                    <li>Regular <a href="fonts/ttf/EvenTypeFocus-Regular.ttf" download aria-label="Regular TTF">TTF</a> · <a href="fonts/web/EvenTypeFocus-Regular.woff2" download aria-label="Regular WOFF2">WOFF2</a></li>
+                    <li>Italic <a href="fonts/ttf/EvenTypeFocus-Italic.ttf" download aria-label="Italic TTF">TTF</a> · <a href="fonts/web/EvenTypeFocus-Italic.woff2" download aria-label="Italic WOFF2">WOFF2</a></li>
+                    <li>Bold <a href="fonts/ttf/EvenTypeFocus-Bold.ttf" download aria-label="Bold TTF">TTF</a> · <a href="fonts/web/EvenTypeFocus-Bold.woff2" download aria-label="Bold WOFF2">WOFF2</a></li>
+                    <li>Bold Italic <a href="fonts/ttf/EvenTypeFocus-BoldItalic.ttf" download aria-label="Bold Italic TTF">TTF</a> · <a href="fonts/web/EvenTypeFocus-BoldItalic.woff2" download aria-label="Bold Italic WOFF2">WOFF2</a></li>
+                </ul>
+                <div class="grid of-focus">
+                    <!-- Regular -->
+                    <div class="card ey-card">
+                        <div class="meta"><div class="style">Regular</div></div>
+                        <div class="sample" style="font-weight: 400">
+                            <p>
+                                <strong>Pangram</strong>: The quick brown fox
+                                jumps over the lazy dog.
+                            </p>
+                            <p>
+                                Alt pangram: Pack my box with five dozen liquor
+                                jugs.
+                            </p>
+                            <div class="rule"></div>
+                            <p>
+                                <strong>Numbers</strong>: 0 1 2 3 4 5 6 7 8 9 ·
+                                £ € $ % ¼ ½ ¾
+                            </p>
+                            <div class="rule"></div>
+                            <p><strong>Paragraph</strong>: We took the path through the woods and stopped to watch the river.</p>
+                        </div>
+                        <div class="size-note">400 / normal</div>
+                    </div>
+
+                    <!-- Italic -->
+                    <div class="card ey-card">
+                        <div class="meta"><div class="style">Italic</div></div>
+                        <div
+                            class="sample"
+                            style="font-weight: 400; font-style: italic"
+                        >
+                            <p>
+                                <strong>Pangram</strong>: The quick brown fox
+                                jumps over the lazy dog.
+                            </p>
+                            <p>
+                                Alt pangram: Sphinx of black quartz, judge my
+                                vow.
+                            </p>
+                            <div class="rule"></div>
+                            <p>
+                                <strong>Numbers</strong>: 0 1 2 3 4 5 6 7 8 9 ·
+                                £ € $ % ¼ ½ ¾
+                            </p>
+                            <div class="rule"></div>
+                            <p><strong>Paragraph</strong>: We took the path through the woods and stopped to watch the river.</p>
+                        </div>
+                        <div class="size-note">400 / italic</div>
+                    </div>
+
+                    <!-- Bold -->
+                    <div class="card ey-card">
+                        <div class="meta"><div class="style">Bold</div></div>
+                        <div class="sample" style="font-weight: 700">
+                            <p>
+                                <strong>Pangram</strong>: The quick brown fox
+                                jumps over the lazy dog.
+                            </p>
+                            <p>
+                                Alt pangram: Jackdaws love my big quartz sphinx.
+                            </p>
+                            <div class="rule"></div>
+                            <p>
+                                <strong>Numbers</strong>: 0 1 2 3 4 5 6 7 8 9 ·
+                                £ € $ % ¼ ½ ¾
+                            </p>
+                            <div class="rule"></div>
+                            <p><strong>Paragraph</strong>: We took the path through the woods and stopped to watch the river.</p>
+                        </div>
+                        <div class="size-note">700 / normal</div>
+                    </div>
+
+                    <!-- Bold Italic -->
+                    <div class="card ey-card">
+                        <div class="meta">
+                            <div class="style">Bold Italic</div>
+                        </div>
+                        <div
+                            class="sample"
+                            style="font-weight: 700; font-style: italic"
+                        >
+                            <p>
+                                <strong>Pangram</strong>: The quick brown fox
+                                jumps over the lazy dog.
+                            </p>
+                            <p>
+                                Alt pangram: Waltz, bad nymph, for quick jigs
+                                vex.
+                            </p>
+                            <div class="rule"></div>
+                            <p>
+                                <strong>Numbers</strong>: 0 1 2 3 4 5 6 7 8 9 ·
+                                £ € $ % ¼ ½ ¾
+                            </p>
+                            <div class="rule"></div>
+                            <p><strong>Paragraph</strong>: We took the path through the woods and stopped to watch the river.</p>
+                        </div>
+                        <div class="size-note">700 / italic</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAMILY: Even Type Steady -->
+            <section class="family">
+                <h2>Even Type Steady</h2>
+                <ul aria-label="Download font files">
+                    <li>Regular <a href="fonts/ttf/EvenTypeSteady-Regular.ttf" download aria-label="Regular TTF">TTF</a> · <a href="fonts/web/EvenTypeSteady-Regular.woff2" download aria-label="Regular WOFF2">WOFF2</a></li>
+                    <li>Italic <a href="fonts/ttf/EvenTypeSteady-Italic.ttf" download aria-label="Italic TTF">TTF</a> · <a href="fonts/web/EvenTypeSteady-Italic.woff2" download aria-label="Italic WOFF2">WOFF2</a></li>
+                    <li>Bold <a href="fonts/ttf/EvenTypeSteady-Bold.ttf" download aria-label="Bold TTF">TTF</a> · <a href="fonts/web/EvenTypeSteady-Bold.woff2" download aria-label="Bold WOFF2">WOFF2</a></li>
+                    <li>Bold Italic <a href="fonts/ttf/EvenTypeSteady-BoldItalic.ttf" download aria-label="Bold Italic TTF">TTF</a> · <a href="fonts/web/EvenTypeSteady-BoldItalic.woff2" download aria-label="Bold Italic WOFF2">WOFF2</a></li>
+                </ul>
+                <div class="grid of-dys">
+                    <!-- Regular -->
+                    <div class="card ey-card">
+                        <div class="meta"><div class="style">Regular</div></div>
+                        <div class="sample" style="font-weight: 400">
+                            <p>
+                                <strong>Pangram</strong>: The quick brown fox
+                                jumps over the lazy dog.
+                            </p>
+                            <p>
+                                Alt pangram: Pack my box with five dozen liquor
+                                jugs.
+                            </p>
+                            <div class="rule"></div>
+                            <p>
+                                <strong>Numbers</strong>: 0 1 2 3 4 5 6 7 8 9 ·
+                                £ € $ % ¼ ½ ¾
+                            </p>
+                            <div class="rule"></div>
+                            <p><strong>Paragraph</strong>: We took the path through the woods and stopped to watch the river.</p>
+                        </div>
+                        <div class="size-note">400 / normal</div>
+                    </div>
+
+                    <!-- Italic -->
+                    <div class="card ey-card">
+                        <div class="meta"><div class="style">Italic</div></div>
+                        <div
+                            class="sample"
+                            style="font-weight: 400; font-style: italic"
+                        >
+                            <p>
+                                <strong>Pangram</strong>: The quick brown fox
+                                jumps over the lazy dog.
+                            </p>
+                            <p>
+                                Alt pangram: Sphinx of black quartz, judge my
+                                vow.
+                            </p>
+                            <div class="rule"></div>
+                            <p>
+                                <strong>Numbers</strong>: 0 1 2 3 4 5 6 7 8 9 ·
+                                £ € $ % ¼ ½ ¾
+                            </p>
+                            <div class="rule"></div>
+                            <p><strong>Paragraph</strong>: We took the path through the woods and stopped to watch the river.</p>
+                        </div>
+                        <div class="size-note">400 / italic</div>
+                    </div>
+
+                    <!-- Bold -->
+                    <div class="card ey-card">
+                        <div class="meta"><div class="style">Bold</div></div>
+                        <div class="sample" style="font-weight: 700">
+                            <p>
+                                <strong>Pangram</strong>: The quick brown fox
+                                jumps over the lazy dog.
+                            </p>
+                            <p>
+                                Alt pangram: Jackdaws love my big quartz sphinx.
+                            </p>
+                            <div class="rule"></div>
+                            <p>
+                                <strong>Numbers</strong>: 0 1 2 3 4 5 6 7 8 9 ·
+                                £ € $ % ¼ ½ ¾
+                            </p>
+                            <div class="rule"></div>
+                            <p><strong>Paragraph</strong>: We took the path through the woods and stopped to watch the river.</p>
+                        </div>
+                        <div class="size-note">700 / normal</div>
+                    </div>
+
+                    <!-- Bold Italic -->
+                    <div class="card ey-card">
+                        <div class="meta">
+                            <div class="style">Bold Italic</div>
+                        </div>
+                        <div
+                            class="sample"
+                            style="font-weight: 700; font-style: italic"
+                        >
+                            <p>
+                                <strong>Pangram</strong>: The quick brown fox
+                                jumps over the lazy dog.
+                            </p>
+                            <p>
+                                Alt pangram: Waltz, bad nymph, for quick jigs
+                                vex.
+                            </p>
+                            <div class="rule"></div>
+                            <p>
+                                <strong>Numbers</strong>: 0 1 2 3 4 5 6 7 8 9 ·
+                                £ € $ % ¼ ½ ¾
+                            </p>
+                            <div class="rule"></div>
+                            <p><strong>Paragraph</strong>: We took the path through the woods and stopped to watch the river.</p>
+                        </div>
+                        <div class="size-note">700 / italic</div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <script>
+            // live controls
+            const sz = document.getElementById("sz");
+            const lh = document.getElementById("lh");
+            const ls = document.getElementById("ls");
+            const ws = document.getElementById("ws");
+            const szv = document.getElementById("szv");
+            const lhv = document.getElementById("lhv");
+            const lsv = document.getElementById("lsv");
+            const wsv = document.getElementById("wsv");
+
+            function apply() {
+                document.documentElement.style.setProperty(
+                    "--size",
+                    sz.value + "px",
+                );
+                document.documentElement.style.setProperty("--line", lh.value);
+                document.documentElement.style.setProperty(
+                    "--letter",
+                    ls.value,
+                );
+                document.documentElement.style.setProperty("--word", ws.value);
+                szv.textContent = sz.value + " px";
+                lhv.textContent = Number(lh.value).toFixed(2);
+                lsv.textContent = Number(ls.value).toFixed(3) + " em";
+                wsv.textContent = Number(ws.value).toFixed(2) + " em";
+            }
+            [sz, lh, ls, ws].forEach((el) =>
+                el.addEventListener("input", apply),
+            );
+            apply();
+        </script>
+    </body>
+</html>

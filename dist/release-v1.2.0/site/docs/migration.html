@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Migration · EvenType</title>
+<link rel="stylesheet" href="../css/eventype.css">
+<link rel="stylesheet" href="../css/site-theme-0eadfb524652.css">
+</head>
+<body class="ey-shell">
+<nav class="ey-nav" aria-label="Main navigation">
+<a class="ey-brand" href="../index.html"><img src="../assets/icon.png" alt="" width="32" height="32">EvenType</a>
+<a href="../demo.html">Specimen</a>
+<a href="../Generator%20Tools/font_viewer.html">Glyphs</a>
+<a href="../index.html#download">Download</a>
+</nav>
+<main class="ey-wrap ey-doc">
+<h1 id="migrate-from-easytype-to-eventype">Migrate from EasyType to
+EvenType</h1>
+<p>EvenType continues the EasyType project under three new family names.
+Keep the exact earlier files with any work that needs to reproduce a
+historical specimen or study.</p>
+<table>
+<thead>
+<tr>
+<th>EasyType family</th>
+<th>EvenType family</th>
+<th>New filename prefix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EasyType Sans</td>
+<td>Even Type Sans</td>
+<td><code>EvenTypeSans-</code></td>
+</tr>
+<tr>
+<td>EasyType Focus</td>
+<td>Even Type Focus</td>
+<td><code>EvenTypeFocus-</code></td>
+</tr>
+<tr>
+<td>EasyType Steady</td>
+<td>Even Type Steady</td>
+<td><code>EvenTypeSteady-</code></td>
+</tr>
+</tbody>
+</table>
+<p>Each family supplies Regular, Italic, Bold and Bold Italic. The
+filename suffixes and CSS weight and italic settings follow the earlier
+conventions. The installed name may previously have appeared as “Easy
+Type” with a space.</p>
+<h2 id="desktop">Desktop</h2>
+<p>Install the twelve candidate TTFs from <code>fonts/ttf</code>. Both
+sets can coexist under their respective family names. Switch documents
+to EvenType through your application's font menu and review layout
+before re-exporting. Documents with embedded legacy fonts can continue
+to use those embedded files. Leave the older fonts installed while
+migrating documents that refer to them.</p>
+<h2 id="web-and-npm">Web and npm</h2>
+<ol type="1">
+<li>Replace <code>css/easytype.css</code> with
+<code>css/eventype.css</code> and deploy the new files under
+<code>fonts/web/</code>. The web ZIP includes WOFF2 and a stylesheet for
+that format. The npm stylesheet also references <code>fonts/ttf/</code>
+as a fallback. Keep paths relative to the stylesheet.</li>
+<li>Change CSS family names and any font preloads or direct URLs to
+their EvenType equivalents. Retain <code>400</code> and <code>700</code>
+weights and <code>normal</code> and <code>italic</code> styles.</li>
+<li>For local testing, build or use the candidate bundle. For npm
+distribution the candidate package name is <code>eventype-fonts</code>
+and the stylesheet import is
+<code>eventype-fonts/css/eventype.css</code>. The package is pending
+publication.</li>
+<li>Check any custom subsetting against the current coverage record.
+Refresh cached CSS and font asset URLs together.</li>
+</ol>
+<p>The repository address still uses its historical name. The previous
+site, font packages and study labels are preserved for provenance.
+Consult the <a href="coverage-policy.html">coverage policy</a> for
+character-level changes.</p>
+</main>
+</body>
+</html>

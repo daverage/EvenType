@@ -1,0 +1,337 @@
+INFO  ✓ Found Inter-Regular.ttf
+INFO  ✓ Found Inter-Italic.ttf
+INFO  ✓ Found Inter-Bold.ttf
+INFO  ✓ Found Inter-BoldItalic.ttf
+INFO  ✓ GSUB 'ss02' present
+INFO  ✓ GSUB 'cv05' present
+INFO  === Building Even Type Steady ===
+INFO    ✓ Baked: I ← I.1
+INFO    ✓ Baked: Idieresis ← Idieresis.1
+INFO    ✓ Baked: uni1E2E ← uni1E2E.1
+INFO    ✓ Baked: uni0197 ← uni0197.1
+INFO    ✓ Baked: uni1E2C ← uni1E2C.1
+INFO    ✓ Baked: Igrave ← Igrave.1
+INFO    ✓ Baked: Iacute ← Iacute.1
+INFO    ✓ Baked: Icircumflex ← Icircumflex.1
+INFO    ✓ Baked: Itilde ← Itilde.1
+INFO    ✓ Baked: Imacron ← Imacron.1
+INFO    ✓ Baked: Ibreve ← Ibreve.1
+INFO    ✓ Baked: Iogonek ← Iogonek.1
+INFO    ✓ Baked: Idotaccent ← Idotaccent.1
+INFO    ✓ Baked: uni01CF ← uni01CF.1
+INFO    ✓ Baked: uni0208 ← uni0208.1
+INFO    ✓ Baked: uni020A ← uni020A.1
+INFO    ✓ Baked: uni1EC8 ← uni1EC8.1
+INFO    ✓ Baked: uni1ECA ← uni1ECA.1
+INFO    ✓ Baked: uni1F38 ← uni1F38.1
+INFO    ✓ Baked: uni1F39 ← uni1F39.1
+INFO    ✓ Baked: uni1F3A ← uni1F3A.1
+INFO    ✓ Baked: uni1F3B ← uni1F3B.1
+INFO    ✓ Baked: uni1F3C ← uni1F3C.1
+INFO    ✓ Baked: uni1F3D ← uni1F3D.1
+INFO    ✓ Baked: uni1F3E ← uni1F3E.1
+INFO    ✓ Baked: uni1F3F ← uni1F3F.1
+INFO    ✓ Baked: uni1FD8 ← uni1FD8.1
+INFO    ✓ Baked: uni1FD9 ← uni1FD9.1
+INFO    ✓ Baked: uni1FDA ← uni1FDA.1
+INFO    ✓ Baked: uni1FDB ← uni1FDB.1
+INFO    ✓ Baked: uni0406 ← uni0406.1
+INFO    ✓ Baked: uni0407 ← uni0407.1
+INFO    ✓ Baked: l ← l.ss02
+INFO    ✓ Baked: lslash ← lslash.ss02
+INFO    ✓ Baked: uni019A ← uni019A.ss02
+INFO    ✓ Baked: lmidtilde ← lmidtilde.ss02
+INFO    ✓ Baked: uni026C ← uni026C.ss02
+INFO    ✓ Baked: ldot ← ldot.ss02
+INFO    ✓ Baked: lacute ← lacute.ss02
+INFO    ✓ Baked: uni013C ← uni013C.ss02
+INFO    ✓ Baked: lcaron ← lcaron.ss02
+INFO    ✓ Baked: uni1E37 ← uni1E37.ss02
+INFO    ✓ Baked: uni1E39 ← uni1E39.ss02
+INFO    ✓ Baked: uni1E3B ← uni1E3B.ss02
+INFO    ✓ Baked: uni1E3D ← uni1E3D.ss02
+INFO    ✓ Baked: germandbls ← germandbls.1
+INFO    ✓ Baked: zero ← zero.slash
+INFO    ✓ Baked: zero.tf ← zero.tf.slash
+INFO    ✓ Baked: uni24EA ← zero.slash.circled
+INFO    ✓ Baked: zero.squared ← zero.slash.squared
+INFO    ✓ Baked: uni1E37.ss07 ← uni1E37.ss02.ss07
+INFO    ✓ Baked: uni1E39.ss07 ← uni1E39.ss02.ss07
+INFO  ✓ GSUB baking: 52 promoted, 0 skipped
+INFO  ✓ Anchoring: 89 glyphs (strength=0.55)
+INFO    ✓ StemShift [top_left] U+0062 (b) pt8 (70,1490) → (9,1490)  shift=61
+INFO    ✓ StemShift [top_right] U+0064 (d) pt15 (1096,1490) → (1177,1490)  shift=81
+INFO    ✓ StemShift [top_left] U+0431 (б) pt12 (865,1435) → (804,1435)  shift=61
+INFO    ✓ StemShift [top_left] U+0411 (Б) pt1 (180,1490) → (119,1490)  shift=61
+INFO    ✓ StemShift [top_left] U+03B2 (β) pt4 (472,1510) → (411,1510)  shift=61
+INFO    ✓ StemShift [top_left] U+00FE (þ) pt8 (158,1490) → (97,1490)  shift=61
+INFO    ✓ StemShift [top_left] U+044C (ь) pt10 (158,1118) → (97,1118)  shift=61
+INFO    ✓ StemShift [top_left] U+044A (ъ) pt1 (20,1118) → (-41,1118)  shift=61
+INFO    ✓ StemShift [top_left] U+042A (Ъ) pt1 (98,1490) → (37,1490)  shift=61
+INFO    ✓ StemShift [top_left] U+042C (Ь) pt9 (180,1490) → (119,1490)  shift=61
+INFO    ✓ StemShift [bottom_left] U+0070 (p) pt0 (37,-418) → (-24,-418)  shift=61
+INFO    ✓ StemShift [bottom_left] U+03C1 (ρ) pt0 (37,-418) → (-24,-418)  shift=61
+INFO    ✓ StemShift [bottom_right] U+0071 (q) pt0 (1096,-418) → (1177,-418)  shift=81
+INFO    ✓ StemShift [top_left] U+0253 (ɓ) pt10 (312,1504) → (251,1504)  shift=61
+INFO    ✓ StemShift [top_left] U+018C (ƌ) pt16 (259,1490) → (198,1490)  shift=61
+INFO    ✓ StemShift [bottom_left] U+01A5 (ƥ) pt0 (158,-418) → (97,-418)  shift=61
+INFO    ✓ StemShift [bottom_right] U+02A0 (ʠ) pt0 (1096,-418) → (1177,-418)  shift=81
+INFO    ✓ StemShift [top_right] U+0036 (6) pt10 (992,1410) → (1073,1410)  shift=81
+INFO    ✓ StemShift [bottom_left] U+0039 (9) pt2 (278,80) → (217,80)  shift=61
+INFO  ✓ Stem-shift disambiguation: 19/22 glyphs  (full=81 units, reduced=61 units)
+INFO  ✓ x-height ×1.10 (ascenders translated, not scaled)
+INFO  ✓ Spacing: letters×1.18 words×1.32
+INFO  ✓ Micro-spacing: 261 glyphs
+INFO  ✓ Naming: EvenTypeSteady-Regular
+INFO  ✓ Proportions OK [Even Type Steady Regular]: asc=1984 xh=1230 desc=494
+INFO  ✓ Hinted → EvenTypeSteady-Regular.ttf
+INFO  → EvenTypeSteady-Regular.ttf
+INFO    ✓ Baked: I ← I.1
+INFO    ✓ Baked: I ← I.1
+INFO    ✓ Baked: Idieresis ← Idieresis.1
+INFO    ✓ Baked: I ← I.1
+INFO    ✓ Baked: Idieresis ← Idieresis.1
+INFO    ✓ Baked: uni1E2E ← uni1E2E.1
+INFO    ✓ Baked: Idieresis ← Idieresis.1
+INFO    ✓ Baked: uni1E2E ← uni1E2E.1
+INFO    ✓ Baked: uni0197 ← uni0197.1
+INFO    ✓ Baked: uni1E2E ← uni1E2E.1
+INFO    ✓ Baked: uni0197 ← uni0197.1
+INFO    ✓ Baked: uni1E2C ← uni1E2C.1
+INFO    ✓ Baked: uni0197 ← uni0197.1
+INFO    ✓ Baked: uni1E2C ← uni1E2C.1
+INFO    ✓ Baked: Igrave ← Igrave.1
+INFO    ✓ Baked: uni1E2C ← uni1E2C.1
+INFO    ✓ Baked: Igrave ← Igrave.1
+INFO    ✓ Baked: Iacute ← Iacute.1
+INFO    ✓ Baked: Igrave ← Igrave.1
+INFO    ✓ Baked: Iacute ← Iacute.1
+INFO    ✓ Baked: Icircumflex ← Icircumflex.1
+INFO    ✓ Baked: Iacute ← Iacute.1
+INFO    ✓ Baked: Icircumflex ← Icircumflex.1
+INFO    ✓ Baked: Itilde ← Itilde.1
+INFO    ✓ Baked: Icircumflex ← Icircumflex.1
+INFO    ✓ Baked: Itilde ← Itilde.1
+INFO    ✓ Baked: Imacron ← Imacron.1
+INFO    ✓ Baked: Itilde ← Itilde.1
+INFO    ✓ Baked: Imacron ← Imacron.1
+INFO    ✓ Baked: Ibreve ← Ibreve.1
+INFO    ✓ Baked: Imacron ← Imacron.1
+INFO    ✓ Baked: Ibreve ← Ibreve.1
+INFO    ✓ Baked: Iogonek ← Iogonek.1
+INFO    ✓ Baked: Ibreve ← Ibreve.1
+INFO    ✓ Baked: Iogonek ← Iogonek.1
+INFO    ✓ Baked: Idotaccent ← Idotaccent.1
+INFO    ✓ Baked: Iogonek ← Iogonek.1
+INFO    ✓ Baked: Idotaccent ← Idotaccent.1
+INFO    ✓ Baked: uni01CF ← uni01CF.1
+INFO    ✓ Baked: Idotaccent ← Idotaccent.1
+INFO    ✓ Baked: uni01CF ← uni01CF.1
+INFO    ✓ Baked: uni0208 ← uni0208.1
+INFO    ✓ Baked: uni01CF ← uni01CF.1
+INFO    ✓ Baked: uni0208 ← uni0208.1
+INFO    ✓ Baked: uni020A ← uni020A.1
+INFO    ✓ Baked: uni0208 ← uni0208.1
+INFO    ✓ Baked: uni020A ← uni020A.1
+INFO    ✓ Baked: uni1EC8 ← uni1EC8.1
+INFO    ✓ Baked: uni020A ← uni020A.1
+INFO    ✓ Baked: uni1EC8 ← uni1EC8.1
+INFO    ✓ Baked: uni1ECA ← uni1ECA.1
+INFO    ✓ Baked: uni1EC8 ← uni1EC8.1
+INFO    ✓ Baked: uni1ECA ← uni1ECA.1
+INFO    ✓ Baked: uni1F38 ← uni1F38.1
+INFO    ✓ Baked: uni1ECA ← uni1ECA.1
+INFO    ✓ Baked: uni1F38 ← uni1F38.1
+INFO    ✓ Baked: uni1F39 ← uni1F39.1
+INFO    ✓ Baked: uni1F38 ← uni1F38.1
+INFO    ✓ Baked: uni1F39 ← uni1F39.1
+INFO    ✓ Baked: uni1F3A ← uni1F3A.1
+INFO    ✓ Baked: uni1F39 ← uni1F39.1
+INFO    ✓ Baked: uni1F3A ← uni1F3A.1
+INFO    ✓ Baked: uni1F3B ← uni1F3B.1
+INFO    ✓ Baked: uni1F3A ← uni1F3A.1
+INFO    ✓ Baked: uni1F3B ← uni1F3B.1
+INFO    ✓ Baked: uni1F3C ← uni1F3C.1
+INFO    ✓ Baked: uni1F3B ← uni1F3B.1
+INFO    ✓ Baked: uni1F3C ← uni1F3C.1
+INFO    ✓ Baked: uni1F3D ← uni1F3D.1
+INFO    ✓ Baked: uni1F3C ← uni1F3C.1
+INFO    ✓ Baked: uni1F3D ← uni1F3D.1
+INFO    ✓ Baked: uni1F3E ← uni1F3E.1
+INFO    ✓ Baked: uni1F3D ← uni1F3D.1
+INFO    ✓ Baked: uni1F3E ← uni1F3E.1
+INFO    ✓ Baked: uni1F3F ← uni1F3F.1
+INFO    ✓ Baked: uni1F3E ← uni1F3E.1
+INFO    ✓ Baked: uni1F3F ← uni1F3F.1
+INFO    ✓ Baked: uni1FD8 ← uni1FD8.1
+INFO    ✓ Baked: uni1F3F ← uni1F3F.1
+INFO    ✓ Baked: uni1FD8 ← uni1FD8.1
+INFO    ✓ Baked: uni1FD9 ← uni1FD9.1
+INFO    ✓ Baked: uni1FD8 ← uni1FD8.1
+INFO    ✓ Baked: uni1FD9 ← uni1FD9.1
+INFO    ✓ Baked: uni1FDA ← uni1FDA.1
+INFO    ✓ Baked: uni1FD9 ← uni1FD9.1
+INFO    ✓ Baked: uni1FDA ← uni1FDA.1
+INFO    ✓ Baked: uni1FDB ← uni1FDB.1
+INFO    ✓ Baked: uni1FDA ← uni1FDA.1
+INFO    ✓ Baked: uni1FDB ← uni1FDB.1
+INFO    ✓ Baked: uni0406 ← uni0406.1
+INFO    ✓ Baked: uni1FDB ← uni1FDB.1
+INFO    ✓ Baked: uni0406 ← uni0406.1
+INFO    ✓ Baked: uni0407 ← uni0407.1
+INFO    ✓ Baked: uni0406 ← uni0406.1
+INFO    ✓ Baked: uni0407 ← uni0407.1
+INFO    ✓ Baked: l ← l.ss02
+INFO    ✓ Baked: uni0407 ← uni0407.1
+INFO    ✓ Baked: l ← l.ss02
+INFO    ✓ Baked: lslash ← lslash.ss02
+INFO    ✓ Baked: l ← l.ss02
+INFO    ✓ Baked: lslash ← lslash.ss02
+INFO    ✓ Baked: uni019A ← uni019A.ss02
+INFO    ✓ Baked: lslash ← lslash.ss02
+INFO    ✓ Baked: uni019A ← uni019A.ss02
+INFO    ✓ Baked: lmidtilde ← lmidtilde.ss02
+INFO    ✓ Baked: uni019A ← uni019A.ss02
+INFO    ✓ Baked: lmidtilde ← lmidtilde.ss02
+INFO    ✓ Baked: uni026C ← uni026C.ss02
+INFO    ✓ Baked: lmidtilde ← lmidtilde.ss02
+INFO    ✓ Baked: uni026C ← uni026C.ss02
+INFO    ✓ Baked: ldot ← ldot.ss02
+INFO    ✓ Baked: uni026C ← uni026C.ss02
+INFO    ✓ Baked: ldot ← ldot.ss02
+INFO    ✓ Baked: lacute ← lacute.ss02
+INFO    ✓ Baked: ldot ← ldot.ss02
+INFO    ✓ Baked: lacute ← lacute.ss02
+INFO    ✓ Baked: uni013C ← uni013C.ss02
+INFO    ✓ Baked: lacute ← lacute.ss02
+INFO    ✓ Baked: uni013C ← uni013C.ss02
+INFO    ✓ Baked: lcaron ← lcaron.ss02
+INFO    ✓ Baked: uni013C ← uni013C.ss02
+INFO    ✓ Baked: lcaron ← lcaron.ss02
+INFO    ✓ Baked: uni1E37 ← uni1E37.ss02
+INFO    ✓ Baked: lcaron ← lcaron.ss02
+INFO    ✓ Baked: uni1E37 ← uni1E37.ss02
+INFO    ✓ Baked: uni1E39 ← uni1E39.ss02
+INFO    ✓ Baked: uni1E37 ← uni1E37.ss02
+INFO    ✓ Baked: uni1E39 ← uni1E39.ss02
+INFO    ✓ Baked: uni1E3B ← uni1E3B.ss02
+INFO    ✓ Baked: uni1E39 ← uni1E39.ss02
+INFO    ✓ Baked: uni1E3B ← uni1E3B.ss02
+INFO    ✓ Baked: uni1E3D ← uni1E3D.ss02
+INFO    ✓ Baked: uni1E3B ← uni1E3B.ss02
+INFO    ✓ Baked: uni1E3D ← uni1E3D.ss02
+INFO    ✓ Baked: germandbls ← germandbls.1
+INFO    ✓ Baked: uni1E3D ← uni1E3D.ss02
+INFO    ✓ Baked: germandbls ← germandbls.1
+INFO    ✓ Baked: zero ← zero.slash
+INFO    ✓ Baked: germandbls ← germandbls.1
+INFO    ✓ Baked: zero ← zero.slash
+INFO    ✓ Baked: zero.tf ← zero.tf.slash
+INFO    ✓ Baked: zero ← zero.slash
+INFO    ✓ Baked: zero.tf ← zero.tf.slash
+INFO    ✓ Baked: uni24EA ← zero.slash.circled
+INFO    ✓ Baked: zero.tf ← zero.tf.slash
+INFO    ✓ Baked: uni24EA ← zero.slash.circled
+INFO    ✓ Baked: zero.squared ← zero.slash.squared
+INFO    ✓ Baked: uni24EA ← zero.slash.circled
+INFO    ✓ Baked: zero.squared ← zero.slash.squared
+INFO    ✓ Baked: uni1E37.ss07 ← uni1E37.ss02.ss07
+INFO    ✓ Baked: zero.squared ← zero.slash.squared
+INFO    ✓ Baked: uni1E37.ss07 ← uni1E37.ss02.ss07
+INFO    ✓ Baked: uni1E39.ss07 ← uni1E39.ss02.ss07
+INFO  ✓ GSUB baking: 52 promoted, 0 skipped
+INFO    ✓ Baked: uni1E39.ss07 ← uni1E39.ss02.ss07
+INFO    ✓ Baked: uni1E37.ss07 ← uni1E37.ss02.ss07
+INFO  ✓ GSUB baking: 52 promoted, 0 skipped
+INFO    ✓ Baked: uni1E39.ss07 ← uni1E39.ss02.ss07
+INFO  ✓ GSUB baking: 52 promoted, 0 skipped
+INFO  ✓ Anchoring: 89 glyphs (strength=0.55)
+INFO    ✓ StemShift [top_left] U+0062 (b) pt8 (32,1490) → (-29,1490)  shift=61
+INFO    ✓ StemShift [top_right] U+0064 (d) pt15 (1163,1490) → (1244,1490)  shift=81
+INFO    ✓ StemShift [top_left] U+0431 (б) pt12 (879,1436) → (818,1436)  shift=61
+INFO    ✓ StemShift [top_left] U+0411 (Б) pt1 (135,1490) → (74,1490)  shift=61
+INFO    ✓ StemShift [top_left] U+03B2 (β) pt3 (399,1510) → (338,1510)  shift=61
+INFO    ✓ StemShift [top_left] U+00FE (þ) pt8 (128,1490) → (67,1490)  shift=61
+INFO  ✓ Anchoring: 89 glyphs (strength=0.55)
+INFO    ✓ StemShift [top_left] U+044C (ь) pt9 (128,1118) → (67,1118)  shift=61
+INFO    ✓ StemShift [top_left] U+0062 (b) pt8 (312,1490) → (251,1490)  shift=61
+INFO  ✓ Anchoring: 89 glyphs (strength=0.55)
+INFO    ✓ StemShift [top_left] U+044A (ъ) pt1 (20,1118) → (-41,1118)  shift=61
+INFO    ✓ StemShift [top_right] U+0064 (d) pt15 (1251,1490) → (1332,1490)  shift=81
+INFO    ✓ StemShift [top_left] U+0062 (b) pt8 (282,1490) → (221,1490)  shift=61
+INFO    ✓ StemShift [top_left] U+042A (Ъ) pt1 (75,1490) → (14,1490)  shift=61
+INFO    ✓ StemShift [top_left] U+0431 (б) pt12 (1009,1435) → (948,1435)  shift=61
+INFO    ✓ StemShift [top_right] U+0064 (d) pt15 (1317,1490) → (1398,1490)  shift=81
+INFO    ✓ StemShift [top_left] U+042C (Ь) pt11 (135,1490) → (74,1490)  shift=61
+INFO    ✓ StemShift [top_left] U+0411 (Б) pt1 (334,1490) → (273,1490)  shift=61
+INFO    ✓ StemShift [top_left] U+0431 (б) pt12 (996,1408) → (935,1408)  shift=61
+INFO    ✓ StemShift [bottom_left] U+0070 (p) pt0 (-2,-418) → (-63,-418)  shift=61
+INFO    ✓ StemShift [top_left] U+03B2 (β) pt4 (621,1510) → (560,1510)  shift=61
+INFO    ✓ StemShift [top_left] U+0411 (Б) pt1 (289,1490) → (228,1490)  shift=61
+INFO    ✓ StemShift [bottom_left] U+03C1 (ρ) pt0 (-2,-418) → (-63,-418)  shift=61
+INFO    ✓ StemShift [top_left] U+00FE (þ) pt8 (312,1490) → (251,1490)  shift=61
+INFO    ✓ StemShift [top_left] U+03B2 (β) pt3 (539,1510) → (478,1510)  shift=61
+INFO    ✓ StemShift [bottom_right] U+0071 (q) pt0 (1163,-418) → (1244,-418)  shift=81
+INFO    ✓ StemShift [top_left] U+044C (ь) pt10 (251,1118) → (190,1118)  shift=61
+INFO    ✓ StemShift [top_left] U+00FE (þ) pt8 (282,1490) → (221,1490)  shift=61
+INFO    ✓ StemShift [top_left] U+0253 (ɓ) pt10 (315,1504) → (254,1504)  shift=61
+INFO    ✓ StemShift [top_left] U+044A (ъ) pt1 (113,1118) → (52,1118)  shift=61
+INFO    ✓ StemShift [top_left] U+044C (ь) pt10 (221,1118) → (160,1118)  shift=61
+INFO    ✓ StemShift [top_left] U+018C (ƌ) pt16 (296,1490) → (235,1490)  shift=61
+INFO    ✓ StemShift [top_left] U+042A (Ъ) pt1 (255,1490) → (194,1490)  shift=61
+INFO    ✓ StemShift [top_left] U+044A (ъ) pt1 (113,1118) → (52,1118)  shift=61
+INFO    ✓ StemShift [bottom_left] U+01A5 (ƥ) pt0 (128,-418) → (67,-418)  shift=61
+INFO    ✓ StemShift [top_left] U+042C (Ь) pt9 (334,1490) → (273,1490)  shift=61
+INFO    ✓ StemShift [top_left] U+042A (Ъ) pt1 (231,1490) → (170,1490)  shift=61
+INFO    ✓ StemShift [bottom_right] U+02A0 (ʠ) pt0 (1163,-418) → (1244,-418)  shift=81
+INFO    ✓ StemShift [bottom_left] U+0070 (p) pt0 (-144,-418) → (-205,-418)  shift=61
+INFO    ✓ StemShift [top_left] U+042C (Ь) pt9 (289,1490) → (228,1490)  shift=61
+INFO    ✓ StemShift [top_right] U+0036 (6) pt10 (842,1510) → (923,1510)  shift=81
+INFO    ✓ StemShift [bottom_left] U+03C1 (ρ) pt0 (-147,-418) → (-208,-418)  shift=61
+INFO    ✓ StemShift [bottom_left] U+0070 (p) pt0 (-185,-418) → (-246,-418)  shift=61
+INFO    ✓ StemShift [bottom_left] U+0039 (9) pt1 (489,-22) → (428,-22)  shift=61
+INFO  ✓ Stem-shift disambiguation: 19/22 glyphs  (full=81 units, reduced=61 units)
+INFO    ✓ StemShift [bottom_left] U+03C1 (ρ) pt0 (-187,-418) → (-248,-418)  shift=61
+INFO    ✓ StemShift [bottom_right] U+0071 (q) pt0 (935,-418) → (1016,-418)  shift=81
+INFO  ✓ x-height ×1.10 (ascenders translated, not scaled)
+INFO    ✓ StemShift [bottom_right] U+0071 (q) pt0 (1001,-418) → (1082,-418)  shift=81
+INFO    ✓ StemShift [top_left] U+0253 (ɓ) pt13 (466,1504) → (405,1504)  shift=61
+INFO  ✓ Spacing: letters×1.18 words×1.32
+INFO    ✓ StemShift [top_left] U+0253 (ɓ) pt12 (285,1504) → (224,1504)  shift=61
+INFO    ✓ StemShift [top_left] U+018C (ƌ) pt16 (414,1490) → (353,1490)  shift=61
+INFO  ✓ Micro-spacing: 261 glyphs
+INFO    ✓ StemShift [top_left] U+018C (ƌ) pt16 (451,1490) → (390,1490)  shift=61
+INFO    ✓ StemShift [bottom_left] U+01A5 (ƥ) pt35 (-4,-418) → (-65,-418)  shift=61
+INFO    ✓ StemShift [bottom_left] U+01A5 (ƥ) pt35 (-34,-418) → (-95,-418)  shift=61
+INFO    ✓ StemShift [bottom_right] U+02A0 (ʠ) pt0 (935,-418) → (1016,-418)  shift=81
+INFO    ✓ StemShift [bottom_right] U+02A0 (ʠ) pt0 (1001,-418) → (1082,-418)  shift=81
+INFO    ✓ StemShift [top_right] U+0036 (6) pt10 (1123,1410) → (1204,1410)  shift=81
+INFO    ✓ StemShift [top_right] U+0036 (6) pt10 (978,1510) → (1059,1510)  shift=81
+INFO  ✓ Naming: EvenTypeSteady-Bold
+INFO    ✓ StemShift [bottom_left] U+0039 (9) pt2 (206,80) → (145,80)  shift=61
+INFO    ✓ StemShift [bottom_left] U+0039 (9) pt1 (426,-22) → (365,-22)  shift=61
+INFO  ✓ Stem-shift disambiguation: 19/22 glyphs  (full=81 units, reduced=61 units)
+INFO  ✓ Stem-shift disambiguation: 19/22 glyphs  (full=81 units, reduced=61 units)
+INFO  ✓ x-height ×1.10 (ascenders translated, not scaled)
+INFO  ✓ x-height ×1.10 (ascenders translated, not scaled)
+INFO  ✓ Spacing: letters×1.18 words×1.32
+INFO  ✓ Spacing: letters×1.18 words×1.32
+INFO  ✓ Proportions OK [Even Type Steady Bold]: asc=1984 xh=1230 desc=494
+INFO  ✓ Micro-spacing: 261 glyphs
+INFO  ✓ Micro-spacing: 261 glyphs
+INFO  ✓ Naming: EvenTypeSteady-Italic
+INFO  ✓ Naming: EvenTypeSteady-BoldItalic
+INFO  ✓ Proportions OK [Even Type Steady Italic]: asc=1984 xh=1230 desc=494
+INFO  ✓ Proportions OK [Even Type Steady Bold Italic]: asc=1984 xh=1230 desc=494
+INFO  ✓ Hinted → EvenTypeSteady-Bold.ttf
+INFO  → EvenTypeSteady-Bold.ttf
+INFO  ✓ Hinted → EvenTypeSteady-Italic.ttf
+INFO  ✓ Hinted → EvenTypeSteady-BoldItalic.ttf
+INFO  → EvenTypeSteady-Italic.ttf
+INFO  → EvenTypeSteady-BoldItalic.ttf
+INFO  ✓ WOFF2: EvenTypeSteady-Italic.woff2
+INFO  ✓ WOFF2: EvenTypeSteady-Bold.woff2
+INFO  ✓ WOFF2: EvenTypeSteady-Regular.woff2
+INFO  ✓ WOFF2: EvenTypeSteady-BoldItalic.woff2
+INFO  ✓ Build report → /private/tmp/eventype-steady-build.zl1vmL/fonts/build_report.json
+INFO  ✅ Done — version 1.1.0; families: Even Type Steady

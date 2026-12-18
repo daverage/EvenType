@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coverage policy · EvenType</title>
+<link rel="stylesheet" href="../css/eventype.css">
+<link rel="stylesheet" href="../css/site-theme-0eadfb524652.css">
+</head>
+<body class="ey-shell">
+<nav class="ey-nav" aria-label="Main navigation">
+<a class="ey-brand" href="../index.html"><img src="../assets/icon.png" alt="" width="32" height="32">EvenType</a>
+<a href="../demo.html">Specimen</a>
+<a href="../Generator%20Tools/font_viewer.html">Glyphs</a>
+<a href="../index.html#download">Download</a>
+</nav>
+<main class="ey-wrap ey-doc">
+<h1 id="language-support-policy">Language support policy</h1>
+<p>EvenType prioritises Google Fonts Latin Core, Latin Primary African,
+Latin Vietnamese, Greek Core, Cyrillic Core and Cyrillic Plus. Together
+these cover 80 orthographies in the pinned Google Fonts glyphset data,
+including French, Polish, Turkish, Yoruba, Vietnamese, Modern Greek,
+Russian and Ukrainian. The build checks complete glyphset coverage and
+Shaperglot support across the twelve desktop TTFs and their twelve full
+WOFF2 counterparts.</p>
+<p>The Google Fonts staging metadata declares Latin, Latin Extended,
+Greek, Greek Extended, Cyrillic, Cyrillic Extended and Vietnamese
+delivery ranges. The union of those ranges in <code>gfsubsets</code>
+2025.11.4 omits thirteen codepoints used by the priority glyphsets. In a
+local subset proof, these omissions trigger missing-mark reports for
+common orthographies, including circumflex and cedilla in French, breve
+and comma below in Romanian, and horn in Vietnamese. The full
+downloadable TTFs and WOFF2s include those marks. Google Fonts review
+should confirm how its hosted subsets would deliver them. <a
+href="../audit/wp7/subset_proof.py">Subset routing proof</a></p>
+<p>Polytonic and Ancient Greek, historical Cyrillic, IPA and other
+specialist repertoires have separate repertoire or shaping gaps. The
+strict Google Fonts profile continues to report issues beyond the
+priority glyphsets. See the <a
+href="../research/character-coverage.md#individual-language-and-attachment-findings">language
+inventory</a> for sequence-level evidence.</p>
+<p>The ten WP3/WP4 case counterparts are outside the Google Fonts
+minimum Latin Core repertoire. Their encoded counterparts still trigger
+the independent case-symmetry rule.</p>
+<table>
+<thead>
+<tr>
+<th>Missing codepoints</th>
+<th>Disposition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>U+2C65, U+2C66</td>
+<td>Genuine lowercase forms need reviewed stroke placement,
+intersections and bearings. Existing capital strokes supply design
+material.</td>
+</tr>
+<tr>
+<td>U+A78D, U+A7AA, U+A7AE, U+A7AD, U+A7B2</td>
+<td>Continue to require authenticated cap geometry and case-specific
+optical or orthographic review. U+A7AE especially needs clear
+differentiation from the existing serifed capital I.</td>
+</tr>
+<tr>
+<td>U+0377, U+03FB</td>
+<td>Specialist Greek forms need epigraphic and typographic
+references.</td>
+</tr>
+<tr>
+<td>U+214E</td>
+<td>A direct rotation of Inter f has the wrong lowercase
+proportions.</td>
+</tr>
+</tbody>
+</table>
+<p>No additional outlines were justified by the accepted matrix. The
+current Fontspector Unicode data also finds newer case relationships
+that FontBakery 1.1.0 does not report. These are tracked as submission
+blockers without changing the established public coverage claims.</p>
+</main>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Even Type Steady kerning comparison</title>
+<style>
+@font-face { font-family: Release; src: url('../steady-wa-candidate/baseline/web/EvenTypeSteady-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; }
+@font-face { font-family: Release; src: url('../steady-wa-candidate/baseline/web/EvenTypeSteady-Italic.woff2') format('woff2'); font-weight: 400; font-style: italic; }
+@font-face { font-family: Release; src: url('../steady-wa-candidate/baseline/web/EvenTypeSteady-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; }
+@font-face { font-family: Release; src: url('../steady-wa-candidate/baseline/web/EvenTypeSteady-BoldItalic.woff2') format('woff2'); font-weight: 700; font-style: italic; }
+@font-face { font-family: Candidate; src: url('fonts/web/EvenTypeSteady-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; }
+@font-face { font-family: Candidate; src: url('fonts/web/EvenTypeSteady-Italic.woff2') format('woff2'); font-weight: 400; font-style: italic; }
+@font-face { font-family: Candidate; src: url('fonts/web/EvenTypeSteady-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; }
+@font-face { font-family: Candidate; src: url('fonts/web/EvenTypeSteady-BoldItalic.woff2') format('woff2'); font-weight: 700; font-style: italic; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8f7f2; color: #20211d; font: 16px/1.5 system-ui, sans-serif; }
+main { max-width: 90rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
+h1 { margin: 0 0 0.5rem; font-size: clamp(2rem, 5vw, 4rem); line-height: 1.1; }
+h2 { margin: 2rem 0 0.55rem; }
+h3 { margin: 0 0 0.75rem; font: 600 0.875rem/1.4 system-ui, sans-serif; }
+.comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.comparison > div { padding: 1rem; border: 1px solid #d8d8cc; border-radius: 12px; background: #fffefa; }
+.release { font-family: Release, sans-serif; }
+.candidate { font-family: Candidate, sans-serif; }
+.candidate18 { font-family: Candidate18, sans-serif; }
+.comparison.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.three .large { font-size: clamp(1.6rem, 2.5vw, 2.5rem); }
+.comparison p { font-weight: var(--weight); font-style: var(--slant); margin: 0.5rem 0; overflow-wrap: anywhere; }
+.large { font-size: clamp(1.6rem, 3vw, 3rem); line-height: 1.15; }
+.pairs { font-size: 1.6rem; }
+.reading { font-size: 1.125rem; line-height: 1.6; }
+@media (max-width: 760px) { .comparison, .comparison.three { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Even Type Steady wa kerning</h1>
+<p><a href="../steady-spacing-preview/pair.html">Open the wa editor</a></p>
+<p>The candidate tightens lowercase wa by 128 font units in all four styles (4 px at 64 px).</p>
+<section style="--weight:400;--slant:normal">
+<h2>Regular</h2>
+<div class="comparison">
+<div class="release"><h3>1.2.0</h3><p class="large">A walk by the river.</p><p class="pairs">wa · aw · we · wo · wi · al</p><p class="reading">We walked past the willow and watched the water. Warm waves washed against the wall while we waited.</p></div>
+<div class="candidate"><h3>Saved candidate</h3><p class="large">A walk by the river.</p><p class="pairs">wa · aw · we · wo · wi · al</p><p class="reading">We walked past the willow and watched the water. Warm waves washed against the wall while we waited.</p></div>
+</div>
+</section>
+<section style="--weight:400;--slant:italic">
+<h2>Italic</h2>
+<div class="comparison">
+<div class="release"><h3>1.2.0</h3><p class="large">A walk by the river.</p><p class="pairs">wa · aw · we · wo · wi · al</p><p class="reading">We walked past the willow and watched the water. Warm waves washed against the wall while we waited.</p></div>
+<div class="candidate"><h3>Saved candidate</h3><p class="large">A walk by the river.</p><p class="pairs">wa · aw · we · wo · wi · al</p><p class="reading">We walked past the willow and watched the water. Warm waves washed against the wall while we waited.</p></div>
+</div>
+</section>
+<section style="--weight:700;--slant:normal">
+<h2>Bold</h2>
+<div class="comparison">
+<div class="release"><h3>1.2.0</h3><p class="large">A walk by the river.</p><p class="pairs">wa · aw · we · wo · wi · al</p><p class="reading">We walked past the willow and watched the water. Warm waves washed against the wall while we waited.</p></div>
+<div class="candidate"><h3>Saved candidate</h3><p class="large">A walk by the river.</p><p class="pairs">wa · aw · we · wo · wi · al</p><p class="reading">We walked past the willow and watched the water. Warm waves washed against the wall while we waited.</p></div>
+</div>
+</section>
+<section style="--weight:700;--slant:italic">
+<h2>Bold Italic</h2>
+<div class="comparison">
+<div class="release"><h3>1.2.0</h3><p class="large">A walk by the river.</p><p class="pairs">wa · aw · we · wo · wi · al</p><p class="reading">We walked past the willow and watched the water. Warm waves washed against the wall while we waited.</p></div>
+<div class="candidate"><h3>Saved candidate</h3><p class="large">A walk by the river.</p><p class="pairs">wa · aw · we · wo · wi · al</p><p class="reading">We walked past the willow and watched the water. Warm waves washed against the wall while we waited.</p></div>
+</div>
+</section>
+</main>
+</body>
+</html>

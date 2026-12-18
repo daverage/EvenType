@@ -1,0 +1,106 @@
+/*!
+ * EvenType Fonts
+ * © 2025 Andrzej Marczewski — SIL Open Font License 1.1
+ * Derived from Inter 4.1. Copyright 2016 The Inter Project Authors.
+ */
+
+@font-face {
+  font-family: 'Even Type Sans';
+  src: url('../fonts/web/EvenTypeSans-Regular.woff2') format('woff2'),
+       url('../fonts/ttf/EvenTypeSans-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Even Type Sans';
+  src: url('../fonts/web/EvenTypeSans-Italic.woff2') format('woff2'),
+       url('../fonts/ttf/EvenTypeSans-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Even Type Sans';
+  src: url('../fonts/web/EvenTypeSans-Bold.woff2') format('woff2'),
+       url('../fonts/ttf/EvenTypeSans-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Even Type Sans';
+  src: url('../fonts/web/EvenTypeSans-BoldItalic.woff2') format('woff2'),
+       url('../fonts/ttf/EvenTypeSans-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Even Type Focus */
+@font-face {
+  font-family: 'Even Type Focus';
+  src: url('../fonts/web/EvenTypeFocus-Regular.woff2') format('woff2'),
+       url('../fonts/ttf/EvenTypeFocus-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Even Type Focus';
+  src: url('../fonts/web/EvenTypeFocus-Italic.woff2') format('woff2'),
+       url('../fonts/ttf/EvenTypeFocus-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Even Type Focus';
+  src: url('../fonts/web/EvenTypeFocus-Bold.woff2') format('woff2'),
+       url('../fonts/ttf/EvenTypeFocus-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Even Type Focus';
+  src: url('../fonts/web/EvenTypeFocus-BoldItalic.woff2') format('woff2'),
+       url('../fonts/ttf/EvenTypeFocus-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Even Type Steady */
+@font-face {
+  font-family: 'Even Type Steady';
+  src: url('../fonts/web/EvenTypeSteady-Regular.woff2') format('woff2'),
+       url('../fonts/ttf/EvenTypeSteady-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Even Type Steady';
+  src: url('../fonts/web/EvenTypeSteady-Italic.woff2') format('woff2'),
+       url('../fonts/ttf/EvenTypeSteady-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Even Type Steady';
+  src: url('../fonts/web/EvenTypeSteady-Bold.woff2') format('woff2'),
+       url('../fonts/ttf/EvenTypeSteady-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Even Type Steady';
+  src: url('../fonts/web/EvenTypeSteady-BoldItalic.woff2') format('woff2'),
+       url('../fonts/ttf/EvenTypeSteady-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}

@@ -1,0 +1,9 @@
+{
+  "protocol": "eventype-steady-wa-v1",
+  "values": {
+    "Regular": -128,
+    "Italic": -128,
+    "Bold": -128,
+    "BoldItalic": -128
+  }
+}

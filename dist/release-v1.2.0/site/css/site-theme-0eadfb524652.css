@@ -1,0 +1,215 @@
+:root {
+  color-scheme: light;
+  --ey-bg: #f8f7f2;
+  --ey-surface: #fffefa;
+  --ey-text: #20211d;
+  --ey-muted: #57584e;
+  --ey-brand: #414d25;
+  --ey-brand-dark: #344120;
+  --ey-highlight: #e5efb8;
+  --ey-rule: #d8d8cc;
+  --ey-radius: 12px;
+  --ey-gutter: clamp(1rem, 4vw, 3rem);
+  --ey-width: 80rem;
+  --ey-body-font: 'Even Type Sans', system-ui, sans-serif;
+  --ey-mono-font: ui-monospace, monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body.ey-shell {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--ey-bg);
+  color: var(--ey-text);
+  font: 1rem / 1.55 var(--ey-body-font);
+}
+
+.ey-shell a { color: var(--ey-brand-dark); text-underline-offset: 0.2em; }
+.ey-shell :focus-visible { outline: 2px solid var(--ey-brand); outline-offset: 4px; }
+.ey-shell input, .ey-shell select { accent-color: var(--ey-brand); }
+
+.ey-nav, .ey-wrap, .ey-footer {
+  width: min(100%, var(--ey-width));
+  margin-inline: auto;
+  padding-inline: var(--ey-gutter);
+}
+
+.ey-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem clamp(0.875rem, 2.5vw, 2rem);
+  padding-block: 0.75rem;
+}
+
+.ey-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ey-text);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.ey-nav a:hover, .ey-nav [aria-current="page"]:not(.ey-brand) { text-decoration: underline; }
+
+.ey-nav .ey-brand {
+  gap: 0.5rem;
+  margin-inline-end: auto;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.ey-brand img { width: 32px; height: 32px; object-fit: contain; }
+
+.ey-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  align-items: stretch;
+  width: min(calc(100% - 2 * var(--ey-gutter)), calc(var(--ey-width) - 2 * var(--ey-gutter)));
+  margin-inline: auto;
+  border: 1px solid var(--ey-rule);
+  border-radius: var(--ey-radius);
+  overflow: hidden;
+  background: var(--ey-surface);
+}
+
+.ey-hero-copy { padding: clamp(1.5rem, 4vw, 4.5rem); }
+.ey-hero h1, .ey-page-title {
+  margin: 0;
+  font-size: clamp(2.65rem, 7.25vw, 6.5rem);
+  line-height: 1.03;
+  letter-spacing: -0.055em;
+}
+
+.ey-hero p { max-width: 35ch; margin: 1.1rem 0 1.8rem; color: var(--ey-muted); }
+.ey-hero-sample {
+  display: grid;
+  place-content: center;
+  min-height: 11rem;
+  background: var(--ey-highlight);
+  color: var(--ey-text);
+  font-size: clamp(5rem, 14vw, 12rem);
+  font-weight: 700;
+  line-height: 0.79;
+  letter-spacing: -0.09em;
+  padding: 1.5rem;
+}
+.ey-hero-sample span { margin-inline-start: 0.3em; font-style: italic; }
+
+.ey-shell .ey-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.6rem 1.15rem;
+  border-radius: 6px;
+  color: white;
+  background: var(--ey-brand-dark);
+  font-weight: 700;
+  text-decoration: none;
+}
+.ey-shell .ey-btn:hover { background: var(--ey-text); }
+
+.ey-wrap { padding-block: clamp(2rem, 5vw, 4.25rem); }
+.ey-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+.ey-section-head h2, .ey-details h2 { margin: 0 0 0.25rem; font-size: clamp(1.45rem, 3vw, 2.15rem); }
+
+.ey-preview-control {
+  display: grid;
+  gap: 0.3rem;
+  width: min(100%, 22rem);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.ey-preview-control input {
+  min-width: 0;
+  border: 1px solid var(--ey-rule);
+  border-radius: 6px;
+  background: var(--ey-surface);
+  color: var(--ey-text);
+  padding: 0.65rem 0.8rem;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.ey-family {
+  display: grid;
+  grid-template-columns: minmax(10rem, 1fr) minmax(0, 3fr);
+  align-items: center;
+  gap: 1rem 2rem;
+  padding: clamp(1rem, 3vw, 2rem) 0;
+  border-top: 1px solid var(--ey-rule);
+}
+.ey-family:last-child { border-bottom: 1px solid var(--ey-rule); }
+.ey-family h3 { margin: 0; font-size: 1rem; }
+.ey-family div p { margin: 0.25rem 0 0; color: var(--ey-muted); font-size: 0.875rem; }
+.ey-preview {
+  margin: 0;
+  font-family: var(--family), var(--ey-body-font);
+  font-size: clamp(1.85rem, 5vw, 4rem);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.ey-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: clamp(2.5rem, 6vw, 5rem);
+}
+
+.ey-card {
+  min-width: 0;
+  background: var(--ey-surface);
+  border: 1px solid var(--ey-rule);
+  border-radius: var(--ey-radius);
+  padding: clamp(1rem, 3vw, 1.75rem);
+}
+.ey-card ul { padding-inline-start: 1.3rem; }
+.ey-downloads { display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: center; }
+
+.ey-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-block: 1rem 2rem;
+  color: var(--ey-muted);
+  font-size: 0.875rem;
+}
+
+.ey-page-title { font-size: clamp(2.4rem, 6vw, 5rem); }
+.ey-tool-head { padding-block: clamp(1.25rem, 3vw, 2.5rem); border-top: 1px solid var(--ey-rule); }
+.ey-tool-head .ey-page-title { margin-bottom: 1rem; }
+
+@media (max-width: 650px) {
+  .ey-hero, .ey-details, .ey-family { grid-template-columns: 1fr; }
+  .ey-hero-sample { display: flex; align-items: center; justify-content: center; }
+  .ey-hero-sample span { margin-inline-start: 0.15em; }
+}
+
+.ey-doc { max-width: 52rem; overflow-wrap: anywhere; }
+.ey-doc h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+.ey-doc table { width: 100%; border-collapse: collapse; text-align: left; }
+.ey-doc th, .ey-doc td { padding: 0.65rem 0.5rem; border-bottom: 1px solid var(--ey-rule); }
+
+@media (max-width: 420px) {
+  .ey-nav .ey-brand { flex-basis: 100%; }
+  .ey-nav { column-gap: 1.25rem; }
+}
